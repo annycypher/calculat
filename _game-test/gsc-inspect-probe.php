@@ -11,6 +11,9 @@
 declare(strict_types=1);
 
 $site = isset($argv[1]) ? (string)$argv[1] : 'https://calc-doc.ru/';
+/* Режим --maps: что сервисный аккаунт видит в GSC (ресурсы + карты сайта) и как они обработаны. */
+$mapsOnly = ($site === '--maps');
+if ($mapsOnly) { $site = 'https://calc-doc.ru/'; }
 $root = dirname(__DIR__);
 $files = glob($root . '/content/seo/gsc-key-*.json');
 if (!$files || count($files) === 0) {
@@ -69,6 +72,49 @@ function token(array $key): string {
 
 $tok = token($key);
 echo "access_token получен\n\n";
+
+if ($mapsOnly) {
+    /* Что видит сервисный аккаунт: ресурсы */ 
+    $resp = http('https://searchconsole.googleapis.com/webmasters/v3/sites', 'GET',
+        array('Authorization: Bearer ' . $tok));
+    $data = json_decode($resp['body'], true);
+    $sites = (is_array($data) && isset($data['siteEntry'])) ? $data['siteEntry'] : array();
+    echo "Ресурсы, доступные сервисному аккаунту: " . count($sites) . "\n";
+    foreach ($sites as $s) {
+        echo "  " . (isset($s['siteUrl']) ? $s['siteUrl'] : '?')
+            . "  (" . (isset($s['permissionLevel']) ? $s['permissionLevel'] : '?') . ")\n";
+    }
+    /* Карты сайта каждого ресурса */
+    foreach ($sites as $s) {
+        $su = (string)$s['siteUrl'];
+        $url = 'https://searchconsole.googleapis.com/webmasters/v3/sites/' . rawurlencode($su) . '/sitemaps';
+        $r2 = http($url, 'GET', array('Authorization: Bearer ' . $tok));
+        $d2 = json_decode($r2['body'], true);
+        $maps = (is_array($d2) && isset($d2['sitemap'])) ? $d2['sitemap'] : array();
+        echo "\n  Карты ресурса " . $su . " (HTTP " . $r2['code'] . "): " . count($maps) . "\n";
+        foreach ($maps as $m) {
+            echo "    " . (isset($m['path']) ? $m['path'] : '?') . "\n";
+            echo "      тип=" . (isset($m['type']) ? $m['type'] : '—')
+                . " последнее скачивание=" . (isset($m['lastDownloaded']) ? $m['lastDownloaded'] : '—') . "\n";
+            $er = 0; $wr = 0; $sub = 0;
+            if (isset($m['contents']) && is_array($m['contents'])) {
+                foreach ($m['contents'] as $c) {
+                    $sub += isset($c['submitted']) ? (int)$c['submitted'] : 0;
+                    $er  += isset($c['errors']) ? (int)$c['errors'] : 0;
+                    $wr  += isset($c['warnings']) ? (int)$c['warnings'] : 0;
+                }
+            }
+            echo "      URL заявлено=" . $sub . " ошибок=" . $er . " предупреждений=" . $wr . "\n";
+            if (isset($m['lastSubmitted'])) { echo "      отправлена=" . $m['lastSubmitted'] . "\n"; }
+            if (!empty($m['isPending'])) { echo "      статус: в обработке\n"; }
+            if (!empty($m['isSitemapsIndex'])) { echo "      это индексная карта\n"; }
+        }
+    }
+    echo "\n";
+    exit(0);
+}
+
+echo "\n";
 
 $urls = array(
     'главная (точно в индексе)'              => 'https://calc-doc.ru/',
