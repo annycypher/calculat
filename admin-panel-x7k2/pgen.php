@@ -88,11 +88,44 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         if (!is_admin()) { fail('Трекер индексации доступен только владельцу.', 403); }
         $res = seo_batch_create('units');
         if ($res['ok']) {
-            flash('Партия ' . $res['id'] . ' добавлена: ' . $res['total'] . ' URL units предзаполнены.', 'ok');
+            flash('Партия #' . $res['id'] . ' добавлена: ' . $res['total'] . ' URL опубликованных страниц units.', 'ok');
             log_action('pgen: добавлена партия трекера', (string)$res['id']);
+        } elseif (!empty($res['duplicate'])) {
+            flash('Дубль не создан: ' . $res['error'] . '.', 'error');
         } else {
             flash('Не удалось добавить партию: ' . $res['error'], 'error');
         }
+        header('Location: ' . panel_url('pgen.php'));
+        exit;
+    }
+
+    if ($op === 'batch_delete') {
+        if (!is_admin()) { fail('Трекер индексации доступен только владельцу.', 403); }
+        $batchId = (int)($_POST['batch_id'] ?? 0);
+        $res = seo_batch_delete($batchId);
+        if ($res['ok']) {
+            flash('Партия #' . $batchId . ' удалена из трекера (' . $res['units'] . ' URL).', 'ok');
+            log_action('pgen: партия трекера удалена', '#' . $batchId);
+        } else {
+            flash('Удалить не удалось: ' . $res['error'], 'error');
+        }
+        header('Location: ' . panel_url('pgen.php'));
+        exit;
+    }
+
+    if ($op === 'batch_selftest') {
+        if (!is_admin()) { fail('Трекер индексации доступен только владельцу.', 403); }
+        $res = seo_batch_selftest();
+        if ($res['verdict'] === 'ok') {
+            flash('Контрольный тест пройден: главная — в индексе, заведомый 404 — нет. Проверка различает статусы.', 'ok');
+        } elseif ($res['verdict'] === 'broken') {
+            flash('Контрольный тест ПРОВАЛЕН: ' . $res['error'] . '.', 'error');
+        } elseif ($res['verdict'] === 'warn') {
+            flash('Контрольный тест: ' . $res['error'] . '.', 'error');
+        } else {
+            flash('Контрольный тест не выполнен: ' . $res['error'], 'error');
+        }
+        log_action('pgen: контрольный тест проверки GSC', $res['verdict']);
         header('Location: ' . panel_url('pgen.php'));
         exit;
     }
@@ -102,7 +135,11 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         $batchId = (int)($_POST['batch_id'] ?? 0);
         $res = seo_batch_check($batchId);
         if ($res['ok']) {
-            flash('Проверено URL: ' . $res['checked'] . ', в индексе ' . $res['indexed'] . ' (' . $res['percent'] . '%).', 'ok');
+            $src = ($res['method'] === 'url-inspection') ? 'URL Inspection API' : 'показы GSC (нет ключа)';
+            $msg = 'Проверено URL: ' . $res['checked'] . ', в индексе ' . $res['indexed'] . ' (' . $res['percent'] . '%)'
+                 . ', не в индексе ' . $res['not_indexed'] . '. Источник: ' . $src;
+            if ((int)$res['errors'] > 0) { $msg .= '. Без ответа API: ' . $res['errors'] . ' URL'; }
+            flash($msg . '.', (int)$res['errors'] > 0 ? 'error' : 'ok');
         } else {
             flash('Проверка не выполнена: ' . $res['error'], 'error');
         }
@@ -269,9 +306,16 @@ if ($lastPub === '') {
 <?php } ?>
 <?php card_end(); ?>
 
-<?php card_start('Трекер индексации pSEO', 'Партии units: отметка URL вручную или проверка по данным GSC.'); ?>
+<?php card_start('Трекер индексации pSEO', 'Партии units: URL берутся из опубликованных партий, проверка — URL Inspection API (ответ Google по каждому URL).'); ?>
 <?php if (is_admin()): ?>
-  <form method="post" style="margin-bottom:12px"><?php echo csrf_field(); ?><input type="hidden" name="op" value="batch_add" /><button class="btn primary" type="submit">Добавить партию (10 URL units)</button></form>
+  <form method="post" style="margin-bottom:12px" onsubmit="this.querySelector('button').disabled = true;"><?php echo csrf_field(); ?><input type="hidden" name="op" value="batch_add" /><button class="btn primary" type="submit">Добавить партию (URL опубликованных страниц)</button></form>
+  <form method="post" style="margin-bottom:12px"><?php echo csrf_field(); ?><input type="hidden" name="op" value="batch_selftest" /><button class="btn ghost" type="submit">Контрольный тест проверки (GSC)</button></form>
+  <?php $stCheck = seo_batch_selftest_last(); if ($stCheck !== null): ?>
+    <p class="card-hint">Контрольный тест: <?php echo h(seo_batch_selftest_label((string)$stCheck['verdict'])); ?>
+      · главная: «<?php echo h((string)$stCheck['root']); ?>»
+      · заведомый 404: «<?php echo h((string)$stCheck['bogus']); ?>»
+      · <?php echo h((string)$stCheck['checked_at']); ?></p>
+  <?php endif; ?>
 <?php endif; ?>
 <?php if (count($batches) === 0) { ?>
   <p class="card-hint">Партий трекера пока нет — добавьте первую.</p>
@@ -281,7 +325,9 @@ if ($lastPub === '') {
     <tbody>
     <?php foreach ($batches as $b) { $units = seo_batch_units((int)$b['id']); ?>
       <tr>
-        <td><?php echo h($b['name']); ?> (#<?php echo (int)$b['id']; ?>)</td>
+        <td><?php echo h($b['name']); ?> (#<?php echo (int)$b['id']; ?>)
+          <?php if (isset($b['source']) && (string)$b['source'] === 'published'): ?><div class="card-hint">URL из опубликованных партий</div><?php endif; ?>
+        </td>
         <td><?php echo h($b['created_at']); ?></td>
         <td><?php echo (int)$b['total']; ?></td>
         <td><?php echo (int)$b['indexed']; ?></td>
@@ -289,6 +335,7 @@ if ($lastPub === '') {
         <td>
           <?php if (is_admin()): ?>
           <form method="post" style="display:inline"><?php echo csrf_field(); ?><input type="hidden" name="op" value="batch_check" /><input type="hidden" name="batch_id" value="<?php echo (int)$b['id']; ?>" /><button class="btn ghost" type="submit">Проверить (GSC)</button></form>
+          <form method="post" style="display:inline" onsubmit="return confirm('Удалить партию #<?php echo (int)$b['id']; ?> из трекера? Записи трекера удалятся, страницы на сайте не тронутся.');"><?php echo csrf_field(); ?><input type="hidden" name="op" value="batch_delete" /><input type="hidden" name="batch_id" value="<?php echo (int)$b['id']; ?>" /><button class="btn ghost" type="submit">Удалить</button></form>
           <?php else: ?><span class="card-hint">проверка — владелец</span><?php endif; ?>
         </td>
       </tr>
@@ -299,7 +346,7 @@ if ($lastPub === '') {
           <?php foreach ($units as $unit): ?>
             <tr>
               <td><code><?php echo h($unit['url']); ?></code></td>
-              <td><?php echo seo_batch_status_badge((string)$unit['status']); ?></td>
+              <td><?php echo seo_batch_status_badge((string)$unit['status']); ?><?php if (isset($unit['note']) && trim((string)$unit['note']) !== ''): ?><div class="card-hint"><?php echo h((string)$unit['note']); ?></div><?php endif; ?></td>
               <td>
                 <?php if (is_admin()): ?>
                   <?php foreach (array('indexed' => 'В индексе', 'not_indexed' => 'Не в индексе', 'pending' => 'Сброс') as $st => $label): ?>

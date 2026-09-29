@@ -319,6 +319,54 @@ function seo_gsc_collect_day(array $key, string $site, string $day): array {
     return array('day' => $day, 'clicks' => $clicks, 'impressions' => $impressions, 'ctr' => $ctr, 'avg_position' => $avgPos, 'rows' => $written, 'truncated' => $truncated);
 }
 
+/* ── URL Inspection API: реальный индексный статус конкретного URL ──
+   Официальный ответ Google по одному URL: verdict PASS / FAIL / NEUTRAL плюс текст покрытия
+   (coverageState). Именно он отвечает на вопрос «страница в индексе?», а показы в
+   searchanalytics — нет: у новой страницы их может не быть месяцами, хотя она уже в индексе,
+   и наоборот. Тот же сервисный аккаунт, что и у сбора метрик (нужны права владельца свойства).
+   Возвращает: ok, error, verdict, coverage, robots, indexing, crawl. */
+function seo_gsc_inspect_url(array $key, string $site, string $url): array {
+    try {
+        $token = seo_gsc_access_token($key);
+        $body  = (string)json_encode(array('inspectionUrl' => $url, 'siteUrl' => $site, 'languageCode' => 'ru-RU'));
+        $resp  = seo_gsc_http('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', 'POST',
+            array('Authorization: Bearer ' . $token, 'Content-Type: application/json'), $body);
+    } catch (Exception $e) {
+        seo_gsc_log('url-inspect', 'error', 0, $e->getMessage());
+        return array('ok' => false, 'error' => $e->getMessage(), 'verdict' => '', 'coverage' => '',
+                     'robots' => '', 'indexing' => '', 'crawl' => '');
+    }
+    $data = json_decode($resp['body'], true);
+    if ($resp['code'] !== 200 || !is_array($data)) {
+        $msg = 'HTTP ' . $resp['code'];
+        if (is_array($data)) {
+            if (isset($data['error']['message'])) { $msg .= ': ' . (string)$data['error']['message']; }
+            elseif (isset($data['error']) && is_string($data['error'])) { $msg .= ': ' . (string)$data['error']; }
+        }
+        seo_gsc_log('url-inspect', 'error', (int)$resp['code'], $msg);
+        return array('ok' => false, 'error' => $msg, 'verdict' => '', 'coverage' => '',
+                     'robots' => '', 'indexing' => '', 'crawl' => '');
+    }
+    $ir = (isset($data['inspectionResult']) && is_array($data['inspectionResult'])) ? $data['inspectionResult'] : array();
+    $st = (isset($ir['indexStatusResult']) && is_array($ir['indexStatusResult'])) ? $ir['indexStatusResult'] : array();
+    $out = array(
+        'ok'       => true,
+        'error'    => '',
+        'verdict'  => isset($st['verdict']) ? (string)$st['verdict'] : '',
+        'coverage' => isset($st['coverageState']) ? (string)$st['coverageState'] : '',
+        'robots'   => isset($st['robotsTxtState']) ? (string)$st['robotsTxtState'] : '',
+        'indexing' => isset($st['indexingState']) ? (string)$st['indexingState'] : '',
+        'crawl'    => isset($st['lastCrawlTime']) ? (string)$st['lastCrawlTime'] : '',
+    );
+    seo_gsc_log('url-inspect', 'ok', 200, $out['verdict'] . ' ' . $out['coverage']);
+    return $out;
+}
+
+/** Вердикт URL Inspection → «в индексе?». В индексе — только PASS (FAIL и NEUTRAL — нет). */
+function seo_gsc_verdict_indexed(string $verdict): bool {
+    return strtoupper(trim($verdict)) === 'PASS';
+}
+
 /* ── Полный прогон: последние 3 дня (LA), лок от параллельного запуска ── */
 function seo_gsc_run(): array {
     seo_gsc_init();
