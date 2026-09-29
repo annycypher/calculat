@@ -68,6 +68,15 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         exit;
     }
 
+    if ($op === 'qa_drafts') {
+        $res = pgen_qa_drafts();
+        flash('Скан черновиков: проверено ' . $res['checked'] . ', готово ' . $res['ready']
+            . ', отклонено ' . $res['rejected'] . '.', $res['rejected'] > 0 ? 'error' : 'ok');
+        log_action('pgen: скан черновиков', 'проверено ' . $res['checked'] . ', отклонено ' . $res['rejected']);
+        header('Location: ' . panel_url('pgen.php'));
+        exit;
+    }
+
     if ($op === 'publish') {
         if (!is_admin()) {
             fail('Публикация партий доступна только владельцу.', 403);
@@ -213,7 +222,13 @@ if ($lastPub === '') {
   <input type="number" id="pgen-n" name="n" min="1" max="174" value="10" style="width:90px" />
   <button class="btn primary" type="submit">Сгенерировать и прогнать QA</button>
 </form>
-<p class="card-hint">Берутся следующие свободные пары (сначала масса и длина, затем температура и остальные). Повторная генерация обновляет QA уже созданных страниц.</p>
+<form method="post" style="margin-top:10px" onsubmit="this.querySelector('button').disabled = true;">
+  <?php echo csrf_field(); ?>
+  <input type="hidden" name="op" value="qa_drafts" />
+  <button class="btn ghost" type="submit">Скан черновиков (QA по неопубликованным)</button>
+</form>
+<p class="card-hint">Берутся следующие свободные пары (сначала масса и длина, затем температура и остальные). Повторная генерация обновляет QA уже созданных страниц.
+Скан черновиков прогоняет тот же QA-гейт по всем неопубликованным страницам кластера: баллы, объём и проблемы обновляются в таблице «Страницы», страницы на сайте не трогаются.</p>
 <?php card_end(); ?>
 
 <?php card_start('Партии'); ?>
@@ -243,7 +258,7 @@ if ($lastPub === '') {
           <?php if ((string)$p['status'] !== 'published') { ?>
           <form method="post" style="display:inline"><?php echo csrf_field(); ?><input type="hidden" name="op" value="qa" /><input type="hidden" name="party_id" value="<?php echo h($p['id']); ?>" /><button class="btn ghost" type="submit">QA</button></form>
           <?php if (is_admin()) { ?>
-          <form method="post" style="display:inline" onsubmit="return confirm('Опубликовать партию? Файлы появятся локально и попадут в «К заливке».')"><?php echo csrf_field(); ?><input type="hidden" name="op" value="publish" /><input type="hidden" name="party_id" value="<?php echo h($p['id']); ?>" /><button class="btn <?php echo $can ? 'primary' : 'ghost'; ?>" type="submit" <?php echo $can ? '' : 'disabled title="Таймер: публикация не раньше ' . h($nextDate) . '"'; ?>><?php echo $can ? 'Опубликовать' : 'Таймер'; ?></button></form>
+          <form method="post" style="display:inline" onsubmit="if (!confirm('Опубликовать партию? Файлы появятся локально и попадут в «К заливке».')) return false; var b = this.querySelector('button[type=submit]'); if (b) { b.disabled = true; } return true;"><?php echo csrf_field(); ?><input type="hidden" name="op" value="publish" /><input type="hidden" name="party_id" value="<?php echo h($p['id']); ?>" /><button class="btn <?php echo $can ? 'primary' : 'ghost'; ?>" type="submit" <?php echo $can ? '' : 'disabled title="Таймер: публикация не раньше ' . h($nextDate) . '"'; ?>><?php echo $can ? 'Опубликовать' : 'Таймер'; ?></button></form>
           <?php } else { ?><span class="card-hint">публикация — только владелец</span><?php } ?>
           <?php } else { ?><span class="card-hint">готово</span><?php } ?>
         </td>

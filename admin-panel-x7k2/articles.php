@@ -368,6 +368,21 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     }
 
     if ($op === 'publish') {
+        /* Защита от двойного клика: статья, опубликованная меньше минуты назад, повторно не публикуется
+           (второе нажатие той же кнопки не должно переписывать файл и карточку в списке). Повторная
+           публикация после правок работает как раньше — достаточно подождать минуту. */
+        if ($id !== '') {
+            $prevArt = articles_find($id);
+            if (count($prevArt) > 0 && articles_is_published($prevArt)) {
+                $prevTs = (int)strtotime((string)($prevArt['published_at'] ?? ''));
+                if ($prevTs > 0 && (time() - $prevTs) < 60) {
+                    flash('Похоже на двойное нажатие: статья уже опубликована в ' . date('H:i:s', $prevTs)
+                        . ' — повтор пропущен. Чтобы переопубликовать после правок, подождите минуту и нажмите снова.', 'error');
+                    header('Location: ' . panel_url('articles.php?id=' . rawurlencode($id)));
+                    exit;
+                }
+            }
+        }
         /* Публикуем то, что видно в форме; если форма пришла пустой (кнопка со экрана подтверждения) —
            берём сохранённый черновик. */
         $pubFields = $clean['fields'];
@@ -819,7 +834,8 @@ panel_page_start('Статьи', 'Черновики, редактор стат�
       <p class="hint" style="margin:0 0 12px">Публикуется <strong>сохранённая</strong> версия. Если вы только что правили текст —
         сначала нажмите «Сохранить черновик» в редакторе, потом возвращайтесь сюда.</p>
       <div class="btn-row">
-        <form method="post" action="<?php echo h(panel_url('articles.php')); ?>">
+        <form method="post" action="<?php echo h(panel_url('articles.php')); ?>"
+              onsubmit="var b = this.querySelector('button[type=submit]'); if (b) { b.disabled = true; } return true;">
           <?php echo csrf_field(); ?>
           <input type="hidden" name="op" value="publish" />
           <input type="hidden" name="id" value="<?php echo h((string)$pubDraft['id']); ?>" />

@@ -190,7 +190,7 @@ function pgen_pairs(): array {
             foreach ($keys as $to) {
                 if ($from === $to) { continue; }
                 $m = pgen_pair_math($from, $to);
-                $title = $names[$from]['title'] . ' в ' . $names[$to]['title'];
+                $title = pgen_ucfirst($names[$from]['title']) . ' в ' . $names[$to]['title'];
                 $key   = $from . '-' . $to;
                 $pairs[$key] = array(
                     'key'         => $key,
@@ -209,6 +209,14 @@ function pgen_pairs(): array {
         }
     }
     return $pairs;
+}
+
+/** Первая буква — заглавная: с неё начинаются H1, <title> и description страницы
+    («Килограммы в фунты»), внутри строки названия единиц остаются со строчной. */
+function pgen_ucfirst(string $text): string {
+    $text = trim($text);
+    if ($text === '') { return $text; }
+    return mb_strtoupper(mb_substr($text, 0, 1)) . mb_substr($text, 1);
 }
 
 /** Пара по ключу «from-to». */
@@ -264,7 +272,7 @@ function pgen_gen2(string $key): string {
 /** <title> — 45–60 знаков (порог сканера). */
 function pgen_seo_title(array $pair): string {
     $names = pgen_names();
-    $base  = $names[$pair['from']]['title'] . ' в ' . $names[$pair['to']]['title'];
+    $base  = pgen_ucfirst($names[$pair['from']]['title']) . ' в ' . $names[$pair['to']]['title'];
     $suffixes = array(
         ': онлайн-конвертер и таблица перевода',    // 37
         ' — конвертер, таблица и формула перевода', // 40
@@ -287,7 +295,7 @@ function pgen_description(array $pair): string {
     $names = pgen_names();
     $ft = $names[$pair['from']]['title'];
     $tt = $names[$pair['to']]['title'];
-    $text = $pair['title'] . ': онлайн-конвертер и таблица перевода ' . $ft . ' в ' . $tt
+    $text = pgen_ucfirst((string)$pair['title']) . ': онлайн-конвертер и таблица перевода ' . $ft . ' в ' . $tt
           . ' на 1, 5, 10, 50 и 100, формула расчёта и ответы на частые вопросы. Бесплатно, в браузере.';
     return pgen_clamp_len($text, 140, 160);
 }
@@ -380,7 +388,7 @@ function pgen_build_content(array $pair): array {
     $a = (float)$pair['a']; $b = (float)$pair['b'];
     $coef = $pair['coefficient'];
     $formula = $pair['formula'];
-    $title = $pair['title'];
+    $title = pgen_ucfirst((string)$pair['title']);
     $keyword = mb_strtolower($title);
 
     $v1   = pgen_fmt(pgen_convert(1.0, $a, $b));
@@ -696,6 +704,32 @@ function pgen_qa(array $pair): array {
                  'problems' => $problems, 'checks' => $row['checks'], 'verdict' => $verdict);
 }
 
+/** Панельный SEO-скан черновиков кластера: тот же QA-гейт, что у партии, но сразу по всем
+    неопубликованным страницам. Баллы и статусы сохраняются в pgen-items.json (страницы
+    на сайте при этом не трогаются). */
+function pgen_qa_drafts(string $cluster = PGEN_CLUSTER_KEY): array {
+    $checked = 0; $ready = 0; $rejected = 0; $rows = array();
+    foreach (pgen_items() as $it) {
+        if ((string)($it['cluster'] ?? '') !== $cluster) { continue; }
+        if ((string)($it['status'] ?? '') === 'published') { continue; }
+        $qa = pgen_qa((array)$it['data_json']);
+        $it['status']      = (string)$qa['verdict'];
+        $it['qa_score']    = (int)$qa['score'];
+        $it['qa_words']    = (int)$qa['words'];
+        $it['qa_problems'] = (array)$qa['problems'];
+        pgen_item_update($it);
+        $checked++;
+        if ((string)$qa['verdict'] === 'ready') { $ready++; } else { $rejected++; }
+        $rows[] = array(
+            'id' => (string)$it['id'], 'slug' => (string)$it['slug'], 'title' => (string)$it['title'],
+            'url' => (string)$it['url'], 'score' => (int)$qa['score'], 'words' => (int)$qa['words'],
+            'problems' => (array)$qa['problems'], 'verdict' => (string)$qa['verdict'],
+        );
+    }
+    return array('ok' => true, 'cluster' => $cluster, 'checked' => $checked,
+                 'ready' => $ready, 'rejected' => $rejected, 'rows' => $rows);
+}
+
 /* ── хранилище: items / parties / clusters (JSON) ── */
 
 function pgen_items(): array {
@@ -927,11 +961,28 @@ function pgen_robots_sync(): array {
     return array('ok' => $w['ok'], 'error' => $w['error'], 'file' => 'robots.txt', 'changed' => true);
 }
 
+/** Замок от двойного клика: файл-метка в temp на 2 минуты. Второй одновременный запрос
+    получает отказ, пока первый ещё пишет файлы партии. */
+function pgen_lock_try(string $key): bool {
+    $abs = rtrim(sys_get_temp_dir(), '/\\') . '/calcdoc-pgen-'
+         . (string)preg_replace('/[^a-zA-Z0-9_-]/', '', $key) . '.lock';
+    $now = time();
+    if (is_file($abs)) {
+        $ts = (int)@file_get_contents($abs);
+        if ($ts > 0 && ($now - $ts) < 120) { return false; }
+    }
+    return @file_put_contents($abs, (string)$now) !== false;
+}
+
 /** Опубликовать партию: записать файлы страниц, отметить заливку, карту сайта и robots. */
 function pgen_publish_party(string $partyId): array {
     $party = pgen_party_by_id($partyId);
     if ($party === null) { return array('ok' => false, 'error' => 'Партия не найдена.'); }
     if ((string)$party['status'] === 'published') { return array('ok' => false, 'error' => 'Партия уже опубликована.'); }
+    if (!pgen_lock_try('party-' . $partyId)) {
+        return array('ok' => false, 'error' => 'Похоже на двойное нажатие: публикация этой партии уже идёт. '
+            . 'Подождите пару минут и обновите страницу.');
+    }
     if (!pgen_can_publish()) {
         return array('ok' => false, 'error' => 'Таймер: с последней публикации кластера прошло меньше '
             . PGEN_COOLDOWN_DAYS . ' дней. Дождитесь ' . pgen_next_publish_date() . '.');
