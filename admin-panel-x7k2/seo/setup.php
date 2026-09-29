@@ -88,10 +88,34 @@ if (!is_array($sites)) { $sites = array(); }
 $site = seo_gsc_setting('gsc_site', '');
 $token = seo_gsc_setting('cron_token', '');
 $host = isset($_SERVER['HTTP_HOST']) ? (string)$_SERVER['HTTP_HOST'] : 'calc-doc.ru';
-$cronUrl = 'https://' . $host . '/' . basename(PANEL_DIR) . '/seo/cron-gsc.php?token=' . $token;
+/* Канонический хост для cron-строки: с локального предпросмотра (127.0.0.1 / localhost)
+   строка всё равно должна указывать на рабочий домен — иначе в планировщик sweb попадёт
+   адрес предпросмотра, и cron на хостинге не сработает. */
+$cronHost = ($host === '' || preg_match('~(^|//|:)(127\.0\.0\.1|localhost|\[::1\])~i', $host))
+    ? 'calc-doc.ru' : $host;
+$cronUrl = 'https://' . $cronHost . '/' . basename(PANEL_DIR) . '/seo/cron-gsc.php?token=' . $token;
+/* Готовая строка для планировщика: весь вывод гасим на месте (>/dev/null 2>&1), иначе cron
+   начнёт присылать письма с JSON-ответом скрипта. Токен — текущий, из настроек модуля. */
+$cronCmd = "curl -s '" . $cronUrl . "' >/dev/null 2>&1";
 
 panel_page_start('SEO: Google Search Console', 'Ключ Service Account, соединение и автосбор данных', 'seo/setup.php');
 ?>
+<div class='card' id='cron-sweb'>
+  <div class='card-head'><h2>Cron-строка для планировщика sweb</h2></div>
+  <?php if ($token === ''): ?>
+    <p class='hint' style='margin:0'>Токен ещё не создан — обновите страницу, панель создаст его сама.</p>
+  <?php else: ?>
+    <p class='hint' style='margin:0 0 8px'>Готовая строка для sweb → раздел cron, раз в сутки, например в 07:00. Скопируйте и вставьте как есть — токен уже внутри, менять ничего не нужно.</p>
+    <textarea id='cron-gsc-cmd' readonly rows='2' style='width:100%;box-sizing:border-box;padding:10px 12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);border-radius:10px;color:inherit;font-family:ui-monospace,Consolas,monospace;font-size:13px;line-height:1.5;resize:vertical'><?php echo h($cronCmd); ?></textarea>
+    <div style='display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px'>
+      <button class='btn primary copy-btn' type='button' data-for='cron-gsc-cmd'>Скопировать строку</button>
+      <span class='hint' style='margin:0'>Токен (текущий, из настроек модуля): <code style='background:rgba(255,255,255,.06);padding:1px 6px;border-radius:6px'><?php echo h($token); ?></code></span>
+    </div>
+    <form method='post' style='margin-top:12px'><?php echo csrf_field(); ?><input type='hidden' name='op' value='regen_token' /><button class='btn' type='submit' onclick='return confirm(&quot;Перевыпустить токен? Строку в планировщике придётся заменить — иначе cron вернёт 404.&quot;);'>Перевыпустить токен</button></form>
+    <p class='hint' style='margin:10px 0 0'>Токен закрывает cron от посторонних: без верного токена <code>cron-gsc.php</code> отдаёт 404. Таймзона данных GSC — America/Los_Angeles, запрашиваем последние 3 дня (компенсация задержки 1–2 суток).</p>
+  <?php endif; ?>
+</div>
+
 <div class='card'>
   <div class='card-head'><h2>Как подключить (1 раз, ~10 минут)</h2></div>
   <ol class='steps' style='margin:0 0 4px;padding-left:20px;line-height:1.7'>
@@ -139,11 +163,21 @@ panel_page_start('SEO: Google Search Console', 'Ключ Service Account, сое
   <?php endif; ?>
 </div>
 
-<div class='card'>
-  <div class='card-head'><h2>Cron: автосбор за последние 3 дня</h2></div>
-  <p class='hint' style='margin:0 0 8px'>Добавьте эту строку в планировщик хостинга (sweb → раздел cron), раз в сутки, например в 07:00:</p>
-  <code style='display:block;padding:10px 12px;background:rgba(255,255,255,.05);border-radius:10px;word-break:break-all'>curl -s '<?php echo h($cronUrl); ?>'</code>
-  <form method='post' style='margin-top:10px'><?php echo csrf_field(); ?><input type='hidden' name='op' value='regen_token' /><button class='btn' type='submit'>Перевыпустить токен</button></form>
-  <p class='hint' style='margin:10px 0 0'>Токен закрывает cron от посторонних. Без верного токена скрипт отдаёт 404. Таймзона данных GSC — America/Los_Angeles, запрашиваем последние 3 дня (компенсация задержки 1–2 суток).</p>
-</div>
+<script>
+document.addEventListener('click', function (event) {
+  var btn = event.target && event.target.closest ? event.target.closest('.copy-btn') : null;
+  if (!btn) { return; }
+  var field = document.getElementById(btn.getAttribute('data-for'));
+  if (!field) { return; }
+  field.focus(); field.select();
+  var done = false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(field.value); done = true; }
+    else { done = document.execCommand('copy'); }
+  } catch (err) { done = false; }
+  var old = btn.textContent;
+  btn.textContent = done ? 'Скопировано' : 'Нажмите Ctrl+C';
+  setTimeout(function () { btn.textContent = old; }, 1800);
+});
+</script>
 <?php panel_page_end(); ?>

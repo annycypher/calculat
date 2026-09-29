@@ -49,6 +49,7 @@ function panel_sections(): array {
         array('file' => 'pgen.php',        'title' => 'Programmatic Center', 'group' => 'Продвижение', 'icon' => '⚙', 'ready' => true, 'hint' => 'pSEO: партии страниц «конвертеры единиц», QA, планирование и публикация'),
 array('file' => 'seo/index.php', 'title' => 'GSC-дашборд', 'group' => 'Продвижение', 'icon' => '📈', 'ready' => true, 'hint' => 'показы и клики из Google Search Console'),
 array('file' => 'seo/speed.php', 'title' => 'Скорость', 'group' => 'Продвижение', 'icon' => '⚡', 'ready' => true, 'hint' => 'PageSpeed: баллы и метрики страниц'),
+array('file' => 'seo/setup.php', 'title' => 'Настройка GSC', 'group' => 'Продвижение', 'icon' => '🔑', 'ready' => true, 'hint' => 'ключ Search Console и cron-строка для планировщика sweb'),
         array('file' => 'links.php',       'title' => 'Перелинковка', 'group' => 'Продвижение',  'icon' => '⤳', 'ready' => true,  'hint' => 'граф внутренних ссылок, сироты и битые'),
         array('file' => 'backlinks.php',   'title' => 'Бэклинки',     'group' => 'Продвижение',  'icon' => '⇠', 'ready' => true,  'hint' => 'реестр внешних ссылок, график роста'),
         array('file' => 'outreach.php',    'title' => 'Аутрич',       'group' => 'Продвижение',  'icon' => '↗', 'ready' => true,  'hint' => 'доска внешних контактов'),

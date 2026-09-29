@@ -13,7 +13,8 @@ param(
   [int]$Width = 0,
   [int]$Height = 0,
   [switch]$Mobile,
-  [switch]$NoFullPage
+  [switch]$NoFullPage,
+  [string]$Cookie = ''
 )
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
@@ -66,6 +67,15 @@ try {
     }
   }
 
+  if ($Cookie -ne '') {
+    Send-Cdp 'Network.enable' @{} | Out-Null
+    $origin = ([uri]$Url).GetLeftPart([System.UriPartial]::Authority)
+    foreach ($pair in ($Cookie -split ';\s*')) {
+      if ($pair -match '^([^=]+)=(.*)$') {
+        Send-Cdp 'Network.setCookie' @{ name = $Matches[1]; value = $Matches[2]; url = $origin; path = '/' } | Out-Null
+      }
+    }
+  }
   if ($Width -gt 0 -and $Height -gt 0) {
     Send-Cdp 'Emulation.setDeviceMetricsOverride' @{ width = $Width; height = $Height; deviceScaleFactor = 1; mobile = [bool]$Mobile } | Out-Null
   }

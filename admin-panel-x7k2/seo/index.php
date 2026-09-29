@@ -48,6 +48,14 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
 }
 
 $hasKey = seo_gsc_key_load() !== null;
+/* Cron-строка для планировщика sweb — та же, что на странице настройки GSC (seo/setup.php).
+   Хост канонический: с локального предпросмотра (127.0.0.1 / localhost) строка всё равно должна
+   указывать на рабочий домен, иначе в планировщик sweb попадёт адрес предпросмотра. */
+$cronToken = seo_gsc_setting('cron_token', '');
+$cronReqHost = isset($_SERVER['HTTP_HOST']) ? (string)$_SERVER['HTTP_HOST'] : '';
+$cronHost = ($cronReqHost === '' || preg_match('~(^|//|:)(127\.0\.0\.1|localhost|\[::1\])~i', $cronReqHost))
+    ? 'calc-doc.ru' : $cronReqHost;
+$cronCmd = "curl -s 'https://" . $cronHost . '/' . basename(PANEL_DIR) . "/seo/cron-gsc.php?token=" . $cronToken . "' >/dev/null 2>&1";
 $latest = seo_gsc_latest_day();
 if ($hasKey) {
     $la = new DateTimeZone('America/Los_Angeles');
@@ -113,6 +121,21 @@ panel_page_start('GSC-дашборд', 'Показы и клики из Google S
       <a class='btn' href='<?php echo h(panel_url('seo/setup-yandex.php')); ?>'>Подключить Яндекс</a>
     <?php endif; ?>
     <?php if ($yaNeedsReconnect): ?><span class='badge badge-err'>Требуется повторное подключение Яндекса</span><?php endif; ?>
+  </div>
+
+  <div class='card' id='cron-sweb'>
+    <div class='card-head'><h2>Cron-строка для планировщика sweb</h2></div>
+    <?php if ($cronToken === ''): ?>
+      <p class='hint' style='margin:0'>Токен ещё не создан — откройте <a href='<?php echo h(panel_url('seo/setup.php')); ?>'>настройку GSC</a> и нажмите «Перевыпустить токен».</p>
+    <?php else: ?>
+      <p class='hint' style='margin:0 0 8px'>Скопируйте строку и вставьте её в планировщик sweb: раздел cron, раз в сутки, например в 07:00. Токен уже внутри строки — менять ничего не нужно.</p>
+      <textarea id='cron-gsc-cmd' readonly rows='2' style='width:100%;box-sizing:border-box;padding:10px 12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);border-radius:10px;color:inherit;font-family:ui-monospace,Consolas,monospace;font-size:13px;line-height:1.5;resize:vertical'><?php echo h($cronCmd); ?></textarea>
+      <div style='display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px'>
+        <button class='btn primary copy-btn' type='button' data-for='cron-gsc-cmd'>Скопировать строку</button>
+        <a class='btn' href='<?php echo h(panel_url('seo/setup.php') . '#cron-sweb'); ?>'>Инструкция и настройка GSC</a>
+        <span class='hint' style='margin:0'>Токен: <code style='background:rgba(255,255,255,.06);padding:1px 6px;border-radius:6px'><?php echo h($cronToken); ?></code></span>
+      </div>
+    <?php endif; ?>
   </div>
 
   <div class='stats'>
@@ -332,6 +355,23 @@ panel_page_start('GSC-дашборд', 'Показы и клики из Google S
           .finally(function () { yaBtn.disabled = false; });
       });
     }
+
+    /* Кнопки «Скопировать» (data-for → id поля) — тот же приём, что на странице настройки GSC. */
+    document.addEventListener('click', function (event) {
+      var cbtn = event.target && event.target.closest ? event.target.closest('.copy-btn') : null;
+      if (!cbtn) { return; }
+      var cfield = document.getElementById(cbtn.getAttribute('data-for'));
+      if (!cfield) { return; }
+      cfield.focus(); cfield.select();
+      var cdone = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(cfield.value); cdone = true; }
+        else { cdone = document.execCommand('copy'); }
+      } catch (err) { cdone = false; }
+      var cold = cbtn.textContent;
+      cbtn.textContent = cdone ? 'Скопировано' : 'Нажмите Ctrl+C';
+      setTimeout(function () { cbtn.textContent = cold; }, 1800);
+    });
   })();
   </script>
 <?php endif; ?>

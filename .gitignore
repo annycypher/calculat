@@ -94,3 +94,7 @@ content/*.bak-*
 # Отладочные выгрузки настроек сервера (могут содержать токены)
 shots/_server-secrets*.json
 
+# Снимки и отчёт живой проверки cron-строки GSC (внутри — живой cron_token)
+shots/seo-cron-*.png
+shots/seo-cron-*.txt
+
