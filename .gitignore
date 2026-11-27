@@ -148,6 +148,23 @@ sweb-migration/panel-db-rotate.ps1
 
 /7. Семантика/
 
+# ── Контентные страницы сайта (27.11.2026, Э1 финал) ──
+# Источник — WordPress, локальные копии нужны только для предпросмотра (php -S на корне)
+# и в git не хранятся. Сборка для предпросмотра — _build/site (Э5).
+/index.html
+/blog/**/index.html
+/calculators/**/index.html
+/converters/**/index.html
+/generators/**/index.html
+/games/**/index.html
+/glossary/*.html
+/popular/index.html
+/privacy/index.html
+/reviews/index.html
+/about/index.html
+/contact/index.html
+
+
 _migration/**/.env
 _migration/**/.env.*
 

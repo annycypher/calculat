@@ -1949,6 +1949,18 @@ js/generator-norms.js v2: все девять норм заполнены (пу�
 
 Токены: чтений файлов — 2, правок — 4
 
+- 27.11.2026 (отчёт 111): **P3 — гигиена репозитория и robots.** Из git убраны локальные контентные
+  копии (131 файл, `git rm --cached`, на диске все остались) + правила в `.gitignore`
+  (`/index.html`, `/blog/**`, `/calculators/**`, `/converters/**`, `/generators/**`, `/games/**`,
+  `/glossary/*.html`, `/popular|privacy|reviews|about|contact/index.html`); `404.html`, `offline.html`,
+  `search.html`, `_game-test/**` остались. Репозиторий = код+данные+отчёты, контент — WP и `_build/site`.
+  Прод `robots.txt`: удалён `Disallow: /_sysudh2xsye/`, комментарий карт «111 адресов» → «103 адреса»;
+  бэкапы `robots.txt.bak-2026-11-27`, `…-sys`. Отчёт: `_reports/git-hygiene-2026-11-27.md`.
+  Осталось за владельцем: ротация Telegram-токена и переотправка карт в GSC (103/50).
+
+Токены: чтений файлов — 1, правок — 3
+
+
 
 
 
