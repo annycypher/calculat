@@ -109,5 +109,15 @@ _migration/secrets/
 # Сборка сайта из WordPress (Э5): генерируется скриптом, в git не нужна;
 # README и инструкция держатся в репозитории
 _build/site/
+
+# Локальные копии прода и дампы миграций: могут содержать пароли, .htpasswd и ключи
+# (обнаружено 27.11.2026 в неотслеживаемых файлах) — в репозиторий не попадают
+_migration/backup/
+_migration/**/secrets.json
+_migration/**/*gsc-key*.json
+_migration/**/.htpasswd
+_migration/**/.env
+_migration/**/.env.*
+
 _build/_test/
 
