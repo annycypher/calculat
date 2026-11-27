@@ -1,0 +1,207 @@
+
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
+  <header class="site-header app-header">
+    <div class="container header-inner">
+      <a class="logo" href="/" aria-label="CalcDoc — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="2.5" width="16" height="19" rx="3"/><path d="M8 7.5h8M8 12h4M16 12h.01M8 16.5h4M16 16.5h.01"/>
+          </svg>
+        </span>
+        <b>Calc<span>Doc</span></b>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Главное меню">
+        <div class="nav-item">
+          <a class="nav-link" href="/calculators/">Калькуляторы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navCalc" aria-label="Развернуть «Калькуляторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navCalc">
+            <a href="/calculators/finance/">Финансы и налоги<b>16</b></a>
+            <a href="/calculators/construction/">Стройка и ремонт<b>6</b></a>
+            <a href="/calculators/auto/">Авто<b>4</b></a>
+            <a href="/calculators/engineering/">Инженерные расчёты<b>3</b></a>
+            <span class="nav-soon-item">Маркетинг и аналитика<span class="nav-soon">скоро</span></span>
+            <a class="nav-all" href="/calculators/">Все калькуляторы</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navFiles">
+            <a href="/generators/auto/">Автомобильные</a>
+            <a href="/generators/auto/raspiska/">Расписка</a>
+            <a href="/generators/contract/">Договор</a>
+            <a href="/generators/invoice/">Счёт на оплату</a>
+            <a href="/generators/leave-request/">Заявление на отпуск</a>
+            <a href="/generators/power-of-attorney/">Доверенность</a>
+            <a href="/generators/report/">Отчёт</a>
+            <a href="/generators/resume/">Резюме</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="/converters/">Конвертеры</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navConv" aria-label="Развернуть «Конвертеры»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navConv">
+            <a href="/converters/csv-to-xlsx/">CSV → Excel</a>
+            <a href="/converters/pdf-to-word/">PDF → Word</a>
+            <a href="/converters/image-converter/">Изображения</a>
+            <a href="/converters/qr-generator/">QR-код</a>
+            <a href="/converters/seo-translit/">SEO-транслит</a>
+            <a href="/converters/dadata/">DaData</a>
+            <a href="/converters/unit-converter/">Единицы измерения</a>
+            <a class="nav-all" href="/converters/">Все конвертеры</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="/games/">Мини-игры</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navGames" aria-label="Развернуть «Мини-игры»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navGames">
+            <a href="/games/2048/">2048</a>
+            <a href="/games/bubble/">Пузыри</a>
+            <a href="/games/water/">Вода</a>
+            <a class="nav-all" href="/games/">Все игры</a>
+          </div>
+        </div>
+        <div class="nav-item nav-item-plain"><a class="nav-link" href="/about/">О проекте</a></div>
+      </nav>
+      <div class="head-cta header-actions">
+        <button class="icon-btn" type="button" id="themeToggle" aria-label="Переключить тему" title="Тема">🌓</button>
+        <button class="icon-btn" type="button" id="installBtn" hidden aria-label="Скачать на рабочий стол" title="Скачать на рабочий стол"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 20h14"/></svg></button>
+      </div>
+      <button class="nav-burger" type="button" id="navBurger" aria-label="Меню" aria-expanded="false" aria-controls="mainNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <div class="container tool-hero">
+      <nav class="breadcrumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / Сколько ламината нужно: расчёт по площади и упаковкам</nav>
+      <h1>Сколько ламината нужно: расчёт по площади и упаковкам</h1>
+      <p class="tool-meta">Обновлено: 18 ноября 2026</p>
+    </div>
+
+    <!--SLOT:banner-top-->
+    <!--/SLOT:banner-top-->
+    <!--SLOT:ads-top-->
+    <!--/SLOT:ads-top-->
+    <div class="container section">
+      <div class="prose">
+        <span class="eyebrow">Ремонт и строительство</span>
+        <p>Ламинат продают упаковками, а площадь комнаты считают в квадратных метрах — отсюда и половина ошибок: кто-то берёт «ровно по площади» и остаётся без запаса на подрезку, кто-то покупает лишние три упаковки. Разберём по шагам: как посчитать площадь, какой запас нужен при разных схемах укладки и как перевести всё в упаковки.</p>
+        <h2>Шаг 1. Площадь пола, а не комнаты по документам</h2>
+        <p>Считайте по фактическому полу: длина × ширина каждого помещения. Если комната непрямоугольная, разбейте её на простые фигуры и сложите площади. Ниши, выступы и участки под встроенной мебелью тоже учитывайте, если ламинат будет лежать под ними.</p>
+        <p>Пример: комната 4,2 × 3,6 м — это 15,12 м². Не округляйте до 15 в меньшую сторону: округление вниз съедает именно тот запас, который нужен на подрезку.</p>
+        <h2>Шаг 2. Запас на подрезку: 5% или 10%</h2>
+        <p>Запас зависит не от площади, а от схемы укладки и геометрии помещения:</p>
+        <table class="seo-table">
+          <thead><tr><th>Ситуация</th><th>Запас</th></tr></thead>
+          <tbody>
+            <tr><td>Прямая укладка, простая комната</td><td>5%</td></tr>
+            <tr><td>Прямая укладка, много углов и ниш</td><td>7–8%</td></tr>
+            <tr><td>Диагональная укладка</td><td>10%</td></tr>
+            <tr><td>Ёлочка или сложный рисунок</td><td>10–12%</td></tr>
+          </tbody>
+        </table>
+        <p>Запас нужен по двум причинам: подрезка по краям и отходы на стыках. При диагонали отходов объективно больше — там короче обрезки и выше вероятность, что доска не подойдёт.</p>
+        <h2>Шаг 3. Перевод в упаковки</h2>
+        <p>На упаковке указана площадь покрытия — обычно от 1,8 до 2,4 м². Делите площадь с запасом на площадь упаковки и округляйте вверх:</p>
+        <p><b>Упаковок = площадь с запасом / площадь в упаковке</b></p>
+        <p>Пример: 15,12 м² + 5% = 15,88 м². При упаковке 2,13 м² получается 7,45 — значит, берём 8 упаковок. Округление вниз здесь недопустимо: добрать одну упаковку из той же партии потом может не получиться.</p>
+        <h2>Почему важна партия</h2>
+        <p>Оттенок ламината отличается от партии к партии — иногда заметно, иногда нет. Если документать упаковку позже, можно получить другой тон и заметный шов на стыке комнат. Поэтому весь объём покупают сразу и, если есть возможность, из одной партии: номер партии указан на торце упаковки.</p>
+        <h2>Что делать с остатком</h2>
+        <ul>
+          <li>Оставьте 1–2 доски из запаса: через год-два они пригодятся для замены повреждённого участка.</li>
+          <li>Храните остаток плашмя, в сухом помещении, не у батареи.</li>
+          <li>Не выбрасывайте номер партии — по нему проще искать совпадение, если понадобится докупить.</li>
+        </ul>
+        <h2>Типичные ошибки расчёта</h2>
+        <p>Первая — считать по площади «из техпаспорта», где указана общая площадь квартиры, а не пола в комнате. Вторая — забыть про пороги и переходы в дверных проёмах. Третья — не учесть, что подложка и плинтус считаются отдельно: в площадь ламината они не входят.</p>
+        <p>Отдельно про укладку «по диагонали»: её часто советуют для визуального расширения комнаты, но расход материала вырастает заметно. Если бюджет ограничен, прямая укладка вдоль длинной стены даёт почти тот же эффект при меньшем отходе.</p>
+        <p>И ещё один практический момент: чем шире доска, тем меньше стыков и тем быстрее укладка, но тем больше отход на подрезке у стен. Для узких коридоров шириной меньше полутора метров узкая доска удобнее: с ней проще выйти на ровные ряды без «обрубков» у порога.</p>
+        <h2>Частые вопросы</h2>
+        <h3>Сколько ламината нужно на комнату 20 м²?</h3>
+        <p>При прямой укладке — около 21 м² с запасом 5%, то есть 10 упаковок по 2,13 м². При диагонали считайте 22 м² и 11 упаковок. Точный расчёт зависит от площади упаковки и геометрии комнаты.</p>
+        <h3>Можно ли купить меньше, если часть комнаты занята шкафом?</h3>
+        <p>Можно не укладывать под встроенный шкаф, если он стоит на полу и вы не планируете переездов. Но экономия небольшая, а переделать потом сложно: чаще выгоднее положить ламинат целиком.</p>
+        <h3>Запас 5% — это от площади или от количества упаковок?</h3>
+        <p>От площади: сначала прибавляете проценты к метрам, потом делите на площадь упаковки. Прибавка «половина упаковки» может дать больше или меньше нужного.</p>
+        <h2>Подложка, плинтус и порог считаются отдельно</h2>
+        <p>В расчёт ламината эти материалы не входят, но покупать их «на глаз» тоже не стоит. Подложки нужно столько же, сколько площади пола, плюс небольшой запас на нахлёст — обычно 5%. Плинтус считают по периметру комнаты, вычитая дверные проёмы: стандартная планка 2,5 метра, крепёж и заглушки идут комплектом.</p>
+        <p>Порог или стыковочный профиль нужен на каждом переходе между помещениями и при смене покрытия. Если ламинат укладывается «одним полотном» через две комнаты без порога, запас на подрезку берут по суммарной площади, а не по каждой комнате отдельно.</p>
+        <h2>Как проверить расчёт перед покупкой</h2>
+        <p>Простой тест: умножьте число упаковок на площадь в упаковке и сравните с площадью комнаты. Разница должна быть в пределах 3–12% — это и есть ваш запас. Если разница меньше 3%, рискуете не дотянуть укладку; если больше 15%, вы покупаете лишнее.</p>
+        <p>Второй тест — на подрезку по краям. Для комнаты 4 метра шириной и доски 1,2 метра длина крайних обрезков будет около 0,4 метра: такие куски ещё можно использовать в начале следующего ряда. А вот при комнате 3,1 метра обрезок 0,7 метра уже никуда не встанет — и это нормально, именно на это и заложен запас.</p>
+        <h2>Что дальше: посчитайте своё количество</h2>
+        <p>Подставьте размеры комнаты, схему укладки и площадь упаковки — калькулятор покажет метры с запасом и число упаковок, а заодно подскажет, сколько нужно подложки и плинтуса.</p>
+
+        <span class="eyebrow">Смотрите также</span>
+        <div class="seo-links">
+          <a href="/calculators/construction/laminate/">калькулятор ламината</a>
+          <a href="/calculators/construction/tile/">калькулятор плитки</a>
+          <a href="/calculators/construction/">калькуляторы для ремонта</a>
+        </div>
+
+        <p class="calc-note">Расчёты носят справочный характер: точные суммы, ставки и нормы уточняйте в договоре, у ведомства или у профильного специалиста. Все вычисления выполняются в браузере и не покидают ваше устройство.</p>
+      </div>
+    </div>
+    <!--SLOT:banner-footer-->
+    <!--/SLOT:banner-footer-->
+          <!--SLOT:reviews-->
+          <!--/SLOT:reviews-->
+      <section class="reviews" id="reviews-form" data-page="/blog/skolko-laminata-nuzhno-raschet/" style="max-width:1120px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
+        <h2 style="margin:0 0 6px;font-size:20px">Оставить отзыв</h2>
+        <p style="margin:0 0 14px;font-size:14px;color:#a9a4bb">Почту не спрашиваем: нужны только имя, текст и, если хотите, оценка. Отзыв появляется на сайте после проверки.</p>
+        <form method="post" action="/api/reviews.php" data-reviews-form>
+          <input type="hidden" name="page" value="/blog/skolko-laminata-nuzhno-raschet/" />
+          <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">
+            <label for="reviews-website">Не заполняйте это поле</label>
+            <input type="text" id="reviews-website" name="website" value="" tabindex="-1" autocomplete="off" />
+          </div>
+          <label for="reviews-name">Ваше имя</label>
+          <input type="text" id="reviews-name" name="name" required minlength="2" maxlength="30" autocomplete="name" />
+          <label for="reviews-text">Комментарий</label>
+          <textarea id="reviews-text" name="text" required minlength="10" maxlength="1000" rows="4" style="width:100%"></textarea>
+          <fieldset style="border:0;margin:12px 0 0;padding:0">
+            <legend style="font-size:14px;color:#a9a4bb">Оценка — по желанию</legend>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="0" checked /> без оценки</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="5" /> ★★★★★</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="4" /> ★★★★</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="3" /> ★★★</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="2" /> ★★</label>
+            <label><input type="radio" name="rating" value="1" /> ★</label>
+          </fieldset>
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px">
+            <button data-metric-goal="отзыв" type="submit">Отправить отзыв</button>
+            <span data-reviews-note style="font-size:13px;color:#a9a4bb">Публикуется после проверки.</span>
+          </div>
+        </form>
+      </section>
+      <script src="/js/reviews.js?v=42" defer></script>
+<!--SLOT:ads-before-footer-->
+    <!--/SLOT:ads-before-footer-->
+</main>
+
+  <section class="container section" aria-label="Другие инструменты"><h2 class="section-title">Другие инструменты</h2><div class="chips"><a class="chip" href="/calculators/finance/tax-freelancer/"><span>💼</span>Налог фрилансера</a><a class="chip" href="/calculators/finance/vacation-pay/"><span>🏖️</span>Отпускные</a><a class="chip" href="/calculators/finance/mortgage/"><span>🏠</span>Ипотека</a><a class="chip" href="/calculators/finance/deposit/"><span>💰</span>Калькулятор вкладов</a><a class="chip" href="/generators/resume/"><span>📄</span>Резюме</a><a class="chip" href="/generators/power-of-attorney/"><span>✍️</span>Доверенность</a><a class="chip" href="/generators/contract/"><span>📋</span>Договор</a><a class="chip" href="/generators/leave-request/"><span>🗓️</span>Заявление на отпуск</a><a class="chip" href="/converters/image-converter/"><span>🖼️</span>Сжатие изображений</a><a class="chip" href="/converters/csv-to-xlsx/"><span>📑</span>CSV → Excel</a><a class="chip" href="/converters/pdf-to-word/"><span>📄</span>PDF → Word</a><a class="chip" href="/games/"><span>🎮</span>Мини-игры</a><a class="chip" href="/converters/qr-generator/"><span>📱</span>QR-код</a><a class="chip" href="/calculators/finance/penalty/"><span>💳</span>Пеня</a><a class="chip" href="/calculators/finance/vat/"><span>🧾</span>НДС</a><a class="chip" href="/calculators/construction/brick/"><span>🧱</span>Кирпич</a><a class="chip" href="/calculators/finance/alimony/"><span>👪</span>Алименты</a><a class="chip" href="/calculators/construction/wallpaper/"><span>🧻</span>Обои</a><a class="chip" href="/calculators/construction/"><span>🏗️</span>Стройка и ремонт</a><a class="chip" href="/calculators/construction/tile/"><span>🔲</span>Плитка</a><a class="chip" href="/calculators/construction/laminate/"><span>🪵</span>Ламинат</a><a class="chip" href="/calculators/construction/plaster/"><span>🪨</span>Штукатурка</a><a class="chip" href="/calculators/construction/paint/"><span>🪣</span>Краска</a><a class="chip" href="/calculators/finance/"><span>🧮</span>Финансы и налоги</a><a class="chip" href="/calculators/finance/credit/"><span>🏦</span>Кредит</a><a class="chip" href="/calculators/finance/sick-leave/"><span>🤒</span>Больничный</a><a class="chip" href="/calculators/finance/maternity/"><span>👶</span>Декретные</a><a class="chip" href="/calculators/finance/ndfl/"><span>📊</span>НДФЛ и вычеты</a><a class="chip" href="/calculators/finance/ip-insurance/"><span>🧑‍💼</span>Взносы ИП</a><a class="chip" href="/calculators/finance/salary-delay/"><span>⏰</span>Задержка зарплаты</a><a class="chip" href="/calculators/finance/compound-interest/"><span>📈</span>Сложный процент</a><a class="chip" href="/calculators/finance/average-earnings/"><span>📅</span>Средний заработок</a><a class="chip" href="/generators/invoice/"><span>💳</span>Счёт</a><a class="chip" href="/generators/report/"><span>📊</span>Отчёт</a><a class="chip" href="/converters/dadata/"><span>🔎</span>DaData</a><a class="chip" href="/converters/seo-translit/"><span>🔤</span>SEO транслит</a></div></section>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Разделы сайта">
+        <a href="/calculators/">Калькуляторы</a>
+        <a href="/generators/">Документы</a>
+        <a href="/converters/">Конвертеры</a>
+        <a href="/blog/">Статьи и инструкции</a>
+        <a href="/reviews/">Отзывы</a>
+        <a href="/popular/">Популярное</a>
+
+        <a href="/glossary/">Глоссарий</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Служебные страницы">
+        <a href="/about/">О проекте</a>
+        <a href="/contact/">Контакты</a>
+        <a href="/privacy/">Конфиденциальность</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
+

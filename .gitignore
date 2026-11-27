@@ -116,6 +116,38 @@ _migration/backup/
 _migration/**/secrets.json
 _migration/**/*gsc-key*.json
 _migration/**/.htpasswd
+
+# ── Локальные артефакты и данные с секретами (27.11.2026) ──
+# Соцсети панели: telegram.json содержит токен бота — в git не попадает
+content/social/
+# Рабочие копии прода, дампы и материалы миграций (сотни МБ, машинно-специфичные)
+_migration/backup/
+_migration/cutover/
+_migration/cutover-*/
+_migration/deploy/
+_migration/covers-*/
+_migration/cover-auto-*/
+_migration/links-*/
+_migration/party-*/
+_migration/repair-*/
+_migration/cookie-consent-*/
+_migration/editor-*/
+_migration/editor-visual-*/
+_migration/ux-converter-*/
+_migration/conv-list-*/
+# Скриншоты-доказательства и демо-материалы (локальные, не код)
+shots/
+tools/semantics/
+widget-demo-desktop-tab/
+
+# Файлы с паролями БД (локальные копии wp-config и рабочие скрипты с явным паролем)
+_migration/CUTOVER.md
+_migration/hardening-*/backup/
+sweb-migration/panel-db-create.ps1
+sweb-migration/panel-db-rotate.ps1
+
+/7. Семантика/
+
 _migration/**/.env
 _migration/**/.env.*
 

@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 $path = 'C:\Users\krs3d\.cline\data\workspaces\chat\calc_docs\blog\index.html'
 
 # ── читаем, сохраняя BOM ──

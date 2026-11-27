@@ -1,0 +1,34 @@
+ССЫЛКИ И БЛОКИ НА СТРАНИЦАХ 2026-10-27 02:00:23
+Проверено страниц: 116
+Совпадений (всего / страниц):
+  header.css                0 /   0
+  home.css                  1 /   1
+  ads.css                   0 /   0
+  seo-article.css           0 /   0
+  bundle.css              465 / 116
+  print.css                36 /  36
+  metrica-goals.js          0 /   0
+  search-results.js         0 /   0
+  manifest                116 / 116
+  service-worker            0 /   0
+  search.html (ссылка)    1 /   1
+  action-bar                0 /   0
+  social-widget             0 /   0
+  share-под-h1          21 /   3
+  banner-слот           0 /   0
+  RSS                       1 /   1
+
+Имена слотов РСЯ (11):
+  banner-top                114
+  banner-footer             114
+  ads-before-footer         113
+  reviews                   103
+  ads-top                    83
+  banner-after-tool          82
+  ads-after-tool             82
+  banner-mid                 81
+  ads-mid                    81
+  ads-ad-bottom              10
+  ads-ad-top                  9
+
+Значения data-theme: {"light":1088,"dark":8}

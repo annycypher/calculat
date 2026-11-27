@@ -1,4 +1,4 @@
-# cdp-shot.ps1 — снимок страницы через DevTools Protocol (headless Chrome/Edge).
+﻿# cdp-shot.ps1 — снимок страницы через DevTools Protocol (headless Chrome/Edge).
 # Зачем: проверка «главная выглядит идентично» до/после инлайна home.css и склейки JS
 # (протокол PROMPT-PROFILE-MAIN-PAGE.md, шаги 1 и 5.5).
 #
@@ -14,7 +14,10 @@ param(
   [int]$Height = 0,
   [switch]$Mobile,
   [switch]$NoFullPage,
-  [string]$Cookie = ''
+  [string]$Cookie = '',
+  # -Eval: выполнить JS на странице до снимка и напечатать результат (JSON).
+  # Нужно для числовых проверок вёрстки: «плашка cookie не перекрывает подвал».
+  [string]$Eval = ''
 )
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
@@ -81,6 +84,12 @@ try {
   }
   Send-Cdp 'Page.navigate' @{ url = $Url } | Out-Null
   Start-Sleep -Milliseconds $WaitMs
+  if ($Eval -ne '') {
+    Send-Cdp 'Runtime.enable' @{} | Out-Null
+    $res = Send-Cdp 'Runtime.evaluate' @{ expression = $Eval; returnByValue = $true; awaitPromise = $true }
+    if ($res.result.exceptionDetails) { throw ('Ошибка JS: ' + $res.result.exceptionDetails.text) }
+    Write-Output ('eval: ' + ($res.result.result.value | ConvertTo-Json -Depth 10 -Compress))
+  }
   $shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png'; captureBeyondViewport = (-not $NoFullPage.IsPresent) }
   if (-not $shot.result.data) { throw 'CDP не вернул картинку' }
   $bytes = [Convert]::FromBase64String($shot.result.data)

@@ -21,7 +21,13 @@
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth;scroll-padding-top:96px}
-  body{background:var(--bg);color:var(--txt);font-family:'Manrope',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  /* Шаг 4-Б (28.10.2026), решение владельца: вернуть брендовый Manrope на главной.
+     До этого живое значение было системным стеком (bundle.css @755 body{…} + такая же строка
+     здесь по итогам шага 4-A). Инлайн-блок идёт в каскаде ПОСЛЕ bundle.css, поэтому шрифт
+     главной задаётся именно здесь; фолбэк — тот же системный стек, что в bundle.css body,
+     он сработает, пока woff2 не загрузился или если @font-face Manrope недоступен.
+     Сам bundle.css не менялся: остальные страницы сайта остаются на системном стеке. */
+  body{background:var(--bg);color:var(--txt);font-family:'Manrope',system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
   ::selection{background:rgba(167,139,250,.35)}
 
   /* ---------- Фон ---------- */
@@ -33,7 +39,7 @@
   @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-60px,40px) scale(1.12)}100%{transform:translate(50px,-50px) scale(.94)}}
   .cursor-light{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(520px circle at var(--mx,50%) var(--my,30%),rgba(167,139,250,.06),transparent 70%)}
   .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
 
   /* ---------- Стекло ---------- */
   .glass{
@@ -45,7 +51,7 @@
 
 
   /* ---------- Кнопки ---------- */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:13px;border:1px solid var(--line);font-family:'Manrope';font-weight:600;font-size:14.5px;cursor:pointer;text-decoration:none;transition:transform .25s,border-color .25s,background .25s,box-shadow .25s;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:10px;border:1px solid var(--line);font-family:'Manrope';font-weight:600;font-size:14.5px;cursor:pointer;text-decoration:none;transition:transform .25s,border-color .25s,background .25s,box-shadow .25s;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
   .btn:active{transform:scale(.97)}
   .btn-glass{background:var(--glass);color:var(--txt)}
   .btn-glass:hover{background:var(--glass-2);border-color:var(--line-2);transform:translateY(-2px)}
@@ -57,8 +63,10 @@
 
 
   /* ---------- HERO ---------- */
-  .hero{padding:150px 0 40px}
-  .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:100px;font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--vio)}
+  /* Живое значение (шаг 4-A): bundle.css @1553 .hero{padding:48px 0 32px} → нижний отступ 32 px;
+     верхний отступ даёт правило section[aria-label="Реклама"] ~ .hero ниже. */
+  .hero{padding:150px 0 32px}
+  .eyebrow{display:inline-block;align-items:center;gap:9px;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--vio)}
   .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--vio);animation:pulse 2.2s infinite}
   @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
   h1{font-family:'Unbounded';font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1.16}
@@ -68,14 +76,18 @@
   /* ---------- HERO: текст слева + баннер справа ---------- */
   .hero-row{display:flex;align-items:center;gap:40px}
   .hero-copy{flex:1 1 360px;min-width:280px;text-align:left}
-  .hero-copy h1{margin:20px 0 26px}
+  .hero-copy h1{margin:0 0 12px}
   .hero-copy .hero-actions{justify-content:flex-start}
   /* Ссылка на поиск с главной: в шапке поле короткое, поэтому даём заметный путь
      «не нашли нужный инструмент → поиск» прямо под кнопками героя. */
   .hero-hint{margin:16px 0 0;font-size:14.5px;color:var(--mut)}
   .hero-hint a{color:var(--vio);font-weight:600;text-decoration:none;border-bottom:1px dashed rgba(167,139,250,.5);padding-bottom:1px}
   .hero-hint a:hover{color:var(--txt);border-bottom-color:currentColor}
-  .hero-banner{flex:0 1 400px;margin:0;padding:10px;border-radius:24px}
+  /* Первый абзац под H1: из него поисковики собирают описание страницы.
+     Правило до 27.10.2026 жило ТОЛЬКО в инлайне прода — перенесено в источник (шаг 4). */
+  .hero-lead{max-width:560px;margin:12px 0 0;font-size:15.5px;line-height:1.6;color:var(--mut,#9a92b0)}
+  /* Живое значение (шаг 4-A): bundle.css @7448 .hero-banner{…margin:8px auto 0…}. */
+  .hero-banner{flex:0 1 400px;margin:8px auto 0;padding:10px;border-radius:16px}
 
   /* ---------- Баннер Calc и Doc (стоят рядом) ---------- */
   .duo{display:block;width:100%;height:auto}
@@ -90,13 +102,17 @@
   .s2{animation-delay:.7s}.s3{animation-delay:1.3s}.s4{animation-delay:1.9s}.s5{animation-delay:2.3s}
   @keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
   @media(prefers-reduced-motion:reduce){
-    .fl-calc,.fl-doc,.draw,.spark{animation:none}
+    .fl-calc,.fl-doc,.draw,.spark,.eyebrow i{animation:none}   /* утечка pulse (.eyebrow i) закрыта 28.10.2026, reconcile.md §8.7; .float гасится ниже — важен порядок каскада */
     .draw{stroke-dashoffset:0}
   }
 
   /* ---------- Три компактных инструмента ---------- */
   .tools{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:58px;perspective:1200px}
   .float{animation:float 7s ease-in-out infinite}
+  /* float гасим отдельным блоком ПОСЛЕ правила выше: при равной специфичности побеждает
+     позднее правило, поэтому .float в общем reduce-списке (строка 105) каскадом проигрывал.
+     Поймано пробой anim-census.js 28.10.2026, reconcile.md §8.7. */
+  @media(prefers-reduced-motion:reduce){.float{animation:none}}
   .f-2{animation-delay:1.4s}
   .f-3{animation-delay:2.8s}
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
@@ -120,6 +136,10 @@
   .t-res .sub b{color:var(--txt);white-space:nowrap}
   .t-actions{display:flex;gap:8px;margin-top:auto}
   .t-actions .btn{flex:1}
+
+  /* Ссылка «Все калькуляторы» под кнопками ипотечного мини-инструмента (26.09.2026). */
+  .t-all{display:block;margin-top:10px;padding-top:9px;border-top:1px solid var(--line);text-align:center;font-size:12.5px;font-weight:600;color:var(--vio);text-decoration:none}
+  .t-all:hover{text-decoration:underline}
 
   /* QR */
   .qr-view{display:none;flex-direction:column;align-items:center;gap:9px}
@@ -191,7 +211,7 @@
   .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1)}
   .js .reveal.vis{opacity:1;transform:none}
 
-  .toast{position:fixed;bottom:28px;left:50%;transform:translate(-50%,20px);z-index:80;padding:12px 20px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:10px;opacity:0;pointer-events:none;transition:.35s cubic-bezier(.2,.7,.3,1)}
+  .toast{position:fixed;bottom:28px;left:50%;transform:translate(-50%,20px);z-index:80;border-radius:10px;padding:12px 20px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:10px;opacity:0;pointer-events:none;transition:.35s cubic-bezier(.2,.7,.3,1)}
   .toast svg{color:var(--vio)}
   .toast.show{opacity:1;transform:translate(-50%,0)}
   .to-top{position:fixed;bottom:26px;right:26px;z-index:60;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;cursor:pointer;color:var(--txt);opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s}
@@ -207,13 +227,14 @@
     .tools{grid-template-columns:1fr;gap:14px}
     .float{animation:none}
     .hero{padding-top:130px}
-    .steps{grid-template-columns:1fr;gap:26px}
     .hero-row{flex-direction:column;text-align:center;gap:30px}
     .hero-copy{text-align:center;min-width:auto;flex:1 1 auto}   /* в колонке flex-basis 360px = высота → пустота перед баннером */
     .hero-copy .hero-actions{justify-content:center}
     .hero-banner{flex:none;width:min(520px,94vw)}
   }
   @media(max-width:760px){
+    /* Живое (шаг 4-A, проба 768): прод держит .steps в 3 колонки до 760, а не до 960. */
+    .steps{grid-template-columns:1fr;gap:26px}
     .stats{flex-direction:column;gap:16px}
     .stat + .stat{border-left:none;border-top:1px solid var(--line);padding-top:16px}
     .stat{padding:0}
@@ -255,9 +276,9 @@
        стоит пустой div.ad-slot-box (display:none), который ломает соседний селектор. */
     section[aria-label="Реклама"]{padding:100px 0 8px}
     section[aria-label="Реклама"] ~ .hero{padding-top:40px}
-    .ad-slot{min-height:96px;padding:18px;display:flex;align-items:center;justify-content:center;border-radius:16px;
+    .ad-slot{min-height:100px;padding:18px;display:grid;align-items:center;justify-content:center;border-radius:10px;
       border:1px dashed var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02))}
-    .ad-label{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+    .ad-label{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
     @media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:760px){.grid{grid-template-columns:1fr}}
   
@@ -294,6 +315,8 @@
    Их вставляет js/ui.js: поиск, «Популярное», «Другие инструменты»,
    cookie-баннер, панель действий. Классы повторяют разметку ui.js,
    но оформлены под тёмное стекло. */
+/* Живое значение (шаг 4-A): home-inline.css:120 .container{max-width:1180px} — последний слой каскада;
+   bundle.css @1104 даёт var(--maxw)=1120 (--maxw объявлен в bundle.css @317). */
 .container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
 /* ui.js вставляет секции с .container уже внутри main.wrap — не сужаем их повторно */
 .wrap .container{max-width:none;padding:0}
@@ -321,7 +344,11 @@
 .act-btn:active{transform:translateY(0)}
 .act-btn svg{width:20px;height:20px}
 .act-btn[hidden]{display:none!important}
-@media(max-width:640px){.action-bar{flex-direction:row;right:12px;bottom:12px;left:12px;justify-content:flex-end}}
+/* Мобильная главная (27.10.2026): после реконсиляции здесь остаётся только .action-bar —
+   .grid 1fr и .steps 1fr/gap 26 уже дают @media 760 и 960 теми же значениями, дубли убраны. */
+@media(max-width:640px){
+  .action-bar{flex-direction:row;right:12px;bottom:12px;left:12px;justify-content:flex-end}
+}
 @media(max-width:760px){.container{padding:0 18px}}
 /* Панель действий дублирует кнопку «наверх», поэтому плавающую стрелку скрываем,
    а тост поднимаем — иначе он перекрывает панель на мобильных. */

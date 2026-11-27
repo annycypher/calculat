@@ -1,0 +1,3 @@
+﻿101: <link rel="stylesheet" href="/calculators/finance/dosrochnoe/dosrochnoe.css?v=44" />
+205: <!-- ВИД КАЛЬКУЛЯТОРА (вариант «б»): стили в /calculators/finance/dosrochnoe/dosrochnoe.css -->
+489: <script type="module" src="/js/calc-dosrochnoe.min.js?v=46"></script>

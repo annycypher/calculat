@@ -240,8 +240,8 @@
      Цифры «доезжают» до значения, когда блок попал в вьюпорт, дальше раз в минуту
      подтягиваются свежие данные. Если счётчик недоступен (нет PHP, офлайн, открыт
      локальный файл), остаётся последнее известное значение из localStorage. */
-  const stVisits = $('stVisits'), stTools = $('stTools'), stVisitsLabel = $('stVisitsLabel');
-  const STATS_CACHE = 'calcdoc-stats-v1';
+  const stVisits = $('stVisitsTotal'), stTools = $('stTools'), stVisitsLabel = $('stVisitsLabel');
+  const STATS_CACHE = 'calcdoc-stats-v2';
 
   if (stVisits || stTools){
     let pending = null, visible = false, shown = false;
@@ -306,12 +306,16 @@
     }
     function apply(data, mode){
       if(!data) return;
-      /* Число на главной — посетители за сутки: берём users, если он есть, иначе visits
-         (это одно и то же число; users добавлен в ответ для понятности). */
-      const users = (typeof data.users === 'number') ? data.users : data.visits;
-      if(stVisits && typeof users === 'number') applyValue(stVisits, users, mode, setVisitsWord);
+      /* Число на главной — пользователи за всё время (Метрика, поле users_all_time).
+         Если значения нет (кэш пуст/API не ответил) — прячем секцию целиком. */
+      const total = (typeof data.users_all_time === 'number' && data.users_all_time > 0) ? data.users_all_time : null;
+      if(stVisits){
+        const box = stVisits.closest('.stat');
+        if(total === null){ if(box && !box.hidden) box.hidden = true; }
+        else { if(box && box.hidden) box.hidden = false; applyValue(stVisits, total, mode); }
+      }
       if(stTools && typeof data.tools === 'number' && data.tools > 0) applyValue(stTools, data.tools, mode);
-      cacheWrite({ visits: data.visits, tools: data.tools, date: data.date });
+      cacheWrite({ users_all_time: total, tools: data.tools, date: data.date });
     }
     function flush(){
       if(!pending || !visible) return;
@@ -333,7 +337,12 @@
     const cachedStats = cacheRead();
     if(cachedStats){
       if(stTools && typeof cachedStats.tools === 'number') applyValue(stTools, cachedStats.tools, 'silent');
-      if(stVisits && typeof cachedStats.visits === 'number' && cachedStats.date === todayKey()) applyValue(stVisits, cachedStats.visits, 'silent');
+      const cTotal = (typeof cachedStats.users_all_time === 'number' && cachedStats.users_all_time > 0) ? cachedStats.users_all_time : null;
+      if(stVisits){
+        const box = stVisits.closest('.stat');
+        if(cTotal === null){ if(box && !box.hidden) box.hidden = true; }
+        else { if(box && box.hidden) box.hidden = false; applyValue(stVisits, cTotal, 'silent'); }
+      }
     }
 
     // Свежие числа присылает js/ui.js (он же учитывает текущий визит).

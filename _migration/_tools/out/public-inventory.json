@@ -1,0 +1,4256 @@
+{
+    "generated_at": "2026-10-27 01:57:08",
+    "sitemap": {
+        "local_counts": {
+            "sitemap.xml": 106,
+            "sitemap-units.xml": 20
+        },
+        "prod_counts": {
+            "sitemap.xml": 106,
+            "sitemap-units.xml": 20
+        }
+    },
+    "js_usage": {
+        "reviews.js": 103,
+        "home-bundle.min.js": 1,
+        "ui-bundle.min.js": 115,
+        "contact.min.js": 1,
+        "calc-tax-freelancer.min.js": 1,
+        "calc-vacation-pay.min.js": 1,
+        "calc-mortgage.min.js": 1,
+        "calc-deposit.min.js": 1,
+        "gen-power-of-attorney.min.js": 1,
+        "gen-contract.min.js": 1,
+        "gen-leave-request.min.js": 1,
+        "convert-image.min.js": 1,
+        "convert-csv-xlsx.min.js": 1,
+        "convert-pdf-docx.min.js": 1,
+        "convert-ocr.min.js": 1,
+        "gen-resume.min.js": 1,
+        "calc-penalty.min.js": 1,
+        "calc-vat.min.js": 1,
+        "calc-brick.min.js": 1,
+        "calc-alimony.min.js": 1,
+        "calc-wallpaper.min.js": 1,
+        "gen-invoice.min.js": 1,
+        "gen-report.min.js": 1,
+        "dadata.min.js": 1,
+        "calc-tile.min.js": 1,
+        "calc-laminate.min.js": 1,
+        "calc-plaster.min.js": 1,
+        "calc-paint.min.js": 1,
+        "calc-credit.min.js": 1,
+        "calc-sick-leave.min.js": 1,
+        "calc-maternity.min.js": 1,
+        "calc-ndfl.min.js": 1,
+        "calc-ip-insurance.min.js": 1,
+        "calc-salary-delay.min.js": 1,
+        "calc-compound-interest.min.js": 1,
+        "calc-average-earnings.min.js": 1,
+        "game-extras.min.js": 3,
+        "game-water.min.js": 1,
+        "convert-qr.min.js": 1,
+        "convert-seo-translit.min.js": 1,
+        "unit-converter.min.js": 1,
+        "calc-fuel.min.js": 1,
+        "calc-ownership.min.js": 1,
+        "calc-osago.min.js": 1,
+        "calc-customs.min.js": 1,
+        "popular-page.min.js": 1,
+        "calc-dosrochnoe.min.js": 1
+    },
+    "js_versions": {
+        "reviews.js": [
+            39,
+            42
+        ],
+        "home-bundle.min.js": [
+            58
+        ],
+        "bundle.css": [
+            65,
+            66,
+            61,
+            62
+        ],
+        "home-inline.css": [
+            1
+        ],
+        "ui-bundle.min.js": [
+            55
+        ],
+        "contact.min.js": [
+            43
+        ],
+        "calc-tax-freelancer.min.js": [
+            43
+        ],
+        "print.css": [
+            42
+        ],
+        "calc-vacation-pay.min.js": [
+            43
+        ],
+        "calc-mortgage.min.js": [
+            43
+        ],
+        "calc-deposit.min.js": [
+            43
+        ],
+        "gen-power-of-attorney.min.js": [
+            43
+        ],
+        "gen-contract.min.js": [
+            43
+        ],
+        "gen-leave-request.min.js": [
+            43
+        ],
+        "convert-image.min.js": [
+            43
+        ],
+        "convert-csv-xlsx.min.js": [
+            43
+        ],
+        "convert-pdf-docx.min.js": [
+            43
+        ],
+        "convert-ocr.min.js": [
+            1
+        ],
+        "gen-resume.min.js": [
+            43
+        ],
+        "calc-penalty.min.js": [
+            43
+        ],
+        "calc-vat.min.js": [
+            43
+        ],
+        "calc-brick.min.js": [
+            43
+        ],
+        "calc-alimony.min.js": [
+            43
+        ],
+        "calc-wallpaper.min.js": [
+            43
+        ],
+        "gen-invoice.min.js": [
+            44
+        ],
+        "gen-report.min.js": [
+            44
+        ],
+        "dadata.min.js": [
+            43
+        ],
+        "calc-tile.min.js": [
+            43
+        ],
+        "calc-laminate.min.js": [
+            43
+        ],
+        "calc-plaster.min.js": [
+            43
+        ],
+        "calc-paint.min.js": [
+            43
+        ],
+        "calc-credit.min.js": [
+            43
+        ],
+        "calc-sick-leave.min.js": [
+            43
+        ],
+        "calc-maternity.min.js": [
+            43
+        ],
+        "calc-ndfl.min.js": [
+            43
+        ],
+        "calc-ip-insurance.min.js": [
+            43
+        ],
+        "calc-salary-delay.min.js": [
+            43
+        ],
+        "calc-compound-interest.min.js": [
+            43
+        ],
+        "calc-average-earnings.min.js": [
+            43
+        ],
+        "game-extras.min.js": [
+            43
+        ],
+        "games.css": [
+            42
+        ],
+        "game-water.min.js": [
+            43
+        ],
+        "convert-qr.min.js": [
+            43
+        ],
+        "convert-seo-translit.min.js": [
+            43
+        ],
+        "unit-converter.min.js": [
+            2
+        ],
+        "calc-fuel.min.js": [
+            43
+        ],
+        "calc-ownership.min.js": [
+            43
+        ],
+        "calc-osago.min.js": [
+            43
+        ],
+        "calc-customs.min.js": [
+            43
+        ],
+        "popular-page.min.js": [
+            43
+        ],
+        "calc-dosrochnoe.min.js": [
+            47
+        ],
+        "dosrochnoe.css": [
+            45
+        ]
+    },
+    "css_usage": {
+        "bundle.css": 232,
+        "home-inline.css": 2,
+        "print.css": 36,
+        "games.css": 3,
+        "dosrochnoe.css": 1
+    },
+    "slots": {
+        "total": 872,
+        "by_page": {
+            "https://calc-doc.ru/": 11,
+            "https://calc-doc.ru/blog/": 9,
+            "https://calc-doc.ru/blog/otpusknye/": 9,
+            "https://calc-doc.ru/blog/avto-rashod-topliva/": 9,
+            "https://calc-doc.ru/blog/avto-vladenie/": 9,
+            "https://calc-doc.ru/blog/avto-osago-kbm/": 9,
+            "https://calc-doc.ru/blog/nalogovy-vychet-kvartira/": 9,
+            "https://calc-doc.ru/blog/kak-sostavit-raspisku/": 9,
+            "https://calc-doc.ru/contact/": 9,
+            "https://calc-doc.ru/reviews/": 0,
+            "https://calc-doc.ru/blog/obem-sistemy-otopleniya-raschet/": 9,
+            "https://calc-doc.ru/blog/gidrostrelka-raschet/": 9,
+            "https://calc-doc.ru/blog/teploventilyator-vulkan/": 9,
+            "https://calc-doc.ru/blog/moshchnost-kotla-raschet/": 9,
+            "https://calc-doc.ru/blog/diametr-trub-otopleniya-raschet/": 9,
+            "https://calc-doc.ru/blog/rasshiritelnyy-bak-podbor/": 9,
+            "https://calc-doc.ru/blog/cirkulyacionnyy-nasos-podbor/": 9,
+            "https://calc-doc.ru/blog/neustoyka-alimenty/": 9,
+            "https://calc-doc.ru/blog/sokrashchenie-sroka-ili-platezh/": 9,
+            "https://calc-doc.ru/blog/gibridnaya-strategiya-dosrochnogo/": 9,
+            "https://calc-doc.ru/blog/dosrochno-ili-na-vklad/": 9,
+            "https://calc-doc.ru/blog/kak-oformit-dosrochnoe-pogashenie/": 9,
+            "https://calc-doc.ru/blog/kombinirovannoe-dosrochnoe-pogashenie/": 9,
+            "https://calc-doc.ru/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/": 5,
+            "https://calc-doc.ru/blog/vznosy-ip-2026/": 7,
+            "https://calc-doc.ru/glossary/effektivnaya-stavka.html": 3,
+            "https://calc-doc.ru/glossary/slozhnyy-procent.html": 3,
+            "https://calc-doc.ru/glossary/pervonachalnyy-vznos.html": 3,
+            "https://calc-doc.ru/glossary/psk-polnaya-stoimost-kredita.html": 3,
+            "https://calc-doc.ru/glossary/nalogovyy-vychet.html": 3,
+            "https://calc-doc.ru/glossary/ndfl.html": 3,
+            "https://calc-doc.ru/glossary/klyuchevaya-stavka-cb.html": 3,
+            "https://calc-doc.ru/glossary/kapitalizaciya-procentov.html": 3,
+            "https://calc-doc.ru/glossary/differencirovannyy-platezh.html": 3,
+            "https://calc-doc.ru/glossary/annuitetnyy-platezh.html": 3,
+            "https://calc-doc.ru/glossary/": 2,
+            "https://calc-doc.ru/blog/nalogovy-vychet-i-dosrochnoe/": 9,
+            "https://calc-doc.ru/calculators/finance/tax-freelancer/": 9,
+            "https://calc-doc.ru/calculators/finance/vacation-pay/": 9,
+            "https://calc-doc.ru/calculators/finance/mortgage/": 11,
+            "https://calc-doc.ru/calculators/finance/deposit/": 11,
+            "https://calc-doc.ru/generators/power-of-attorney/": 9,
+            "https://calc-doc.ru/generators/contract/": 9,
+            "https://calc-doc.ru/generators/leave-request/": 9,
+            "https://calc-doc.ru/converters/image-converter/": 9,
+            "https://calc-doc.ru/converters/csv-to-xlsx/": 9,
+            "https://calc-doc.ru/converters/pdf-to-word/": 9,
+            "https://calc-doc.ru/converters/ocr/": 9,
+            "https://calc-doc.ru/generators/resume/": 9,
+            "https://calc-doc.ru/calculators/finance/penalty/": 9,
+            "https://calc-doc.ru/calculators/finance/vat/": 11,
+            "https://calc-doc.ru/calculators/construction/brick/": 9,
+            "https://calc-doc.ru/calculators/finance/alimony/": 9,
+            "https://calc-doc.ru/calculators/construction/wallpaper/": 9,
+            "https://calc-doc.ru/generators/invoice/": 9,
+            "https://calc-doc.ru/generators/report/": 9,
+            "https://calc-doc.ru/converters/dadata/": 9,
+            "https://calc-doc.ru/calculators/construction/": 9,
+            "https://calc-doc.ru/calculators/construction/tile/": 9,
+            "https://calc-doc.ru/calculators/construction/laminate/": 9,
+            "https://calc-doc.ru/calculators/construction/plaster/": 9,
+            "https://calc-doc.ru/calculators/construction/paint/": 9,
+            "https://calc-doc.ru/calculators/finance/": 9,
+            "https://calc-doc.ru/calculators/finance/credit/": 11,
+            "https://calc-doc.ru/calculators/finance/sick-leave/": 9,
+            "https://calc-doc.ru/calculators/finance/maternity/": 9,
+            "https://calc-doc.ru/calculators/finance/ndfl/": 9,
+            "https://calc-doc.ru/calculators/finance/ip-insurance/": 9,
+            "https://calc-doc.ru/calculators/finance/salary-delay/": 9,
+            "https://calc-doc.ru/calculators/finance/compound-interest/": 9,
+            "https://calc-doc.ru/calculators/finance/average-earnings/": 9,
+            "https://calc-doc.ru/games/": 9,
+            "https://calc-doc.ru/games/2048/": 9,
+            "https://calc-doc.ru/games/bubble/": 9,
+            "https://calc-doc.ru/games/water/": 9,
+            "https://calc-doc.ru/converters/qr-generator/": 9,
+            "https://calc-doc.ru/converters/seo-translit/": 9,
+            "https://calc-doc.ru/converters/unit-converter/": 9,
+            "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-funty/": 4,
+            "https://calc-doc.ru/converters/unit-converter/funty-v-kilogrammy/": 4,
+            "https://calc-doc.ru/converters/unit-converter/kilometry-v-mili/": 4,
+            "https://calc-doc.ru/converters/unit-converter/mili-v-kilometry/": 4,
+            "https://calc-doc.ru/converters/unit-converter/santimetry-v-dyuymy/": 4,
+            "https://calc-doc.ru/converters/unit-converter/dyuymy-v-santimetry/": 4,
+            "https://calc-doc.ru/converters/unit-converter/metry-v-futy/": 4,
+            "https://calc-doc.ru/converters/unit-converter/futy-v-metry/": 4,
+            "https://calc-doc.ru/converters/unit-converter/celsiy-v-farengeyt/": 4,
+            "https://calc-doc.ru/converters/unit-converter/farengeyt-v-celsiy/": 4,
+            "https://calc-doc.ru/privacy/": 0,
+            "https://calc-doc.ru/calculators/": 9,
+            "https://calc-doc.ru/calculators/auto/": 9,
+            "https://calc-doc.ru/calculators/engineering/": 9,
+            "https://calc-doc.ru/calculators/engineering/otoplenie-obem/": 9,
+            "https://calc-doc.ru/calculators/engineering/gidrostrelka/": 9,
+            "https://calc-doc.ru/calculators/engineering/vulkan/": 9,
+            "https://calc-doc.ru/calculators/auto/fuel/": 11,
+            "https://calc-doc.ru/calculators/auto/ownership/": 11,
+            "https://calc-doc.ru/calculators/auto/osago/": 11,
+            "https://calc-doc.ru/calculators/auto/customs/": 11,
+            "https://calc-doc.ru/generators/": 9,
+            "https://calc-doc.ru/generators/auto/": 9,
+            "https://calc-doc.ru/generators/auto/raspiska/": 9,
+            "https://calc-doc.ru/converters/": 9,
+            "https://calc-doc.ru/about/": 9,
+            "https://calc-doc.ru/popular/": 9,
+            "https://calc-doc.ru/calculators/finance/dosrochnoe/": 10,
+            "https://calc-doc.ru/converters/unit-converter/milligrammy-v-grammy/": 4,
+            "https://calc-doc.ru/converters/unit-converter/milligrammy-v-kilogrammy/": 4,
+            "https://calc-doc.ru/converters/unit-converter/milligrammy-v-tonny/": 4,
+            "https://calc-doc.ru/converters/unit-converter/milligrammy-v-uncii/": 4,
+            "https://calc-doc.ru/converters/unit-converter/milligrammy-v-funty/": 4,
+            "https://calc-doc.ru/converters/unit-converter/grammy-v-milligrammy/": 4,
+            "https://calc-doc.ru/converters/unit-converter/grammy-v-tonny/": 4,
+            "https://calc-doc.ru/converters/unit-converter/grammy-v-funty/": 4,
+            "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-milligrammy/": 4,
+            "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-tonny/": 4
+        }
+    },
+    "metrika_ids": {
+        "112558731": 96
+    },
+    "flags": {
+        "dark": 116,
+        "action_bar": 116,
+        "share": 3,
+        "search": 0,
+        "pwa": 116,
+        "ads": 0,
+        "metrika": 96
+    },
+    "pages": [
+        {
+            "url": "https://calc-doc.ru/",
+            "group": "main",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/index.html",
+            "exists": true,
+            "bytes": 118651,
+            "title": "Онлайн-калькуляторы и документы — бесплатно | CalcDoc",
+            "h1": "Онлайн-калькуляторы, конвертеры и <em>документы</em>",
+            "description": "29 калькуляторов, 7 генераторов документов и 8 конвертеров — бесплатно и без регистрации. Расчёты и готовые PDF прямо в браузере, на телефоне и компьютере.",
+            "canonical": "https://calc-doc.ru/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 5
+        },
+        {
+            "url": "https://calc-doc.ru/blog/",
+            "group": "blog-list",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/index.html",
+            "exists": true,
+            "bytes": 59119,
+            "title": "Блог CalcDoc — инструкции по расчётам с примерами",
+            "h1": "Статьи и инструкции",
+            "description": "Пошаговые инструкции: отпускные, налоговый вычет, досрочное погашение, отопление и авто. Формулы, примеры с цифрами и калькуляторы для проверки.",
+            "canonical": "https://calc-doc.ru/blog/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/otpusknye/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/otpusknye/index.html",
+            "exists": true,
+            "bytes": 55674,
+            "title": "Как рассчитать отпускные в 2026 году — формула и примеры",
+            "h1": "Как рассчитать отпускные: формула и примеры",
+            "description": "Как рассчитать отпускные: формула среднего дневного заработка, что входит в расчёт, примеры с цифрами и проверка результата на калькуляторе.",
+            "canonical": "https://calc-doc.ru/blog/otpusknye/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/avto-rashod-topliva/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/avto-rashod-topliva/index.html",
+            "exists": true,
+            "bytes": 45055,
+            "title": "Как рассчитать расход топлива автомобиля — метод и формула",
+            "h1": "Как рассчитать расход топлива автомобиля",
+            "description": "Как рассчитать расход топлива автомобиля: формула, замер по полному баку, почему борткомпьютер врёт и как снизить расход. Пошагово с примером.",
+            "canonical": "https://calc-doc.ru/blog/avto-rashod-topliva/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/avto-vladenie/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/avto-vladenie/index.html",
+            "exists": true,
+            "bytes": 48816,
+            "title": "Сколько реально стоит владеть автомобилем в 2026 году",
+            "h1": "Сколько реально стоит владеть автомобилем",
+            "description": "Сколько реально стоит владеть автомобилем: топливо, страховка, налог, ТО, шины и амортизация. Считаем цену километра и месяца владения в 2026 году.",
+            "canonical": "https://calc-doc.ru/blog/avto-vladenie/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/avto-osago-kbm/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/avto-osago-kbm/index.html",
+            "exists": true,
+            "bytes": 47407,
+            "title": "КБМ в ОСАГО: как копить скидку за безаварийность",
+            "h1": "КБМ в ОСАГО: как копить скидку за безаварийность",
+            "description": "КБМ в ОСАГО (бонус-малус) — скидка за безаварийность до 54%. Как считается класс, где проверить свой КБМ и как восстановить его через РСА. Просто о главном.",
+            "canonical": "https://calc-doc.ru/blog/avto-osago-kbm/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/nalogovy-vychet-kvartira/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/nalogovy-vychet-kvartira/index.html",
+            "exists": true,
+            "bytes": 47002,
+            "title": "Налоговый вычет за квартиру — сколько вернут в 2026",
+            "h1": "Налоговый вычет за квартиру: сколько можно вернуть и как получить",
+            "description": "Налоговый вычет за квартиру: до 260 000 ₽ возврата и до 390 000 ₽ за проценты по ипотеке, документы, сроки и пошаговая инструкция без ошибок.",
+            "canonical": "https://calc-doc.ru/blog/nalogovy-vychet-kvartira/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/kak-sostavit-raspisku/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/kak-sostavit-raspisku/index.html",
+            "exists": true,
+            "bytes": 67013,
+            "title": "Как составить расписку о получении денег — образец",
+            "h1": "Как правильно составить расписку о получении денег",
+            "description": "Как правильно составить расписку о получении денег: что указать, как описать сумму, проценты, срок и пени. Ошибки, из-за которых суд не взыщет долг.",
+            "canonical": "https://calc-doc.ru/blog/kak-sostavit-raspisku/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/contact/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/contact/index.html",
+            "exists": true,
+            "bytes": 35892,
+            "title": "Контакты CalcDoc: обратная связь, поддержка и почта",
+            "h1": "Контакты",
+            "description": "Контакты CalcDoc: форма обратной связи, почта info@calc-doc.ru и ответ в течение рабочего дня. Пишите об ошибках в расчётах и предлагайте новые инструменты.",
+            "canonical": "https://calc-doc.ru/contact/",
+            "og_image": null,
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/reviews/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/reviews/index.html",
+            "exists": true,
+            "bytes": 34919,
+            "title": "Отзывы о CalcDoc — оценки и мнения пользователей",
+            "h1": "Отзывы о CalcDoc",
+            "description": "Отзывы о калькуляторах и генераторах CalcDoc: 5 отзывов, средняя оценка 4,8 из 5. Расскажите, какой инструмент вам помог, — отзыв публикуется после проверки.",
+            "canonical": "https://calc-doc.ru/reviews/",
+            "og_image": null,
+            "slots": 0,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/obem-sistemy-otopleniya-raschet/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/obem-sistemy-otopleniya-raschet/index.html",
+            "exists": true,
+            "bytes": 48199,
+            "title": "Объём системы отопления — расчёт радиаторов и труб",
+            "h1": "Объём системы отопления — расчёт по компонентам",
+            "description": "Объём системы отопления: теплоноситель в радиаторах, трубах, котле и тёплом поле. Методика расчёта, пример на 111 литров и онлайн-калькулятор.",
+            "canonical": "https://calc-doc.ru/blog/obem-sistemy-otopleniya-raschet/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/gidrostrelka-raschet/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/gidrostrelka-raschet/index.html",
+            "exists": true,
+            "bytes": 48655,
+            "title": "Гидрострелка — расчёт диаметра по мощности котла",
+            "h1": "Расчёт гидрострелки — диаметр по мощности котла",
+            "description": "Расчёт гидрострелки по мощности котла: формула диаметра через расход и скорость, таблица типоразмеров DN50–DN150, ошибки монтажа и онлайн-калькулятор.",
+            "canonical": "https://calc-doc.ru/blog/gidrostrelka-raschet/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/teploventilyator-vulkan/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/teploventilyator-vulkan/index.html",
+            "exists": true,
+            "bytes": 50322,
+            "title": "Тепловентилятор для цеха — расчёт мощности и кабеля",
+            "h1": "Тепловентилятор для цеха — расчёт мощности по теплопотерям",
+            "description": "Тепловентилятор для цеха: расчёт мощности по теплопотерям и объёму, ток и сечение кабеля, подбор модели «Вулкан». Формулы, пример и калькулятор.",
+            "canonical": "https://calc-doc.ru/blog/teploventilyator-vulkan/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/moshchnost-kotla-raschet/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/moshchnost-kotla-raschet/index.html",
+            "exists": true,
+            "bytes": 49081,
+            "title": "Мощность котла отопления — расчёт по площади и объёму",
+            "h1": "Расчёт мощности котла отопления",
+            "description": "Расчёт мощности котла отопления: по площади, по объёму с поправкой на климат и по теплопотерям. Формулы, примеры и онлайн-калькулятор для дома.",
+            "canonical": "https://calc-doc.ru/blog/moshchnost-kotla-raschet/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/diametr-trub-otopleniya-raschet/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/diametr-trub-otopleniya-raschet/index.html",
+            "exists": true,
+            "bytes": 49417,
+            "title": "Расчёт диаметра труб отопления — таблица DN",
+            "h1": "Расчёт диаметра труб отопления",
+            "description": "Расчёт диаметра труб отопления по расходу теплоносителя и скорости: формула, таблица подбора DN по мощности, последствия ошибок — шум и недогрев.",
+            "canonical": "https://calc-doc.ru/blog/diametr-trub-otopleniya-raschet/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/rasshiritelnyy-bak-podbor/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/rasshiritelnyy-bak-podbor/index.html",
+            "exists": true,
+            "bytes": 48131,
+            "title": "Расширительный бак — расчёт объёма и давления",
+            "h1": "Расширительный бак — расчёт объёма и настройка",
+            "description": "Подбор расширительного бака: формула объёма с коэффициентом расширения, давление и зарядка. Пример на 112 литров и онлайн-калькулятор подбора.",
+            "canonical": "https://calc-doc.ru/blog/rasshiritelnyy-bak-podbor/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/cirkulyacionnyy-nasos-podbor/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/cirkulyacionnyy-nasos-podbor/index.html",
+            "exists": true,
+            "bytes": 49624,
+            "title": "Циркуляционный насос — расчёт напора и расхода",
+            "h1": "Циркуляционный насос — расчёт напора и подбора",
+            "description": "Расчёт циркуляционного насоса: расход по мощности котла, напор по сопротивлению системы, формулы, таблица и типичные ошибки монтажа. Плюс онлайн-калькулятор.",
+            "canonical": "https://calc-doc.ru/blog/cirkulyacionnyy-nasos-podbor/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/neustoyka-alimenty/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/neustoyka-alimenty/index.html",
+            "exists": true,
+            "bytes": 61652,
+            "title": "Неустойка по алиментам — как рассчитать и взыскать",
+            "h1": "Неустойка по алиментам: как рассчитать и взыскать",
+            "description": "Неустойка по алиментам — 0,1% за каждый день просрочки по ст. 115 СК РФ. Формула, пример с цифрами, вина плательщика, срок давности и порядок взыскания.",
+            "canonical": "https://calc-doc.ru/blog/neustoyka-alimenty/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/sokrashchenie-sroka-ili-platezh/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/sokrashchenie-sroka-ili-platezh/index.html",
+            "exists": true,
+            "bytes": 53237,
+            "title": "Сокращение срока или уменьшение платежа — что выгоднее",
+            "h1": "Сокращение срока или уменьшение платежа — что выгоднее",
+            "description": "Досрочка 500 000 ₽ на кредите 3 000 000 ₽ под 18%: экономия 5 408 815 ₽ при сокращении срока и 1 345 056 ₽ при уменьшении платежа. Механика, гибрид.",
+            "canonical": "https://calc-doc.ru/blog/sokrashchenie-sroka-ili-platezh/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/gibridnaya-strategiya-dosrochnogo/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/gibridnaya-strategiya-dosrochnogo/index.html",
+            "exists": true,
+            "bytes": 51683,
+            "title": "Гибридная стратегия досрочного погашения кредита",
+            "h1": "Гибридная стратегия — уменьшение платежа при сохранении суммы внесения",
+            "description": "Гибридная стратегия досрочного погашения: часть платежа сокращает срок, часть уменьшает платёж. Сравнение со классическими схемами и расчёт экономии.",
+            "canonical": "https://calc-doc.ru/blog/gibridnaya-strategiya-dosrochnogo/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/dosrochno-ili-na-vklad/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/dosrochno-ili-na-vklad/index.html",
+            "exists": true,
+            "bytes": 51894,
+            "title": "Досрочно погасить кредит или положить на вклад",
+            "h1": "Досрочное погашение или вклад — куда направить свободные деньги",
+            "description": "500 000 ₽ в досрочку на кредите под 18% экономят 90 000 ₽ в год, вклад под 16% даёт 80 000 ₽ до налога. Критерии выбора: доходность, риск, ликвидность.",
+            "canonical": "https://calc-doc.ru/blog/dosrochno-ili-na-vklad/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/kak-oformit-dosrochnoe-pogashenie/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/kak-oformit-dosrochnoe-pogashenie/index.html",
+            "exists": true,
+            "bytes": 53223,
+            "title": "Как оформить досрочное погашение кредита — 353-ФЗ",
+            "h1": "Оформление досрочного погашения — порядок и нюансы",
+            "description": "Порядок досрочного погашения по 353-ФЗ: уведомление за 30 дней, способ пересчёта в заявлении, внесение в дату платежа, сверка графика. Четыре шага.",
+            "canonical": "https://calc-doc.ru/blog/kak-oformit-dosrochnoe-pogashenie/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/kombinirovannoe-dosrochnoe-pogashenie/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/kombinirovannoe-dosrochnoe-pogashenie/index.html",
+            "exists": true,
+            "bytes": 52990,
+            "title": "Комбинированное досрочное погашение — схема и расчёт",
+            "h1": "Комбинированное досрочное погашение — чередование стратегий",
+            "description": "Комбинированное досрочное погашение — чередование способов пересчёта: крупные суммы в сокращение срока, регулярные доплаты в уменьшение платежа.",
+            "canonical": "https://calc-doc.ru/blog/kombinirovannoe-dosrochnoe-pogashenie/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/index.html",
+            "exists": true,
+            "bytes": 59159,
+            "title": "Сколько незамерзайки нужно для системы отопления",
+            "h1": "Сколько незамерзайки нужно для системы отопления: расчёт объёма теплоносителя",
+            "description": "Расчёт объёма незамерзайки для системы отопления: запас от общего объёма теплоносителя, коэффициент расширения и таблица для типовых домов. С примером.",
+            "canonical": "https://calc-doc.ru/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 5,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/blog/vznosy-ip-2026/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/vznosy-ip-2026/index.html",
+            "exists": true,
+            "bytes": 46850,
+            "title": "Взносы ИП 2026: фиксированные, 1% и сроки уплаты",
+            "h1": "Взносы ИП за себя в 2026 году: фиксированные, 1% и сроки уплаты",
+            "description": "Сколько и когда платит ИП за себя в 2026 году: фиксированные взносы по кварталам, 1% с дохода свыше 300 000 и уменьшение налога. Проверьте свою сумму за минуту.",
+            "canonical": "https://calc-doc.ru/blog/vznosy-ip-2026/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 7,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/effektivnaya-stavka.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/effektivnaya-stavka.html",
+            "exists": true,
+            "bytes": 32445,
+            "title": "Эффективная ставка — что это простыми словами | CalcDoc",
+            "h1": "Эффективная ставка",
+            "description": "Эффективная ставка — реальная доходность вклада или цена кредита с учётом капитализации и платежей, а не рекламная цифра. Как считать и сравнить предложения.",
+            "canonical": "https://calc-doc.ru/glossary/effektivnaya-stavka.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/slozhnyy-procent.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/slozhnyy-procent.html",
+            "exists": true,
+            "bytes": 32533,
+            "title": "Сложный процент — что это простыми словами | CalcDoc",
+            "h1": "Сложный процент",
+            "description": "Сложный процент — проценты начисляются на сумму с добавленными процентами, и капитал растёт с ускорением. Формула, пример за 10 лет и калькулятор — в статье.",
+            "canonical": "https://calc-doc.ru/glossary/slozhnyy-procent.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/pervonachalnyy-vznos.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/pervonachalnyy-vznos.html",
+            "exists": true,
+            "bytes": 32312,
+            "title": "Первоначальный взнос — что это простыми словами | CalcDoc",
+            "h1": "Первоначальный взнос",
+            "description": "Первоначальный взнос — часть стоимости покупки, которую вы платите сразу: чем он выше, тем ниже ставка и платёж. Минимумы 2026 года и расчёт — в статье.",
+            "canonical": "https://calc-doc.ru/glossary/pervonachalnyy-vznos.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/psk-polnaya-stoimost-kredita.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/psk-polnaya-stoimost-kredita.html",
+            "exists": true,
+            "bytes": 32612,
+            "title": "Полная стоимость кредита (ПСК) — простыми словами",
+            "h1": "ПСК — полная стоимость кредита",
+            "description": "ПСК — полная стоимость кредита: долг плюс проценты, комиссии и страховка, в процентах годовых. Как проверить ПСК и переплату до подписания договора — в статье.",
+            "canonical": "https://calc-doc.ru/glossary/psk-polnaya-stoimost-kredita.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/nalogovyy-vychet.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/nalogovyy-vychet.html",
+            "exists": true,
+            "bytes": 33601,
+            "title": "Налоговый вычет — что это простыми словами | CalcDoc",
+            "h1": "Налоговый вычет",
+            "description": "Налоговый вычет — возврат части НДФЛ за квартиру, лечение, обучение или ИИС: до 13% расходов при лимитах 2 млн и 120 тыс. ₽. Правила и расчёт — в статье.",
+            "canonical": "https://calc-doc.ru/glossary/nalogovyy-vychet.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/ndfl.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/ndfl.html",
+            "exists": true,
+            "bytes": 34141,
+            "title": "НДФЛ — что это простыми словами | CalcDoc",
+            "h1": "НДФЛ",
+            "description": "НДФЛ — налог на доходы физлиц: 13% или 15% с зарплаты, продажи имущества и других доходов. Как считается и какие вычеты можно вернуть — простыми словами.",
+            "canonical": "https://calc-doc.ru/glossary/ndfl.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/klyuchevaya-stavka-cb.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/klyuchevaya-stavka-cb.html",
+            "exists": true,
+            "bytes": 32867,
+            "title": "Ключевая ставка ЦБ — что это простыми словами | CalcDoc",
+            "h1": "Ключевая ставка ЦБ",
+            "description": "Ключевая ставка ЦБ — процент, под который ЦБ кредитует банки: от неё зависят ставки по кредитам, вкладам и неустойкам. Как влияет на ваши расчёты — в статье.",
+            "canonical": "https://calc-doc.ru/glossary/klyuchevaya-stavka-cb.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/kapitalizaciya-procentov.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/kapitalizaciya-procentov.html",
+            "exists": true,
+            "bytes": 32930,
+            "title": "Капитализация процентов — что это простыми словами | CalcDoc",
+            "h1": "Капитализация процентов",
+            "description": "Капитализация процентов — начисление процентов на проценты: вклад растёт быстрее каждый период. Пример с цифрами и калькулятор сложного процента — в статье.",
+            "canonical": "https://calc-doc.ru/glossary/kapitalizaciya-procentov.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/differencirovannyy-platezh.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/differencirovannyy-platezh.html",
+            "exists": true,
+            "bytes": 32623,
+            "title": "Дифференцированный платёж — что это простыми словами | CalcDoc",
+            "h1": "Дифференцированный платёж",
+            "description": "Дифференцированный платёж — схема кредита, где долг гасится равными частями, и платёж падает каждый месяц. Сравнение с аннуитетом и переплата — в калькуляторе.",
+            "canonical": "https://calc-doc.ru/glossary/differencirovannyy-platezh.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/annuitetnyy-platezh.html",
+            "group": "glossary-term",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/annuitetnyy-platezh.html",
+            "exists": true,
+            "bytes": 32715,
+            "title": "Аннуитетный платёж — что это простыми словами | CalcDoc",
+            "h1": "Аннуитетный платёж",
+            "description": "Аннуитетный платёж — одинаковые ежемесячные платежи по кредиту: сначала больше процентов, потом долга. Пример и сравнение с дифференцированным — в статье.",
+            "canonical": "https://calc-doc.ru/glossary/annuitetnyy-platezh.html",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 3,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/glossary/",
+            "group": "glossary-index",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/index.html",
+            "exists": true,
+            "bytes": 36550,
+            "title": "Глоссарий — финансовые термины простыми словами | CalcDoc",
+            "h1": "Глоссарий CalcDoc",
+            "description": "Аннуитет и дифференцированный платёж, капитализация, эффективная ставка, ПСК, НДФЛ, вычеты — простыми словами, с примерами и ссылками на калькуляторы.",
+            "canonical": "https://calc-doc.ru/glossary/",
+            "og_image": "https://calc-doc.ru/og-glossary_calc_doc.webp",
+            "slots": 2,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/blog/nalogovy-vychet-i-dosrochnoe/",
+            "group": "blog-article",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/nalogovy-vychet-i-dosrochnoe/index.html",
+            "exists": true,
+            "bytes": 52314,
+            "title": "Досрочное погашение ипотеки и налоговый вычет",
+            "h1": "Досрочное погашение ипотеки и налоговый вычет",
+            "description": "Досрочка 500 000 ₽ на ипотеке под 18% срезает проценты с 8 111 843 ₽ до 2 703 028 ₽: вычет по процентам падает на 38 606 ₽. Что важнее и как заявлять вычеты.",
+            "canonical": "https://calc-doc.ru/blog/nalogovy-vychet-i-dosrochnoe/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/tax-freelancer/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/tax-freelancer/index.html",
+            "exists": true,
+            "bytes": 66356,
+            "title": "Калькулятор НПД — налог фрилансера 4% и 6%",
+            "h1": "Калькулятор налога фрилансера",
+            "description": "Калькулятор налога для самозанятых: НПД 4% с физлиц и 6% с юрлиц, лимит 2,4 млн ₽ в год. Сравните с ИП на УСН и посчитайте налог с дохода — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/tax-freelancer/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/vacation-pay/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/vacation-pay/index.html",
+            "exists": true,
+            "bytes": 64953,
+            "title": "Калькулятор отпускных 2026 — расчёт за минуту с примерами",
+            "h1": "Калькулятор отпускных",
+            "description": "Калькулятор отпускных 2026: средний дневной заработок за 12 месяцев, сумма и дни. Покажем пошаговый расчёт с примером — проверьте бухгалтера за минуту.",
+            "canonical": "https://calc-doc.ru/calculators/finance/vacation-pay/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/mortgage/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/mortgage/index.html",
+            "exists": true,
+            "bytes": 70127,
+            "title": "Ипотечный калькулятор 2026 — платёж, переплата, график",
+            "h1": "Ипотечный калькулятор",
+            "description": "Ипотечный калькулятор 2026: платёж, переплата и график с досрочным погашением. Сравните ставки и сроки, подберите сумму кредита — расчёт за минуту.",
+            "canonical": "https://calc-doc.ru/calculators/finance/mortgage/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/deposit/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/deposit/index.html",
+            "exists": true,
+            "bytes": 65469,
+            "title": "Калькулятор вкладов 2026 — доход, капитализация, ставка",
+            "h1": "Калькулятор вкладов",
+            "description": "Калькулятор вкладов с капитализацией, пополнением и снятием: итоговый доход и эффективная ставка. Сравните предложения банков до открытия вклада.",
+            "canonical": "https://calc-doc.ru/calculators/finance/deposit/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/power-of-attorney/",
+            "group": "gen-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/power-of-attorney/index.html",
+            "exists": true,
+            "bytes": 58672,
+            "title": "Доверенность — образец 2026 и генератор документа",
+            "h1": "Генератор доверенности",
+            "description": "Доверенность: заполните полномочия, данные сторон и срок действия — получите готовый текст. Простая письменная форма для физлиц, PDF бесплатно.",
+            "canonical": "https://calc-doc.ru/generators/power-of-attorney/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/contract/",
+            "group": "gen-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/contract/index.html",
+            "exists": true,
+            "bytes": 66310,
+            "title": "Договор онлайн — шаблон с реквизитами, скачать PDF",
+            "h1": "Генератор договора",
+            "description": "Генератор договора: заполните стороны, предмет и условия — скачайте документ в PDF. Подходит для сделок между физлицами и ИП. Бесплатно, без регистрации.",
+            "canonical": "https://calc-doc.ru/generators/contract/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/leave-request/",
+            "group": "gen-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/leave-request/index.html",
+            "exists": true,
+            "bytes": 57190,
+            "title": "Заявление на отпуск — образец 2026, скачать PDF",
+            "h1": "Генератор заявления на отпуск / отгул",
+            "description": "Заявление на отпуск или отгул: заполните ФИО, должность и даты — скачайте готовый бланк. Ежегодный, без содержания и учебный — образец 2026, бесплатно.",
+            "canonical": "https://calc-doc.ru/generators/leave-request/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/image-converter/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/image-converter/index.html",
+            "exists": true,
+            "bytes": 52833,
+            "title": "Сжать изображение онлайн — JPG, PNG, WebP без потери",
+            "h1": "Сжатие изображений",
+            "description": "Сжатие изображений до 30 файлов сразу: JPG, PNG и WebP становятся легче без заметной потери качества. Файлы не покидают устройство — бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/image-converter/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/csv-to-xlsx/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/csv-to-xlsx/index.html",
+            "exists": true,
+            "bytes": 52896,
+            "title": "CSV в Excel — конвертер с выбором разделителя",
+            "h1": "Конвертер CSV в Excel",
+            "description": "Конвертер CSV в Excel: файл откроется в XLSX с корректным разделителем и кодировкой. Русские тексты не превратятся в кракозябры — бесплатно, в браузере.",
+            "canonical": "https://calc-doc.ru/converters/csv-to-xlsx/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/pdf-to-word/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/pdf-to-word/index.html",
+            "exists": true,
+            "bytes": 53648,
+            "title": "PDF в Word — конвертер с сохранением форматирования",
+            "h1": "Конвертер PDF в Word",
+            "description": "Конвертер PDF в Word: текст и таблицы переносятся в редактируемый DOCX со структурой. Обработка в браузере — файлы не загружаются на сервер, бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/pdf-to-word/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/ocr/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/ocr/index.html",
+            "exists": true,
+            "bytes": 59530,
+            "title": "Распознать текст с картинки — OCR онлайн бесплатно",
+            "h1": "OCR — распознавание текста",
+            "description": "OCR-распознавание текста с фото, скана или PDF: русский и английский, правка перед скачиванием. Работает в браузере — файлы не покидают устройство.",
+            "canonical": "https://calc-doc.ru/converters/ocr/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/resume/",
+            "group": "gen-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/resume/index.html",
+            "exists": true,
+            "bytes": 56044,
+            "title": "Резюме онлайн — создать и скачать PDF за 10 минут",
+            "h1": "Генератор резюме",
+            "description": "Генератор резюме: опыт, навыки и образование по шаблону — аккуратный PDF для отклика на вакансию. Без воды и регистрации, всё в браузере. Бесплатно.",
+            "canonical": "https://calc-doc.ru/generators/resume/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/penalty/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/penalty/index.html",
+            "exists": true,
+            "bytes": 62712,
+            "title": "Калькулятор пени по ставке ЦБ — расчёт за дни просрочки",
+            "h1": "Калькулятор пени",
+            "description": "Калькулятор пени: расчёт по ключевой ставке ЦБ или по договору за каждый день просрочки. Готовая сумма для претензии или иска в суд — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/penalty/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/vat/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/vat/index.html",
+            "exists": true,
+            "bytes": 62070,
+            "title": "Калькулятор НДС — выделить из суммы или начислить 20%",
+            "h1": "Калькулятор НДС онлайн",
+            "description": "Калькулятор НДС онлайн: начислите 20% или 10% сверху, выделите налог из суммы. Мгновенный результат с суммой и налогом — удобно для счетов, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/vat/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/construction/brick/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/brick/index.html",
+            "exists": true,
+            "bytes": 56820,
+            "title": "Калькулятор кирпича — расход на кладку с запасом",
+            "h1": "Калькулятор кирпича",
+            "description": "Калькулятор кирпича: сколько штук и раствора нужно на стену по площади и толщине кладки. Учитывает шов и запас на бой — считайте до закупки, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/construction/brick/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/alimony/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/alimony/index.html",
+            "exists": true,
+            "bytes": 61733,
+            "title": "Калькулятор неустойки по алиментам — 0,1% за каждый день",
+            "h1": "Калькулятор неустойки по алиментам",
+            "description": "Калькулятор неустойки по алиментам: 0,1% за каждый день просрочки по ст. 115 СК РФ. Введите долг и период — получите сумму для иска. Бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/alimony/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/construction/wallpaper/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/wallpaper/index.html",
+            "exists": true,
+            "bytes": 55870,
+            "title": "Калькулятор обоев — рулоны на комнату с подгонкой",
+            "h1": "Калькулятор обоев",
+            "description": "Калькулятор обоев: рулоны на комнату с учётом окон, дверей и раппорта рисунка. Введите периметр и высоту стен — получите количество с запасом.",
+            "canonical": "https://calc-doc.ru/calculators/construction/wallpaper/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/invoice/",
+            "group": "gen-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/invoice/index.html",
+            "exists": true,
+            "bytes": 60669,
+            "title": "Счёт на оплату онлайн — образец 2026, PDF с QR-кодом",
+            "h1": "Генератор счёта на оплату",
+            "description": "Счёт на оплату: заполните реквизиты и позиции — сумма и НДС посчитаются сами. Скачайте PDF с QR-кодом для оплаты. Бесплатно, без регистрации.",
+            "canonical": "https://calc-doc.ru/generators/invoice/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/report/",
+            "group": "gen-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/report/index.html",
+            "exists": true,
+            "bytes": 55363,
+            "title": "PDF-отчёт онлайн — титул, таблица, скачивание",
+            "h1": "Генератор PDF-отчёта",
+            "description": "Генератор PDF-отчёта: титульный блок, введение и таблица показателей. Соберите отчёт по расчётам и скачайте файл — для клиента или руководителя, бесплатно.",
+            "canonical": "https://calc-doc.ru/generators/report/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/dadata/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/dadata/index.html",
+            "exists": true,
+            "bytes": 55966,
+            "title": "DaData-конструктор — запросы к API подсказок",
+            "h1": "DaData-конструктор запросов",
+            "description": "Конструктор запросов DaData: подсказки адресов, компаний и банков по ИНН и адресу. Соберите запрос, проверьте ответ API — для разработчиков, бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/dadata/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/construction/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/index.html",
+            "exists": true,
+            "bytes": 59835,
+            "title": "Калькуляторы стройки и ремонта — 6 расчётов материалов",
+            "h1": "Калькуляторы стройки и ремонта",
+            "description": "Обои, плитка, ламинат, краска, штукатурка и кирпич: введите площадь — получите количество материалов с запасом. Экономьте бюджет ремонта, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/construction/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/construction/tile/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/tile/index.html",
+            "exists": true,
+            "bytes": 55928,
+            "title": "Калькулятор плитки — на пол и стены с запасом",
+            "h1": "Калькулятор плитки",
+            "description": "Калькулятор плитки: количество для пола и стен по площади и размеру плитки. Запас на подрезку и рисунок уже учтён — покупайте без переплаты, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/construction/tile/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/construction/laminate/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/laminate/index.html",
+            "exists": true,
+            "bytes": 56952,
+            "title": "Калькулятор ламината — упаковки на комнату",
+            "h1": "Калькулятор ламината и линолеума",
+            "description": "Калькулятор ламината и линолеума: сколько упаковок нужно на комнату по площади и размеру доски. Запас на подрезку учтён — расчёт за секунду, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/construction/laminate/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/construction/plaster/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/plaster/index.html",
+            "exists": true,
+            "bytes": 55469,
+            "title": "Калькулятор штукатурки — расход смеси на м²",
+            "h1": "Калькулятор штукатурки и стяжки",
+            "description": "Калькулятор штукатурки и стяжки: мешки смеси по площади, толщине слоя и типу состава. Сравните гипсовую и цементную — закупайте точно, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/construction/plaster/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/construction/paint/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/paint/index.html",
+            "exists": true,
+            "bytes": 55627,
+            "title": "Калькулятор краски — расход на стены в литрах",
+            "h1": "Калькулятор краски и грунтовки",
+            "description": "Калькулятор краски и грунтовки: литры по площади стен, числу слоёв и расходу на упаковке. Переведёт в банки — купите ровно столько, сколько нужно.",
+            "canonical": "https://calc-doc.ru/calculators/construction/paint/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/",
+            "group": "calc-category",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/index.html",
+            "exists": true,
+            "bytes": 60798,
+            "title": "Финансовые калькуляторы — кредит, налоги, зарплата, вклады",
+            "h1": "Финансовые калькуляторы онлайн",
+            "description": "16 финансовых калькуляторов: ипотека и кредит, досрочное погашение, вклады, отпускные, больничные, НДФЛ и взносы ИП. Расчёт с формулами — за секунду.",
+            "canonical": "https://calc-doc.ru/calculators/finance/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/credit/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/credit/index.html",
+            "exists": true,
+            "bytes": 72194,
+            "title": "Кредитный калькулятор — платёж, переплата, график платежей",
+            "h1": "Кредитный калькулятор",
+            "description": "Кредитный калькулятор: ежемесячный платёж и полная переплата по ставке и сроку. График платежей по месяцам покажет, куда уходит каждый рубль. Бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/credit/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/sick-leave/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/sick-leave/index.html",
+            "exists": true,
+            "bytes": 65922,
+            "title": "Калькулятор больничного 2026: расчёт по стажу и МРОТ",
+            "h1": "Калькулятор больничного",
+            "description": "Калькулятор больничного 2026: пособие по стажу, среднему заработку и МРОТ за минуту. Введите доход и дни — получите сумму и проверьте расчёт. Бесплатно",
+            "canonical": "https://calc-doc.ru/calculators/finance/sick-leave/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/maternity/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/maternity/index.html",
+            "exists": true,
+            "bytes": 63561,
+            "title": "Калькулятор декретных 2026 — пособие по БиР и уходу",
+            "h1": "Калькулятор декретных",
+            "description": "Калькулятор декретных 2026: пособие по беременности и родам и выплата по уходу до 1,5 лет. Расчёт по зарплате за два года — с минимальными пределами.",
+            "canonical": "https://calc-doc.ru/calculators/finance/maternity/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/ndfl/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/ndfl/index.html",
+            "exists": true,
+            "bytes": 65868,
+            "title": "Калькулятор НДФЛ 2026 — выделить и начислить налог",
+            "h1": "Калькулятор НДФЛ онлайн",
+            "description": "Калькулятор НДФЛ: начислите налог 13–22% сверху суммы или выделите его из суммы. Зарплата, продажа имущества, ставка по резидентству — расчёт за секунду.",
+            "canonical": "https://calc-doc.ru/calculators/finance/ndfl/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/ip-insurance/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/ip-insurance/index.html",
+            "exists": true,
+            "bytes": 61725,
+            "title": "Калькулятор взносов ИП 2026 — фиксированные и 1%",
+            "h1": "Калькулятор взносов ИП",
+            "description": "Калькулятор взносов ИП 2026: фиксированный платёж и 1% с дохода свыше 300 000 ₽, сроки уплаты и вычет. Посчитайте взносы за год — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/ip-insurance/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/salary-delay/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/salary-delay/index.html",
+            "exists": true,
+            "bytes": 62632,
+            "title": "Компенсация за задержку зарплаты — расчёт по ст. 236",
+            "h1": "Компенсация за задержку зарплаты",
+            "description": "Калькулятор компенсации за задержку зарплаты по ст. 236 ТК РФ: 1/150 ключевой ставки за каждый день. Считайте сумму к требованию работодателю — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/salary-delay/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/compound-interest/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/compound-interest/index.html",
+            "exists": true,
+            "bytes": 61051,
+            "title": "Калькулятор сложного процента — с пополнениями",
+            "h1": "Сложный процент и доходность",
+            "description": "Калькулятор сложного процента: итоговая сумма с капитализацией и пополнениями по месяцам. Увидьте, как «процент на процент» растит вклад — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/finance/compound-interest/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/average-earnings/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/average-earnings/index.html",
+            "exists": true,
+            "bytes": 61168,
+            "title": "Калькулятор среднего заработка — дневной и месячный",
+            "h1": "Средний заработок и стаж",
+            "description": "Калькулятор среднего заработка: средний дневной доход из выплат за два года. База для отпускных, больничного и командировочных — расчёт с примером.",
+            "canonical": "https://calc-doc.ru/calculators/finance/average-earnings/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/games/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/games/index.html",
+            "exists": true,
+            "bytes": 47020,
+            "title": "Мини-игры онлайн — перерыв с пользой | CalcDoc",
+            "h1": "🎮 Мини-игры",
+            "description": "Мини-игры онлайн без регистрации: 2048, «Пузыри» и Water Glow. Короткий перерыв с пользой — играйте прямо в браузере на телефоне и компьютере.",
+            "canonical": "https://calc-doc.ru/games/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/games/2048/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/games/2048/index.html",
+            "exists": true,
+            "bytes": 70287,
+            "title": "2048 онлайн — игра-головоломка: правила и тактика | CalcDoc",
+            "h1": "2048",
+            "description": "Игра 2048 онлайн: складывайте плитки, чтобы собрать 2048, правила и тактика для новичков. Играйте в браузере бесплатно, без регистрации и приложений.",
+            "canonical": "https://calc-doc.ru/games/2048/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 1,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/games/bubble/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/games/bubble/index.html",
+            "exists": true,
+            "bytes": 75940,
+            "title": "Пузыри (Bubble Shooter): играть онлайн бесплатно | CalcDoc",
+            "h1": "Пузыри",
+            "description": "Пузыри (Bubble Shooter) онлайн: стреляйте шариками по группам одного цвета и очищайте поле. Классическая головоломка бесплатно, без регистрации.",
+            "canonical": "https://calc-doc.ru/games/bubble/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 1,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/games/water/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/games/water/index.html",
+            "exists": true,
+            "bytes": 59763,
+            "title": "Water Glow: сортировка жидкостей онлайн | CalcDoc",
+            "h1": "Water Glow — сортировка жидкостей",
+            "description": "Water Glow онлайн: сортировка жидкостей по пробиркам — головоломка на логику. Играйте в браузере на телефоне и компьютере — бесплатно и без регистрации.",
+            "canonical": "https://calc-doc.ru/games/water/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 1,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/converters/qr-generator/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/qr-generator/index.html",
+            "exists": true,
+            "bytes": 55746,
+            "title": "QR-код онлайн — ссылка, Wi-Fi, визитка в PNG и SVG",
+            "h1": "Генератор QR-кода",
+            "description": "Генератор QR-кода: ссылка, текст, Wi-Fi или электронная визитка. Выберите размер и уровень коррекции, скачайте PNG, JPG или SVG — бесплатно, без регистрации.",
+            "canonical": "https://calc-doc.ru/converters/qr-generator/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/seo-translit/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/seo-translit/index.html",
+            "exists": true,
+            "bytes": 59679,
+            "title": "SEO-транслит — русский текст в URL и slug онлайн",
+            "h1": "SEO транслит для URL и доменов",
+            "description": "Транслитерация русского текста в латиницу для URL, домена и slug: ЧПУ-адреса для статей и товаров. Настройте замену символов — бесплатно, без рекламы.",
+            "canonical": "https://calc-doc.ru/converters/seo-translit/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/",
+            "group": "conv-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/index.html",
+            "exists": true,
+            "bytes": 48400,
+            "title": "Конвертер единиц измерения — длина, масса, температура",
+            "h1": "Конвертер единиц измерения онлайн",
+            "description": "Конвертер единиц: длина, масса, температура, площадь, объём, скорость. Точные коэффициенты, таблицы перевода и формулы — 20 пар величин, бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-funty/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/kilogrammy-v-funty/index.html",
+            "exists": true,
+            "bytes": 39853,
+            "title": "Килограммы в фунты: онлайн-конвертер и таблица перевода",
+            "h1": "Килограммы в фунты — конвертер",
+            "description": "Переведите килограммы в фунты — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-funty/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/funty-v-kilogrammy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/funty-v-kilogrammy/index.html",
+            "exists": true,
+            "bytes": 39809,
+            "title": "Фунты в килограммы: онлайн-конвертер и таблица перевода",
+            "h1": "Фунты в килограммы — конвертер",
+            "description": "Переведите фунты в килограммы — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/funty-v-kilogrammy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/kilometry-v-mili/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/kilometry-v-mili/index.html",
+            "exists": true,
+            "bytes": 39923,
+            "title": "Километры в мили: онлайн-конвертер и таблица перевода",
+            "h1": "Километры в мили — конвертер",
+            "description": "Переведите километры в мили — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/kilometry-v-mili/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/mili-v-kilometry/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/mili-v-kilometry/index.html",
+            "exists": true,
+            "bytes": 39886,
+            "title": "Мили в километры: онлайн-конвертер и таблица перевода",
+            "h1": "Мили в километры — конвертер",
+            "description": "Переведите мили в километры — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/mili-v-kilometry/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/santimetry-v-dyuymy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/santimetry-v-dyuymy/index.html",
+            "exists": true,
+            "bytes": 40013,
+            "title": "Сантиметры в дюймы: онлайн-конвертер и таблица перевода",
+            "h1": "Сантиметры в дюймы — конвертер",
+            "description": "Переведите сантиметры в дюймы — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/santimetry-v-dyuymy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/dyuymy-v-santimetry/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/dyuymy-v-santimetry/index.html",
+            "exists": true,
+            "bytes": 39871,
+            "title": "Дюймы в сантиметры: онлайн-конвертер и таблица перевода",
+            "h1": "Дюймы в сантиметры — конвертер",
+            "description": "Переведите дюймы в сантиметры — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/dyuymy-v-santimetry/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/metry-v-futy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/metry-v-futy/index.html",
+            "exists": true,
+            "bytes": 39711,
+            "title": "Метры в футы: онлайн-конвертер и таблица перевода",
+            "h1": "Метры в футы — конвертер",
+            "description": "Переведите метры в футы — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/metry-v-futy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/futy-v-metry/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/futy-v-metry/index.html",
+            "exists": true,
+            "bytes": 39627,
+            "title": "Футы в метры: онлайн-конвертер и таблица перевода",
+            "h1": "Футы в метры — конвертер",
+            "description": "Переведите футы в метры — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/futy-v-metry/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/celsiy-v-farengeyt/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/celsiy-v-farengeyt/index.html",
+            "exists": true,
+            "bytes": 44971,
+            "title": "Цельсий в Фаренгейт: онлайн-конвертер и таблица перевода",
+            "h1": "Цельсий в Фаренгейт — конвертер",
+            "description": "Переведите Цельсий в Фаренгейт — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/celsiy-v-farengeyt/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/farengeyt-v-celsiy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/farengeyt-v-celsiy/index.html",
+            "exists": true,
+            "bytes": 45151,
+            "title": "Фаренгейт в Цельсий: онлайн-конвертер и таблица перевода",
+            "h1": "Фаренгейт в Цельсий — конвертер",
+            "description": "Переведите Фаренгейт в Цельсий — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/farengeyt-v-celsiy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/privacy/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/privacy/index.html",
+            "exists": true,
+            "bytes": 37627,
+            "title": "Политика конфиденциальности — CalcDoc",
+            "h1": "Политика конфи&shy;денциальности",
+            "description": "Политика конфиденциальности CalcDoc: какие данные собирает сайт, как работает счётчик без cookie и почему расчёты и документы не покидают ваше устройство.",
+            "canonical": "https://calc-doc.ru/privacy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 0,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/",
+            "group": "calc-index",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/index.html",
+            "exists": true,
+            "bytes": 56908,
+            "title": "Калькуляторы онлайн — 29 инструментов: деньги, стройка, авто",
+            "h1": "Калькуляторы онлайн бесплатно",
+            "description": "29 калькуляторов: кредиты, налоги, отпускные и больничные, стройка и авто. Введите данные — расчёт готов за секунду, бесплатно и без регистрации.",
+            "canonical": "https://calc-doc.ru/calculators/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/auto/",
+            "group": "calc-category",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/auto/index.html",
+            "exists": true,
+            "bytes": 49205,
+            "title": "Авто-калькуляторы — расход топлива, ОСАГО, владение, таможня",
+            "h1": "Авто-калькуляторы онлайн",
+            "description": "4 калькулятора для автомобилиста: расход топлива и цена поездки, полис ОСАГО, стоимость владения и таможенные платежи. Считайте до покупки — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/auto/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/engineering/",
+            "group": "calc-category",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/engineering/index.html",
+            "exists": true,
+            "bytes": 56567,
+            "title": "Инженерные калькуляторы — отопление, гидрострелка, тепло",
+            "h1": "Инженерные калькуляторы",
+            "description": "Расчёты для дома и цеха: объём системы отопления, гидрострелка, тепловентилятор. Формулы, таблицы и примеры — считайте с проверкой, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/engineering/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/engineering/otoplenie-obem/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/engineering/otoplenie-obem/index.html",
+            "exists": true,
+            "bytes": 78529,
+            "title": "Калькулятор объёма системы отопления — теплоноситель",
+            "h1": "Калькулятор объёма системы отопления",
+            "description": "Калькулятор объёма системы отопления: теплоноситель в радиаторах, трубах, котле и тёплом поле. Нужно для бака и незамерзайки — расчёт с таблицей.",
+            "canonical": "https://calc-doc.ru/calculators/engineering/otoplenie-obem/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/engineering/gidrostrelka/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/engineering/gidrostrelka/index.html",
+            "exists": true,
+            "bytes": 88310,
+            "title": "Калькулятор гидрострелки — диаметр по мощности котла",
+            "h1": "Калькулятор гидрострелки и теплообменника",
+            "description": "Калькулятор гидрострелки: диаметр и длина по мощности котла, расходу и скорости потока. Таблица типоразмеров DN50–DN150 — подберите за минуту.",
+            "canonical": "https://calc-doc.ru/calculators/engineering/gidrostrelka/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/engineering/vulkan/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/engineering/vulkan/index.html",
+            "exists": true,
+            "bytes": 80653,
+            "title": "Калькулятор тепловентилятора — мощность и кабель",
+            "h1": "Калькулятор тепловентилятора «Вулкан»: мощность, питы, электрика",
+            "description": "Калькулятор тепловентилятора для цеха: мощность по теплопотерям и объёму, ток и сечение кабеля. Подойдёт для «Вулкана» и аналогов — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/engineering/vulkan/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 3
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/auto/fuel/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/auto/fuel/index.html",
+            "exists": true,
+            "bytes": 71756,
+            "title": "Калькулятор расхода топлива — на 100 км и поездку",
+            "h1": "Калькулятор расхода топлива",
+            "description": "Калькулятор расхода топлива: литры на 100 км, цена поездки и полной заправки по пробегу. Сравните с показаниями борткомпьютера — бесплатно, без регистрации.",
+            "canonical": "https://calc-doc.ru/calculators/auto/fuel/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/auto/ownership/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/auto/ownership/index.html",
+            "exists": true,
+            "bytes": 71383,
+            "title": "Стоимость владения автомобилем — цена километра",
+            "h1": "Стоимость владения автомобилем",
+            "description": "Калькулятор владения авто: топливо, страховка, налог, ТО, шины и амортизация в месяц и на километр. Узнайте реальную цену машины — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/auto/ownership/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/auto/osago/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/auto/osago/index.html",
+            "exists": true,
+            "bytes": 71918,
+            "title": "Калькулятор ОСАГО 2026 — цена полиса по коэффициентам",
+            "h1": "Калькулятор ОСАГО",
+            "description": "Калькулятор ОСАГО: базовый тариф, мощность, стаж, регион и КБМ — оцените цену полиса до визита в страховую. Расчёт по формуле ЦБ, бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/auto/osago/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/auto/customs/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/auto/customs/index.html",
+            "exists": true,
+            "bytes": 74496,
+            "title": "Таможенный калькулятор авто — пошлина и утильсбор",
+            "h1": "Таможенный калькулятор автомобиля",
+            "description": "Таможенный калькулятор: пошлина, утильсбор и НДС при ввозе авто из-за рубежа по возрасту и объёму двигателя. Считайте полную цену до покупки — бесплатно.",
+            "canonical": "https://calc-doc.ru/calculators/auto/customs/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 11,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/",
+            "group": "gen-index",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/index.html",
+            "exists": true,
+            "bytes": 57046,
+            "title": "Генераторы документов — 7 шаблонов с выгрузкой в PDF",
+            "h1": "Конструктор документов онлайн: шаблоны и бланки",
+            "description": "Счёт, договор, расписка, доверенность, заявление, отчёт и резюме: заполните форму — скачайте готовый документ в PDF. Бесплатно, без регистрации.",
+            "canonical": "https://calc-doc.ru/generators/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/auto/",
+            "group": "gen-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/auto/index.html",
+            "exists": true,
+            "bytes": 45996,
+            "title": "Автодокументы онлайн — расписка при купле-продаже авто",
+            "h1": "Автомобильные документы онлайн",
+            "description": "Расписка при купле-продаже автомобиля, аванс и залог: заполните форму с данными машины и сторон — скачайте документ в PDF. Бесплатно и без регистрации.",
+            "canonical": "https://calc-doc.ru/generators/auto/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/generators/auto/raspiska/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/auto/raspiska/index.html",
+            "exists": true,
+            "bytes": 74224,
+            "title": "Расписка о получении денег — образец 2026 и генератор PDF",
+            "h1": "Генератор расписки о получении денег",
+            "description": "Расписка о получении денег: заполните форму по образцу 2026 года — сумма, паспортные данные, срок и проценты. Скачайте готовый текст в PDF бесплатно.",
+            "canonical": "https://calc-doc.ru/generators/auto/raspiska/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/",
+            "group": "conv-index",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/index.html",
+            "exists": true,
+            "bytes": 51835,
+            "title": "Конвертеры онлайн — единицы, файлы, QR-коды",
+            "h1": "Конвертеры онлайн",
+            "description": "Переводите величины: длина, масса, температура. Конвертируйте CSV в Excel и PDF в Word, сжимайте картинки, распознавайте текст. Всё в браузере, бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/about/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/about/index.html",
+            "exists": true,
+            "bytes": 50394,
+            "title": "О проекте CalcDoc: что такое calc-doc и кто его создал",
+            "h1": "О проекте CalcDoc",
+            "description": "О проекте CalcDoc: зачем созданы калькуляторы, конвертеры и конструктор документов, как устроены разделы и почему расчёты идут в браузере без регистрации.",
+            "canonical": "https://calc-doc.ru/about/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/popular/",
+            "group": "static",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/popular/index.html",
+            "exists": true,
+            "bytes": 33922,
+            "title": "Популярное на CalcDoc — что чаще всего открывают",
+            "h1": "Популярное на сайте",
+            "description": "Популярное на сайте CalcDoc: какие калькуляторы, генераторы и статьи чаще всего открывают посетители за неделю и месяц. Список собирается автоматически.",
+            "canonical": "https://calc-doc.ru/popular/",
+            "og_image": null,
+            "slots": 9,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/calculators/finance/dosrochnoe/",
+            "group": "calc-tool",
+            "sitemap": "sitemap.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/dosrochnoe/index.html",
+            "exists": true,
+            "bytes": 59037,
+            "title": "Калькулятор досрочного погашения — срок или платёж",
+            "h1": "Калькулятор досрочного погашения кредита и ипотеки",
+            "description": "Калькулятор досрочного погашения кредита и ипотеки: сравните сокращение срока и уменьшение платежа, гибридную схему. Покажет экономию на процентах.",
+            "canonical": "https://calc-doc.ru/calculators/finance/dosrochnoe/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 10,
+            "metrika": 1,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-grammy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/milligrammy-v-grammy/index.html",
+            "exists": true,
+            "bytes": 40159,
+            "title": "Миллиграммы в граммы: онлайн-конвертер и таблица перевода",
+            "h1": "Миллиграммы в граммы — конвертер",
+            "description": "Переведите миллиграммы в граммы — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-grammy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-kilogrammy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/milligrammy-v-kilogrammy/index.html",
+            "exists": true,
+            "bytes": 40489,
+            "title": "Миллиграммы в килограммы — онлайн-конвертер и таблица",
+            "h1": "Миллиграммы в килограммы — конвертер",
+            "description": "Переведите миллиграммы в килограммы — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-kilogrammy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-tonny/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/milligrammy-v-tonny/index.html",
+            "exists": true,
+            "bytes": 40176,
+            "title": "Миллиграммы в тонны: онлайн-конвертер и таблица перевода",
+            "h1": "Миллиграммы в тонны — конвертер",
+            "description": "Переведите миллиграммы в тонны — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-tonny/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-uncii/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/milligrammy-v-uncii/index.html",
+            "exists": true,
+            "bytes": 40487,
+            "title": "Миллиграммы в унции: онлайн-конвертер и таблица перевода",
+            "h1": "Миллиграммы в унции — конвертер",
+            "description": "Переведите миллиграммы в унции — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-uncii/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-funty/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/milligrammy-v-funty/index.html",
+            "exists": true,
+            "bytes": 40460,
+            "title": "Миллиграммы в фунты: онлайн-конвертер и таблица перевода",
+            "h1": "Миллиграммы в фунты — конвертер",
+            "description": "Переведите миллиграммы в фунты — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/milligrammy-v-funty/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/grammy-v-milligrammy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/grammy-v-milligrammy/index.html",
+            "exists": true,
+            "bytes": 40320,
+            "title": "Граммы в миллиграммы: онлайн-конвертер и таблица перевода",
+            "h1": "Граммы в миллиграммы — конвертер",
+            "description": "Переведите граммы в миллиграммы — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/grammy-v-milligrammy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/grammy-v-tonny/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/grammy-v-tonny/index.html",
+            "exists": true,
+            "bytes": 40090,
+            "title": "Граммы в тонны: онлайн-конвертер и таблица перевода",
+            "h1": "Граммы в тонны — конвертер",
+            "description": "Переведите граммы в тонны — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/grammy-v-tonny/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/grammy-v-funty/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/grammy-v-funty/index.html",
+            "exists": true,
+            "bytes": 40244,
+            "title": "Граммы в фунты: онлайн-конвертер и таблица перевода",
+            "h1": "Граммы в фунты — конвертер",
+            "description": "Переведите граммы в фунты — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/grammy-v-funty/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-milligrammy/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/kilogrammy-v-milligrammy/index.html",
+            "exists": true,
+            "bytes": 40552,
+            "title": "Килограммы в миллиграммы — онлайн-конвертер и таблица",
+            "h1": "Килограммы в миллиграммы — конвертер",
+            "description": "Переведите килограммы в миллиграммы — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-milligrammy/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        },
+        {
+            "url": "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-tonny/",
+            "group": "static",
+            "sitemap": "sitemap-units.xml",
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/unit-converter/kilogrammy-v-tonny/index.html",
+            "exists": true,
+            "bytes": 40202,
+            "title": "Килограммы в тонны: онлайн-конвертер и таблица перевода",
+            "h1": "Килограммы в тонны — конвертер",
+            "description": "Переведите килограммы в тонны — введите число и получите точный результат. Таблица на 1, 5, 10, 50 и 100 единиц, формула, частые вопросы. Бесплатно.",
+            "canonical": "https://calc-doc.ru/converters/unit-converter/kilogrammy-v-tonny/",
+            "og_image": "https://calc-doc.ru/og-cover.png",
+            "slots": 4,
+            "metrika": 0,
+            "dark": 1,
+            "action_bar": 1,
+            "share": 0,
+            "search": 0,
+            "pwa": 1,
+            "ads": 0,
+            "inline_css": 2
+        }
+    ],
+    "groups": {
+        "main": {
+            "count": 1,
+            "exists": 1,
+            "missing": [],
+            "bytes": 118651,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/index.html"
+                }
+            ]
+        },
+        "blog-list": {
+            "count": 1,
+            "exists": 1,
+            "missing": [],
+            "bytes": 59119,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/blog/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/index.html"
+                }
+            ]
+        },
+        "blog-article": {
+            "count": 22,
+            "exists": 22,
+            "missing": [],
+            "bytes": 1137398,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/blog/otpusknye/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/otpusknye/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/blog/avto-rashod-topliva/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/avto-rashod-topliva/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/blog/avto-vladenie/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/blog/avto-vladenie/index.html"
+                }
+            ]
+        },
+        "static": {
+            "count": 31,
+            "exists": 31,
+            "missing": [],
+            "bytes": 1391817,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/contact/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/contact/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/reviews/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/reviews/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/calculators/construction/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/construction/index.html"
+                }
+            ]
+        },
+        "glossary-term": {
+            "count": 10,
+            "exists": 10,
+            "missing": [],
+            "bytes": 328779,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/glossary/effektivnaya-stavka.html",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/effektivnaya-stavka.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/glossary/slozhnyy-procent.html",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/slozhnyy-procent.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/glossary/pervonachalnyy-vznos.html",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/pervonachalnyy-vznos.html"
+                }
+            ]
+        },
+        "glossary-index": {
+            "count": 1,
+            "exists": 1,
+            "missing": [],
+            "bytes": 36550,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/glossary/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/glossary/index.html"
+                }
+            ]
+        },
+        "calc-tool": {
+            "count": 29,
+            "exists": 29,
+            "missing": [],
+            "bytes": 1900289,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/calculators/finance/tax-freelancer/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/tax-freelancer/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/calculators/finance/vacation-pay/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/vacation-pay/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/calculators/finance/mortgage/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/mortgage/index.html"
+                }
+            ]
+        },
+        "gen-tool": {
+            "count": 7,
+            "exists": 7,
+            "missing": [],
+            "bytes": 400244,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/generators/power-of-attorney/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/power-of-attorney/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/generators/contract/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/contract/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/generators/leave-request/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/leave-request/index.html"
+                }
+            ]
+        },
+        "conv-tool": {
+            "count": 8,
+            "exists": 8,
+            "missing": [],
+            "bytes": 438698,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/converters/image-converter/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/image-converter/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/converters/csv-to-xlsx/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/csv-to-xlsx/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/converters/pdf-to-word/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/pdf-to-word/index.html"
+                }
+            ]
+        },
+        "calc-category": {
+            "count": 3,
+            "exists": 3,
+            "missing": [],
+            "bytes": 166570,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/calculators/finance/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/finance/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/calculators/auto/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/auto/index.html"
+                },
+                {
+                    "url": "https://calc-doc.ru/calculators/engineering/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/engineering/index.html"
+                }
+            ]
+        },
+        "calc-index": {
+            "count": 1,
+            "exists": 1,
+            "missing": [],
+            "bytes": 56908,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/calculators/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/calculators/index.html"
+                }
+            ]
+        },
+        "gen-index": {
+            "count": 1,
+            "exists": 1,
+            "missing": [],
+            "bytes": 57046,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/generators/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/generators/index.html"
+                }
+            ]
+        },
+        "conv-index": {
+            "count": 1,
+            "exists": 1,
+            "missing": [],
+            "bytes": 51835,
+            "sample": [
+                {
+                    "url": "https://calc-doc.ru/converters/",
+                    "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/converters/index.html"
+                }
+            ]
+        }
+    },
+    "dirs": {
+        "7. Семантика": {
+            "files": 354,
+            "bytes": 10333330,
+            "html": 0
+        },
+        "_archive": {
+            "files": 4,
+            "bytes": 168132,
+            "html": 4
+        },
+        "about": {
+            "files": 1,
+            "bytes": 50394,
+            "html": 1
+        },
+        "admin-guide": {
+            "files": 1,
+            "bytes": 91654,
+            "html": 0
+        },
+        "admin-panel-x7k2": {
+            "files": 102,
+            "bytes": 2287044,
+            "html": 0
+        },
+        "api": {
+            "files": 17,
+            "bytes": 40964,
+            "html": 0
+        },
+        "blog": {
+            "files": 23,
+            "bytes": 1196517,
+            "html": 23
+        },
+        "calculators": {
+            "files": 35,
+            "bytes": 2200206,
+            "html": 34
+        },
+        "contact": {
+            "files": 1,
+            "bytes": 35892,
+            "html": 1
+        },
+        "content": {
+            "files": 39,
+            "bytes": 45824451,
+            "html": 0
+        },
+        "converters": {
+            "files": 29,
+            "bytes": 1302527,
+            "html": 29
+        },
+        "css": {
+            "files": 1,
+            "bytes": 23633,
+            "html": 0
+        },
+        "fonts": {
+            "files": 10,
+            "bytes": 92547,
+            "html": 0
+        },
+        "games": {
+            "files": 4,
+            "bytes": 253010,
+            "html": 4
+        },
+        "generators": {
+            "files": 10,
+            "bytes": 545153,
+            "html": 10
+        },
+        "glossary": {
+            "files": 11,
+            "bytes": 365329,
+            "html": 11
+        },
+        "icons": {
+            "files": 5,
+            "bytes": 138150,
+            "html": 0
+        },
+        "images": {
+            "files": 1,
+            "bytes": 126335,
+            "html": 0
+        },
+        "img": {
+            "files": 2,
+            "bytes": 299007,
+            "html": 0
+        },
+        "js": {
+            "files": 110,
+            "bytes": 850576,
+            "html": 0
+        },
+        "libs": {
+            "files": 13,
+            "bytes": 15629789,
+            "html": 0
+        },
+        "media": {
+            "files": 7,
+            "bytes": 241329,
+            "html": 0
+        },
+        "popular": {
+            "files": 1,
+            "bytes": 33922,
+            "html": 1
+        },
+        "privacy": {
+            "files": 1,
+            "bytes": 37627,
+            "html": 1
+        },
+        "reviews": {
+            "files": 1,
+            "bytes": 34919,
+            "html": 1
+        },
+        "shots": {
+            "files": 299,
+            "bytes": 69060804,
+            "html": 2
+        },
+        "sweb-migration": {
+            "files": 30,
+            "bytes": 179756,
+            "html": 0
+        },
+        "tools": {
+            "files": 96,
+            "bytes": 48177471,
+            "html": 0
+        },
+        "widget-demo-desktop-tab": {
+            "files": 8,
+            "bytes": 527280,
+            "html": 1
+        },
+        "Досрочное погашение": {
+            "files": 26,
+            "bytes": 223337,
+            "html": 14
+        },
+        "Инженерные": {
+            "files": 6,
+            "bytes": 213050,
+            "html": 3
+        },
+        "статьи 2026": {
+            "files": 7,
+            "bytes": 253696,
+            "html": 0
+        }
+    },
+    "content_json": {
+        "articles.json": {
+            "bytes": 588619,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "version": "int",
+                "articles": {
+                    "0": "list",
+                    "1": {
+                        "id": "string",
+                        "status": "string",
+                        "created": "string",
+                        "modified": "string",
+                        "url": "string",
+                        "published_at": "string",
+                        "article_no": "integer",
+                        "publish_at": "string",
+                        "keys": "array",
+                        "links": "array",
+                        "cover": "string",
+                        "fields": "array"
+                    },
+                    "count": 30
+                }
+            }
+        },
+        "catalog.json": {
+            "bytes": 26721,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "version": "int",
+                "imported_at": "string(19)",
+                "groups": {
+                    "0": "list",
+                    "1": {
+                        "key": "string",
+                        "category": "string",
+                        "title": "string",
+                        "cards": "array"
+                    },
+                    "count": 5
+                }
+            }
+        },
+        "changes.json": {
+            "bytes": 986,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "files": {
+                    "converters/unit-converter/kilogrammy-v-tonny/index.html": "string(19)",
+                    "converters/unit-converter/milligrammy-v-grammy/index.html": "string(19)",
+                    "converters/unit-converter/milligrammy-v-kilogrammy/index.html": "string(19)",
+                    "converters/unit-converter/milligrammy-v-tonny/index.html": "string(19)",
+                    "converters/unit-converter/milligrammy-v-uncii/index.html": "string(19)",
+                    "converters/unit-converter/milligrammy-v-funty/index.html": "string(19)",
+                    "converters/unit-converter/grammy-v-milligrammy/index.html": "string(19)",
+                    "converters/unit-converter/grammy-v-tonny/index.html": "string(19)",
+                    "converters/unit-converter/grammy-v-funty/index.html": "string(19)",
+                    "converters/unit-converter/kilogrammy-v-milligrammy/index.html": "string(19)",
+                    "sitemap-units.xml": "string(19)"
+                }
+            }
+        },
+        "glossary.json": {
+            "bytes": 34449,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "version": "int",
+                "terms": {
+                    "0": "list",
+                    "1": {
+                        "slug": "string",
+                        "term": "string",
+                        "letter": "string",
+                        "short": "string",
+                        "text": "string",
+                        "example": "string",
+                        "tool_url": "string",
+                        "tool_title": "string",
+                        "updated": "string",
+                        "description": "string"
+                    },
+                    "count": 10
+                }
+            }
+        },
+        "links.json": {
+            "bytes": 125576,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "version": "int",
+                "scan": {
+                    "version": "int",
+                    "at": "string(19)",
+                    "summary": {
+                        "scanned": "integer",
+                        "total": "integer",
+                        "service": "integer",
+                        "links_text": "integer",
+                        "links_nav": "integer",
+                        "links_all": "integer",
+                        "orphans": "integer",
+                        "weak": "integer",
+                        "top": "integer",
+                        "broken_targets": "integer",
+                        "broken_pages": "integer",
+                        "ext": "integer",
+                        "ext_no_rel": "integer",
+                        "nav_only": "integer",
+                        "avg_in": "double"
+                    },
+                    "pages": {
+                        "0": "list",
+                        "1": "array",
+                        "count": 50
+                    },
+                    "edges": {
+                        "0": "list",
+                        "1": "array",
+                        "count": 293
+                    },
+                    "broken": "array(empty)",
+                    "ext": "array(empty)"
+                }
+            }
+        },
+        "media.json": {
+            "bytes": 1514,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "compressed-e7ae.jpg": {
+                    "orig_bytes": "int",
+                    "bytes": "int",
+                    "w": "int",
+                    "h": "int",
+                    "copies": {
+                        "480": "array",
+                        "768": "array"
+                    },
+                    "mtime": "int",
+                    "webp": "bool"
+                },
+                "0021-calc-doc-4526.webp": {
+                    "orig_bytes": "int",
+                    "bytes": "int",
+                    "w": "int",
+                    "h": "int",
+                    "copies": {
+                        "480": "array",
+                        "768": "array"
+                    },
+                    "mtime": "int",
+                    "webp": "bool"
+                }
+            }
+        },
+        "messages.json": {
+            "bytes": 608,
+            "valid_json": true,
+            "type": "list",
+            "schema": {
+                "0": "list",
+                "1": {
+                    "id": "string(12)",
+                    "name": "string(27)",
+                    "email": "string(16)",
+                    "text": "string(27)",
+                    "page": "string(9)",
+                    "at": "string(19)",
+                    "mailed": "bool",
+                    "ip_hash": "string(16)"
+                },
+                "count": 2
+            }
+        },
+        "meta.json": {
+            "bytes": 53540,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "/": {
+                    "title": "string(92)",
+                    "description": "string(277)"
+                },
+                "/404.html": {
+                    "title": "string(56)",
+                    "description": "string(283)"
+                },
+                "/about/": {
+                    "title": "string(83)",
+                    "description": "string(277)"
+                },
+                "/blog/": {
+                    "title": "string(85)",
+                    "description": "string(264)"
+                },
+                "/blog/avto-osago-kbm/": {
+                    "title": "string(88)",
+                    "description": "string(278)"
+                },
+                "/blog/avto-rashod-topliva/": {
+                    "title": "string(109)",
+                    "description": "string(260)"
+                },
+                "/blog/avto-vladenie/": {
+                    "title": "string(95)",
+                    "description": "string(263)"
+                },
+                "/blog/cirkulyacionnyy-nasos-podbor/": {
+                    "title": "string(87)",
+                    "description": "string(289)"
+                },
+                "/blog/diametr-trub-otopleniya-raschet/": {
+                    "title": "string(79)",
+                    "description": "string(265)"
+                },
+                "/blog/dosrochno-ili-na-vklad/": {
+                    "title": "string(86)",
+                    "description": "string(249)"
+                },
+                "/blog/gibridnaya-strategiya-dosrochnogo/": {
+                    "title": "string(92)",
+                    "description": "string(277)"
+                },
+                "/blog/gidrostrelka-raschet/": {
+                    "title": "string(91)",
+                    "description": "string(270)"
+                },
+                "/blog/kak-oformit-dosrochnoe-pogashenie/": {
+                    "title": "string(89)",
+                    "description": "string(262)"
+                },
+                "/blog/kak-sostavit-raspisku/": {
+                    "title": "string(94)",
+                    "description": "string(266)"
+                },
+                "/blog/kombinirovannoe-dosrochnoe-pogashenie/": {
+                    "title": "string(99)",
+                    "description": "string(270)"
+                },
+                "/blog/moshchnost-kotla-raschet/": {
+                    "title": "string(99)",
+                    "description": "string(260)"
+                },
+                "/blog/nalogovy-vychet-i-dosrochnoe/": {
+                    "title": "string(85)",
+                    "description": "string(254)"
+                },
+                "/blog/nalogovy-vychet-kvartira/": {
+                    "title": "string(91)",
+                    "description": "string(244)"
+                },
+                "/blog/neustoyka-alimenty/": {
+                    "title": "string(94)",
+                    "description": "string(268)"
+                },
+                "/blog/obem-sistemy-otopleniya-raschet/": {
+                    "title": "string(94)",
+                    "description": "string(256)"
+                },
+                "/blog/otpusknye/": {
+                    "title": "string(100)",
+                    "description": "string(258)"
+                },
+                "/blog/rasshiritelnyy-bak-podbor/": {
+                    "title": "string(85)",
+                    "description": "string(259)"
+                },
+                "/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/": {
+                    "title": "string(91)",
+                    "description": "string(279)"
+                },
+                "/blog/sokrashchenie-sroka-ili-platezh/": {
+                    "title": "string(102)",
+                    "description": "string(237)"
+                },
+                "/blog/teploventilyator-vulkan/": {
+                    "title": "string(96)",
+                    "description": "string(263)"
+                },
+                "/calculators/": {
+                    "title": "string(109)",
+                    "description": "string(262)"
+                },
+                "/calculators/auto/": {
+                    "title": "string(111)",
+                    "description": "string(277)"
+                },
+                "/calculators/auto/customs/": {
+                    "title": "string(93)",
+                    "description": "string(280)"
+                },
+                "/calculators/auto/fuel/": {
+                    "title": "string(88)",
+                    "description": "string(284)"
+                },
+                "/calculators/auto/osago/": {
+                    "title": "string(96)",
+                    "description": "string(253)"
+                },
+                "/calculators/auto/ownership/": {
+                    "title": "string(90)",
+                    "description": "string(256)"
+                },
+                "/calculators/construction/": {
+                    "title": "string(101)",
+                    "description": "string(271)"
+                },
+                "/calculators/construction/brick/": {
+                    "title": "string(90)",
+                    "description": "string(275)"
+                },
+                "/calculators/construction/laminate/": {
+                    "title": "string(80)",
+                    "description": "string(277)"
+                },
+                "/calculators/construction/paint/": {
+                    "title": "string(84)",
+                    "description": "string(266)"
+                },
+                "/calculators/construction/plaster/": {
+                    "title": "string(81)",
+                    "description": "string(266)"
+                },
+                "/calculators/construction/tile/": {
+                    "title": "string(83)",
+                    "description": "string(276)"
+                },
+                "/calculators/construction/wallpaper/": {
+                    "title": "string(92)",
+                    "description": "string(260)"
+                },
+                "/calculators/engineering/": {
+                    "title": "string(106)",
+                    "description": "string(260)"
+                },
+                "/calculators/engineering/gidrostrelka/": {
+                    "title": "string(99)",
+                    "description": "string(255)"
+                },
+                "/calculators/engineering/otoplenie-obem/": {
+                    "title": "string(100)",
+                    "description": "string(266)"
+                },
+                "/calculators/engineering/vulkan/": {
+                    "title": "string(92)",
+                    "description": "string(262)"
+                },
+                "/calculators/finance/": {
+                    "title": "string(108)",
+                    "description": "string(269)"
+                },
+                "/calculators/finance/alimony/": {
+                    "title": "string(101)",
+                    "description": "string(252)"
+                },
+                "/calculators/finance/average-earnings/": {
+                    "title": "string(97)",
+                    "description": "string(271)"
+                },
+                "/calculators/finance/compound-interest/": {
+                    "title": "string(88)",
+                    "description": "string(276)"
+                },
+                "/calculators/finance/credit/": {
+                    "title": "string(109)",
+                    "description": "string(279)"
+                },
+                "/calculators/finance/deposit/": {
+                    "title": "string(99)",
+                    "description": "string(269)"
+                },
+                "/calculators/finance/dosrochnoe/": {
+                    "title": "string(95)",
+                    "description": "string(273)"
+                },
+                "/calculators/finance/ip-insurance/": {
+                    "title": "string(84)",
+                    "description": "string(243)"
+                },
+                "/calculators/finance/maternity/": {
+                    "title": "string(91)",
+                    "description": "string(265)"
+                },
+                "/calculators/finance/mortgage/": {
+                    "title": "string(97)",
+                    "description": "string(266)"
+                },
+                "/calculators/finance/ndfl/": {
+                    "title": "string(90)",
+                    "description": "string(277)"
+                },
+                "/calculators/finance/penalty/": {
+                    "title": "string(102)",
+                    "description": "string(263)"
+                },
+                "/calculators/finance/salary-delay/": {
+                    "title": "string(93)",
+                    "description": "string(275)"
+                },
+                "/calculators/finance/sick-leave/": {
+                    "title": "string(92)",
+                    "description": "string(273)"
+                },
+                "/calculators/finance/tax-freelancer/": {
+                    "title": "string(74)",
+                    "description": "string(262)"
+                },
+                "/calculators/finance/vacation-pay/": {
+                    "title": "string(103)",
+                    "description": "string(272)"
+                },
+                "/calculators/finance/vat/": {
+                    "title": "string(96)",
+                    "description": "string(268)"
+                },
+                "/contact/": {
+                    "title": "string(87)",
+                    "description": "string(264)"
+                },
+                "/converters/": {
+                    "title": "string(77)",
+                    "description": "string(264)"
+                },
+                "/converters/csv-to-xlsx/": {
+                    "title": "string(76)",
+                    "description": "string(267)"
+                },
+                "/converters/dadata/": {
+                    "title": "string(74)",
+                    "description": "string(268)"
+                },
+                "/converters/image-converter/": {
+                    "title": "string(85)",
+                    "description": "string(250)"
+                },
+                "/converters/ocr/": {
+                    "title": "string(91)",
+                    "description": "string(263)"
+                },
+                "/converters/pdf-to-word/": {
+                    "title": "string(89)",
+                    "description": "string(266)"
+                },
+                "/converters/qr-generator/": {
+                    "title": "string(76)",
+                    "description": "string(269)"
+                },
+                "/converters/seo-translit/": {
+                    "title": "string(78)",
+                    "description": "string(267)"
+                },
+                "/converters/unit-converter/": {
+                    "title": "string(101)",
+                    "description": "string(265)"
+                },
+                "/converters/unit-converter/celsiy-v-farengeyt/": {
+                    "title": "string(104)",
+                    "description": "string(259)"
+                },
+                "/converters/unit-converter/dyuymy-v-santimetry/": {
+                    "title": "string(102)",
+                    "description": "string(257)"
+                },
+                "/converters/unit-converter/farengeyt-v-celsiy/": {
+                    "title": "string(104)",
+                    "description": "string(259)"
+                },
+                "/converters/unit-converter/funty-v-kilogrammy/": {
+                    "title": "string(102)",
+                    "description": "string(257)"
+                },
+                "/converters/unit-converter/futy-v-metry/": {
+                    "title": "string(90)",
+                    "description": "string(245)"
+                },
+                "/converters/unit-converter/grammy-v-funty/": {
+                    "title": "string(94)",
+                    "description": "string(249)"
+                },
+                "/converters/unit-converter/grammy-v-milligrammy/": {
+                    "title": "string(106)",
+                    "description": "string(261)"
+                },
+                "/converters/unit-converter/grammy-v-tonny/": {
+                    "title": "string(94)",
+                    "description": "string(249)"
+                },
+                "/converters/unit-converter/kilogrammy-v-funty/": {
+                    "title": "string(102)",
+                    "description": "string(257)"
+                },
+                "/converters/unit-converter/kilogrammy-v-milligrammy/": {
+                    "title": "string(100)",
+                    "description": "string(269)"
+                },
+                "/converters/unit-converter/kilogrammy-v-tonny/": {
+                    "title": "string(102)",
+                    "description": "string(257)"
+                },
+                "/converters/unit-converter/kilometry-v-mili/": {
+                    "title": "string(98)",
+                    "description": "string(253)"
+                },
+                "/converters/unit-converter/metry-v-futy/": {
+                    "title": "string(90)",
+                    "description": "string(245)"
+                },
+                "/converters/unit-converter/mili-v-kilometry/": {
+                    "title": "string(98)",
+                    "description": "string(253)"
+                },
+                "/converters/unit-converter/milligrammy-v-funty/": {
+                    "title": "string(104)",
+                    "description": "string(259)"
+                },
+                "/converters/unit-converter/milligrammy-v-grammy/": {
+                    "title": "string(106)",
+                    "description": "string(261)"
+                },
+                "/converters/unit-converter/milligrammy-v-kilogrammy/": {
+                    "title": "string(100)",
+                    "description": "string(269)"
+                },
+                "/converters/unit-converter/milligrammy-v-tonny/": {
+                    "title": "string(104)",
+                    "description": "string(259)"
+                },
+                "/converters/unit-converter/milligrammy-v-uncii/": {
+                    "title": "string(104)",
+                    "description": "string(259)"
+                },
+                "/converters/unit-converter/santimetry-v-dyuymy/": {
+                    "title": "string(102)",
+                    "description": "string(257)"
+                },
+                "/games/": {
+                    "title": "string(77)",
+                    "description": "string(246)"
+                },
+                "/games/2048/": {
+                    "title": "string(97)",
+                    "description": "string(264)"
+                },
+                "/games/bubble/": {
+                    "title": "string(85)",
+                    "description": "string(252)"
+                },
+                "/games/water/": {
+                    "title": "string(74)",
+                    "description": "string(272)"
+                },
+                "/generators/": {
+                    "title": "string(93)",
+                    "description": "string(259)"
+                },
+                "/generators/_template.html": {
+                    "title": "string(47)",
+                    "description": "string(264)"
+                },
+                "/generators/auto/": {
+                    "title": "string(102)",
+                    "description": "string(273)"
+                },
+                "/generators/auto/raspiska/": {
+                    "title": "string(99)",
+                    "description": "string(265)"
+                },
+                "/generators/contract/": {
+                    "title": "string(90)",
+                    "description": "string(277)"
+                },
+                "/generators/invoice/": {
+                    "title": "string(85)",
+                    "description": "string(251)"
+                },
+                "/generators/leave-request/": {
+                    "title": "string(80)",
+                    "description": "string(272)"
+                },
+                "/generators/power-of-attorney/": {
+                    "title": "string(89)",
+                    "description": "string(261)"
+                },
+                "/generators/report/": {
+                    "title": "string(80)",
+                    "description": "string(282)"
+                },
+                "/generators/resume/": {
+                    "title": "string(85)",
+                    "description": "string(266)"
+                },
+                "/glossary/": {
+                    "title": "string(100)",
+                    "description": "string(276)"
+                },
+                "/glossary/annuitetnyy-platezh.html": {
+                    "title": "string(95)",
+                    "description": "string(274)"
+                },
+                "/glossary/differencirovannyy-platezh.html": {
+                    "title": "string(109)",
+                    "description": "string(276)"
+                },
+                "/glossary/effektivnaya-stavka.html": {
+                    "title": "string(95)",
+                    "description": "string(283)"
+                },
+                "/glossary/kapitalizaciya-procentov.html": {
+                    "title": "string(105)",
+                    "description": "string(271)"
+                },
+                "/glossary/klyuchevaya-stavka-cb.html": {
+                    "title": "string(94)",
+                    "description": "string(278)"
+                },
+                "/glossary/nalogovyy-vychet.html": {
+                    "title": "string(89)",
+                    "description": "string(262)"
+                },
+                "/glossary/ndfl.html": {
+                    "title": "string(68)",
+                    "description": "string(266)"
+                },
+                "/glossary/pervonachalnyy-vznos.html": {
+                    "title": "string(99)",
+                    "description": "string(271)"
+                },
+                "/glossary/psk-polnaya-stoimost-kredita.html": {
+                    "title": "string(91)",
+                    "description": "string(266)"
+                },
+                "/glossary/slozhnyy-procent.html": {
+                    "title": "string(89)",
+                    "description": "string(272)"
+                },
+                "/offline.html": {
+                    "title": "string(29)",
+                    "description": "string(283)"
+                },
+                "/popular/": {
+                    "title": "string(83)",
+                    "description": "string(274)"
+                },
+                "/privacy/": {
+                    "title": "string(65)",
+                    "description": "string(272)"
+                },
+                "/reviews/": {
+                    "title": "string(83)",
+                    "description": "string(275)"
+                },
+                "/search.html": {
+                    "title": "string(38)",
+                    "description": "string(256)"
+                }
+            }
+        },
+        "metrika-cache.json": {
+            "bytes": 10081,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "items": {
+                    "p7-0-112558731": {
+                        "ok": "boolean",
+                        "error": "string",
+                        "at": "string",
+                        "cached": "boolean",
+                        "days": "integer",
+                        "offset": "integer",
+                        "totals": "array",
+                        "by_day": "array",
+                        "sources": "array"
+                    },
+                    "p1-0-112558731": {
+                        "ok": "boolean",
+                        "error": "string",
+                        "at": "string",
+                        "cached": "boolean",
+                        "days": "integer",
+                        "offset": "integer",
+                        "totals": "array",
+                        "by_day": "array",
+                        "sources": "array"
+                    },
+                    "p30-0-112558731": {
+                        "ok": "boolean",
+                        "error": "string",
+                        "at": "string",
+                        "cached": "boolean",
+                        "days": "integer",
+                        "offset": "integer",
+                        "totals": "array",
+                        "by_day": "array",
+                        "sources": "array"
+                    },
+                    "p7-7-112558731": {
+                        "ok": "boolean",
+                        "error": "string",
+                        "at": "string",
+                        "cached": "boolean",
+                        "days": "integer",
+                        "offset": "integer",
+                        "totals": "array",
+                        "by_day": "array",
+                        "sources": "array"
+                    },
+                    "p90-0-112558731": {
+                        "ok": "boolean",
+                        "error": "string",
+                        "at": "string",
+                        "cached": "boolean",
+                        "days": "integer",
+                        "offset": "integer",
+                        "totals": "array",
+                        "by_day": "array",
+                        "sources": "array"
+                    }
+                },
+                "at": "string(19)",
+                "all_time": {
+                    "ok": "bool",
+                    "error": "string(0)",
+                    "at": "string(19)",
+                    "cached": "bool",
+                    "users": "int",
+                    "from": "string(10)",
+                    "to": "string(10)"
+                }
+            }
+        },
+        "pgen-clusters.json": {
+            "bytes": 1371,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "units": {
+                    "name": "string(31)",
+                    "last_published_at": "string(10)",
+                    "index_check": {
+                        "checked_at": "string",
+                        "ok": "boolean",
+                        "error": "string",
+                        "method": "string",
+                        "checked": "integer",
+                        "indexed": "integer",
+                        "percent": "integer",
+                        "verdict": "string",
+                        "freeze_allowed": "boolean",
+                        "cluster_age_days": "integer",
+                        "api_errors": "integer"
+                    },
+                    "index_history": {
+                        "0": "list",
+                        "1": "array",
+                        "count": 1
+                    }
+                }
+            }
+        },
+        "pgen-items.json": {
+            "bytes": 36109,
+            "valid_json": true,
+            "type": "list",
+            "schema": {
+                "0": "list",
+                "1": {
+                    "id": "string(11)",
+                    "cluster": "string(5)",
+                    "key": "string(5)",
+                    "slug": "string(18)",
+                    "title": "string(57)",
+                    "url": "string(46)",
+                    "data_json": {
+                        "key": "string",
+                        "from": "string",
+                        "to": "string",
+                        "category": "string",
+                        "category_label": "string",
+                        "title": "string",
+                        "slug": "string",
+                        "a": "double",
+                        "b": "integer",
+                        "coefficient": "double",
+                        "formula": "string"
+                    },
+                    "status": "string(9)",
+                    "qa_score": "int",
+                    "qa_words": "int",
+                    "qa_problems": "array(empty)",
+                    "created_at": "string(10)",
+                    "party_id": "string(14)",
+                    "published_at": "string(16)"
+                },
+                "count": 40
+            }
+        },
+        "pgen-parties.json": {
+            "bytes": 1029,
+            "valid_json": true,
+            "type": "list",
+            "schema": {
+                "0": "list",
+                "1": {
+                    "id": "string(14)",
+                    "cluster": "string(5)",
+                    "created_at": "string(10)",
+                    "scheduled_at": "string(10)",
+                    "published_at": "string(16)",
+                    "status": "string(9)",
+                    "items": {
+                        "0": "list",
+                        "1": "string",
+                        "count": 10
+                    }
+                },
+                "count": 2
+            }
+        },
+        "reminders.json": {
+            "bytes": 22228,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "version": "int",
+                "items": {
+                    "0": "list",
+                    "1": {
+                        "id": "string",
+                        "title": "string",
+                        "desc": "string",
+                        "howto": "string",
+                        "category": "string",
+                        "period": "string",
+                        "month": "integer",
+                        "own": "boolean",
+                        "hidden": "boolean",
+                        "last_done": "string",
+                        "postponed_to": "string",
+                        "created": "string"
+                    },
+                    "count": 26
+                },
+                "seeded": {
+                    "site_copy": "string(10)"
+                }
+            }
+        },
+        "reviews.json": {
+            "bytes": 1150,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "version": "int",
+                "items": {
+                    "0": "list",
+                    "1": {
+                        "id": "string",
+                        "name": "string",
+                        "text": "string",
+                        "rating": "integer",
+                        "page": "string",
+                        "at": "string",
+                        "status": "string",
+                        "ip_hash": "string",
+                        "moderated": "string"
+                    },
+                    "count": 3
+                }
+            }
+        },
+        "secrets.json": {
+            "bytes": 317,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "ftp": {
+                    "host": "string(13)",
+                    "port": "int",
+                    "user": "string(10)",
+                    "pass": "string(16)",
+                    "remote_path": "string(12)"
+                },
+                "metrika": {
+                    "token": "string(62)",
+                    "counter": "string(9)"
+                }
+            }
+        },
+        "seo.json": {
+            "bytes": 1185564,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "version": "int",
+                "keywords": {
+                    "/privacy/": "string(53)"
+                },
+                "scan": {
+                    "version": "int",
+                    "at": "string(19)",
+                    "summary": {
+                        "scanned": "integer",
+                        "total": "integer",
+                        "ok": "integer",
+                        "warn": "integer",
+                        "err": "integer",
+                        "avg": "integer",
+                        "worst": "integer",
+                        "dupe_titles": "integer",
+                        "dupe_descs": "integer",
+                        "no_sitemap": "integer",
+                        "service": "integer",
+                        "orphans": "integer",
+                        "stale": "integer",
+                        "no_date": "integer",
+                        "dupes": "integer"
+                    },
+                    "pages": {
+                        "0": "list",
+                        "1": "array",
+                        "count": 125
+                    }
+                }
+            }
+        },
+        "settings.json": {
+            "bytes": 392,
+            "valid_json": true,
+            "type": "object",
+            "schema": {
+                "brand": "string(7)",
+                "email": "string(16)",
+                "metrika": "string(0)",
+                "tg": "string(0)",
+                "ads_enabled": "bool",
+                "socials": "array(empty)",
+                "blacklist": {
+                    "0": "list",
+                    "1": "string(42)",
+                    "count": 1
+                },
+                "maintenance": {
+                    "on": "bool",
+                    "text": "string(0)"
+                },
+                "login_hours": {
+                    "from": "string(0)",
+                    "to": "string(0)"
+                },
+                "metrika_at": "string(0)",
+                "notice_at": "string(0)"
+            }
+        }
+    }
+}

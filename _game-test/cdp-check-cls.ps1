@@ -1,4 +1,4 @@
-# cdp-check-cls.ps1 — атрибуция CLS: до загрузки впрыскиваем коллектор
+﻿# cdp-check-cls.ps1 — атрибуция CLS: до загрузки впрыскиваем коллектор
 # (PerformanceObserver layout-shift + MutationObserver вставок + paint), после ожидания
 # печатаем дамп из JS-файла. Мобайл-вьюпорт 390x844 (как PSI).
 param(
@@ -25,6 +25,7 @@ $collector = @'
 window.__MARK=1;window.__cls=[];window.__ins=[];window.__paint=[];
 try{new PerformanceObserver(function(l){for(var i=0;i<l.getEntries().length;i++){var e=l.getEntries()[i];if(e.hadRecentInput)continue;var s=[];try{var ss=e.sources||[];for(var j=0;j<ss.length;j++){var n=ss[j].node;var t=n?n.tagName:'';var id=n&&n.id?'#'+n.id:'';var c=n?(typeof n.className==='string'?n.className:(n.className&&n.className.baseVal)||''):'';var pr=ss[j].previousRect,cr=ss[j].currentRect;s.push(t+id+'.'+String(c).trim().split(/\s+/).join('.')+' dy='+Math.round((cr?cr.top:0)-(pr?pr.top:0))+' h'+Math.round(pr?pr.height:0)+'->'+Math.round(cr?cr.height:0));}}catch(x){s.push('src-err:'+x.message)}window.__cls.push({v:+e.value.toFixed(4),t:Math.round(e.startTime),s:s});}}).observe({type:'layout-shift'});}catch(x){window.__cls.push({v:0,t:0,s:['obs-err:'+x.message]});}
 try{new PerformanceObserver(function(l){for(var i=0;i<l.getEntries().length;i++){var e=l.getEntries()[i];window.__paint.push(e.name+'@'+Math.round(e.startTime));}}).observe({type:'paint',buffered:true});}catch(x){}
+try{window.__lcp=[];new PerformanceObserver(function(l){var es=l.getEntries();for(var i=0;i<es.length;i++){var e=es[i];var n=e.element;var c=n?(typeof n.className==='string'?n.className:(n.className&&n.className.baseVal)||''):'';window.__lcp.push({t:Math.round(e.startTime),size:Math.round(e.size),el:n?n.tagName.toLowerCase()+'.'+String(c).trim().split(/\s+/).join('.'):'n/a'});}}).observe({type:'largest-contentful-paint',buffered:true});}catch(x){}
 try{var mo=new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){for(var j=0;j<ms[i].addedNodes.length;j++){var n=ms[i].addedNodes[j];if(!n||n.nodeType!==1)continue;if(n.tagName==='SCRIPT'||n.tagName==='STYLE'||n.tagName==='LINK'||n.tagName==='META'||n.tagName==='HEAD'||n.tagName==='BODY')continue;var id=n.id?'#'+n.id:'';var c=typeof n.className==='string'?n.className:(n.className&&n.className.baseVal)||'';var h=0;try{h=Math.round(n.getBoundingClientRect().height)}catch(x){}window.__ins.push(Math.round(performance.now())+'ms '+n.tagName+id+'.'+String(c).trim().split(/\s+/).join('.')+' h='+h);}}});mo.observe(document,{childList:true,subtree:true});}catch(x){}
 '@
 

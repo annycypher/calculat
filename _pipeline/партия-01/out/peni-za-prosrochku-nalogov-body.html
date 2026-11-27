@@ -1,0 +1,212 @@
+
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
+  <header class="site-header app-header">
+    <div class="container header-inner">
+      <a class="logo" href="/" aria-label="CalcDoc — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="2.5" width="16" height="19" rx="3"/><path d="M8 7.5h8M8 12h4M16 12h.01M8 16.5h4M16 16.5h.01"/>
+          </svg>
+        </span>
+        <b>Calc<span>Doc</span></b>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Главное меню">
+        <div class="nav-item">
+          <a class="nav-link" href="/calculators/">Калькуляторы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navCalc" aria-label="Развернуть «Калькуляторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navCalc">
+            <a href="/calculators/finance/">Финансы и налоги<b>16</b></a>
+            <a href="/calculators/construction/">Стройка и ремонт<b>6</b></a>
+            <a href="/calculators/auto/">Авто<b>4</b></a>
+            <a href="/calculators/engineering/">Инженерные расчёты<b>3</b></a>
+            <span class="nav-soon-item">Маркетинг и аналитика<span class="nav-soon">скоро</span></span>
+            <a class="nav-all" href="/calculators/">Все калькуляторы</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navFiles">
+            <a href="/generators/auto/">Автомобильные</a>
+            <a href="/generators/auto/raspiska/">Расписка</a>
+            <a href="/generators/contract/">Договор</a>
+            <a href="/generators/invoice/">Счёт на оплату</a>
+            <a href="/generators/leave-request/">Заявление на отпуск</a>
+            <a href="/generators/power-of-attorney/">Доверенность</a>
+            <a href="/generators/report/">Отчёт</a>
+            <a href="/generators/resume/">Резюме</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="/converters/">Конвертеры</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navConv" aria-label="Развернуть «Конвертеры»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navConv">
+            <a href="/converters/csv-to-xlsx/">CSV → Excel</a>
+            <a href="/converters/pdf-to-word/">PDF → Word</a>
+            <a href="/converters/image-converter/">Изображения</a>
+            <a href="/converters/qr-generator/">QR-код</a>
+            <a href="/converters/seo-translit/">SEO-транслит</a>
+            <a href="/converters/dadata/">DaData</a>
+            <a href="/converters/unit-converter/">Единицы измерения</a>
+            <a class="nav-all" href="/converters/">Все конвертеры</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="/games/">Мини-игры</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navGames" aria-label="Развернуть «Мини-игры»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="nav-panel" id="navGames">
+            <a href="/games/2048/">2048</a>
+            <a href="/games/bubble/">Пузыри</a>
+            <a href="/games/water/">Вода</a>
+            <a class="nav-all" href="/games/">Все игры</a>
+          </div>
+        </div>
+        <div class="nav-item nav-item-plain"><a class="nav-link" href="/about/">О проекте</a></div>
+      </nav>
+      <div class="head-cta header-actions">
+        <button class="icon-btn" type="button" id="themeToggle" aria-label="Переключить тему" title="Тема">🌓</button>
+        <button class="icon-btn" type="button" id="installBtn" hidden aria-label="Скачать на рабочий стол" title="Скачать на рабочий стол"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 20h14"/></svg></button>
+      </div>
+      <button class="nav-burger" type="button" id="navBurger" aria-label="Меню" aria-expanded="false" aria-controls="mainNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <div class="container tool-hero">
+      <nav class="breadcrumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / Пени за просрочку налогов и взносов: как считать в 2026 году</nav>
+      <h1>Пени за просрочку налогов и взносов: как считать в 2026 году</h1>
+      <p class="tool-meta">Обновлено: 18 ноября 2026</p>
+    </div>
+
+    <!--SLOT:banner-top-->
+    <!--/SLOT:banner-top-->
+    <!--SLOT:ads-top-->
+    <!--/SLOT:ads-top-->
+    <div class="container section">
+      <div class="prose">
+        <span class="eyebrow">Налоги и взносы</span>
+        <p>Пени — это компенсация за то, что налог или взнос заплатили позже установленного срока. Они начисляются за каждый календарный день просрочки и зависят от ключевой ставки Банка России. Разберём формулу, с какого дня идёт отсчёт, как проверить начисление в личном кабинете и что делать, если сумма кажется завышенной.</p>
+        <h2>Пени и штраф — это разные вещи</h2>
+        <p>Штраф — наказание за нарушение: у него фиксированный размер, и он не зависит от того, сколько дней длится просрочка. Пени — плата за то, что деньги бюджет получил позже: чем дольше долг висит, тем больше сумма. За одно и то же нарушение могут начислить и штраф, и пени — это нормально и не считается двойным наказанием.</p>
+        <p>Есть и третья величина — недоимка: сам неуплаченный налог. Её взыскивают отдельно от пеней, и именно на недоимку начисляются пени, а не наоборот.</p>
+        <h2>Формула: 1/300 ключевой ставки за каждый день</h2>
+        <p>Для физических лиц и индивидуальных предпринимателей действует правило: пени за день просрочки равны 1/300 ключевой ставки ЦБ, умноженной на сумму долга. 【факт】 Для организаций ставка пеней зависит от длительности просрочки — это отдельное правило, здесь его не разбираем.</p>
+        <p>Формула целиком выглядит так:</p>
+        <p><b>Пени = сумма долга × ключевая ставка × дни просрочки / 300</b></p>
+        <p>Дни считаются календарные, включая выходные и праздники. Ставка берётся та, что действовала в соответствующий период: если просрочка «пересекает» изменение ключевой ставки, расчёт разбивают на отрезки. Для длинного долга это и есть главная причина расхождений между ручным счётом и суммой в личном кабинете.</p>
+        <h2>С какого дня начисляют и когда останавливают</h2>
+        <p>Отсчёт начинается со дня, следующего за сроком уплаты. 【факт】 Если срок — 28 апреля, то первый день просрочки — 29 апреля. За сам день уплаты, если деньги ушли в срок, пени не начисляют.</p>
+        <p>Начисление прекращается на дату фактической уплаты: день платежа в расчёт уже входит. Если деньги списали с единого налогового счёта, ориентируйтесь на дату списания, а не на дату, когда вы отправили платёжку.</p>
+        <p>Отдельный случай — когда налоговая ошиблась в расчёте или вы сдали уточнённую декларацию. Тогда пени пересчитывают: правило простое — платить нужно по своей реальной обязанности, а не по ошибочной строке в требовании.</p>
+        <h2>Пример расчёта</h2>
+        <p>Допустим, предприниматель должен был заплатить фиксированный взнос 10 000 рублей до 28 апреля, а заплатил 15 мая. Просрочка — 17 дней.</p>
+        <table class="seo-table">
+          <thead><tr><th>Что берём</th><th>Значение</th></tr></thead>
+          <tbody>
+            <tr><td>Сумма долга</td><td>10 000 ₽</td></tr>
+            <tr><td>Ключевая ставка</td><td>по периодам просрочки 【факт】</td></tr>
+            <tr><td>Дни просрочки</td><td>17</td></tr>
+            <tr><td>Формула</td><td>10 000 × ставка × 17 / 300</td></tr>
+          </tbody>
+        </table>
+        <p>Если ставка не менялась и составляла, скажем, 16% годовых, пени равны 10 000 × 0,16 × 17 / 300 ≈ 90,7 рубля. Сумма кажется небольшой — но растёт линейно, и за три месяца просрочки она уже втрое больше.</p>
+        <h2>Пени по взносам ИП</h2>
+        <p>С 2023 года взносы и налоги платятся на единый налоговый счёт, но природа пеней не изменилась: за просрочку взносов начисляют те же пени по 1/300 ставки. 【факт】 Важно, что взносы, уплаченные с опозданием, всё равно учитываются в уменьшении налога — но только в том периоде, когда их фактически списали.</p>
+        <p>Для самозанятых на НПД взносов нет, поэтому и пеней по ним не бывает: если видите в требовании «пени по взносам», проверьте, не перепутаны ли режимы.</p>
+        <h2>Как проверить начисление</h2>
+        <ul>
+          <li>Возьмите в личном кабинете ФНС сумму недоимки и период, за который начислены пени.</li>
+          <li>Проверьте ставку по периодам: если она менялась, считайте отрезками.</li>
+          <li>Сверьте дату окончания начисления — день списания долга должен совпадать с вашей платёжкой.</li>
+          <li>Если расхождение больше нескольких рублей, подайте заявление на перерасчёт с расчётом.</li>
+        </ul>
+        <p>Частая причина «лишних» пеней — неверная дата в платёжном поручении: деньги ушли вовремя, но попали в бюджет позже из-за реквизитов. В этом случае помогает обращение с копией платёжки.</p>
+        <h2>Частые вопросы</h2>
+        <h3>Начисляют ли пени, если долг меньше рубля?</h3>
+        <p>Формально начисление идёт за каждый день, но суммы меньше копейки при округлении не учитывают. Практический совет: гасите долг целиком, а не с точностью до рубля, иначе хвост будет тянуться месяцами.</p>
+        <h3>Можно ли не платить пени, если налог насчитали ошибочно?</h3>
+        <p>Можно и нужно не платить, пока ошибка не устранена, — но только если вы готовы обосновать это документами. Если ошибка на стороне налоговой, пени должны обнулить после перерасчёта.</p>
+        <h3>Пени входят в расходы при расчёте налога?</h3>
+        <p>На УСН «доходы минус расходы» и в общем режиме пени не уменьшают налоговую базу. 【факт】 Поэтому просрочка обходится дороже, чем кажется: и пени заплатить, и вычета по ним нет.</p>
+        <h2>Когда пени не начисляют</h2>
+        <p>Есть ситуации, когда просрочка формально есть, но пеней быть не должно. Первая — если налоговая неправильно посчитала налог и вы платите по своей версии: до момента, пока ошибка не подтверждена, обязанности платить «по требованию» нет. Вторая — если вы подали уточнённую декларацию и доплатили налог до того, как узнали о недоимке: пени пересчитывают.</p>
+        <p>Третья ситуация — блокировка счёта или арест имущества, из-за которых платёж физически не мог пройти. Здесь нужны документы, подтверждающие невозможность платежа: без них перерасчёт не сделают.</p>
+        <p>И отдельно про «техническую» просрочку: платёж отправлен в срок, но банк или казначейство провели его позже. Если есть платёжное поручение с датой в пределах срока, пени обычно снимают по заявлению — но заявление нужно подать, автоматически это не происходит.</p>
+        <h2>Сколько это в деньгах: ориентиры</h2>
+        <p>Полезно держать в голове порядок величин. При долге 10 000 рублей и ставке 16% годовых один день просрочки стоит около 5,3 рубля, месяц — примерно 160 рублей, квартал — около 480. При долге 100 000 рублей умножьте на десять: месяц просрочки — уже 1 600 рублей.</p>
+        <p>Для бизнеса это обычно не критично, но есть неприятный эффект: пени «капают» на общую сумму долга, а деньги в этот момент работают в обороте. Поэтому платить по календарю почти всегда выгоднее, чем «докопить и закрыть всё сразу».</p>
+        <h2>Что дальше: посчитайте свои пени</h2>
+        <p>Сумма пеней зависит от трёх величин: долга, ставки и дней. Чтобы не считать отрезками вручную, подставьте свои цифры в калькулятор — он разобьёт период по ставкам и покажет итог.</p>
+
+        <span class="eyebrow">Смотрите также</span>
+        <div class="seo-links">
+          <a href="/calculators/finance/penalty/">калькулятор пеней</a>
+          <a href="/calculators/finance/ip-insurance/">калькулятор взносов ИП</a>
+          <a href="/calculators/finance/">налоговые калькуляторы</a>
+        </div>
+
+        <p class="calc-note">Расчёты носят справочный характер: точные суммы, ставки и нормы уточняйте в договоре, у ведомства или у профильного специалиста. Все вычисления выполняются в браузере и не покидают ваше устройство.</p>
+      </div>
+    </div>
+    <!--SLOT:banner-footer-->
+    <!--/SLOT:banner-footer-->
+          <!--SLOT:reviews-->
+          <!--/SLOT:reviews-->
+      <section class="reviews" id="reviews-form" data-page="/blog/peni-za-prosrochku-nalogov/" style="max-width:1120px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
+        <h2 style="margin:0 0 6px;font-size:20px">Оставить отзыв</h2>
+        <p style="margin:0 0 14px;font-size:14px;color:#a9a4bb">Почту не спрашиваем: нужны только имя, текст и, если хотите, оценка. Отзыв появляется на сайте после проверки.</p>
+        <form method="post" action="/api/reviews.php" data-reviews-form>
+          <input type="hidden" name="page" value="/blog/peni-za-prosrochku-nalogov/" />
+          <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">
+            <label for="reviews-website">Не заполняйте это поле</label>
+            <input type="text" id="reviews-website" name="website" value="" tabindex="-1" autocomplete="off" />
+          </div>
+          <label for="reviews-name">Ваше имя</label>
+          <input type="text" id="reviews-name" name="name" required minlength="2" maxlength="30" autocomplete="name" />
+          <label for="reviews-text">Комментарий</label>
+          <textarea id="reviews-text" name="text" required minlength="10" maxlength="1000" rows="4" style="width:100%"></textarea>
+          <fieldset style="border:0;margin:12px 0 0;padding:0">
+            <legend style="font-size:14px;color:#a9a4bb">Оценка — по желанию</legend>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="0" checked /> без оценки</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="5" /> ★★★★★</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="4" /> ★★★★</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="3" /> ★★★</label>
+            <label style="margin-right:12px"><input type="radio" name="rating" value="2" /> ★★</label>
+            <label><input type="radio" name="rating" value="1" /> ★</label>
+          </fieldset>
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px">
+            <button data-metric-goal="отзыв" type="submit">Отправить отзыв</button>
+            <span data-reviews-note style="font-size:13px;color:#a9a4bb">Публикуется после проверки.</span>
+          </div>
+        </form>
+      </section>
+      <script src="/js/reviews.js?v=42" defer></script>
+<!--SLOT:ads-before-footer-->
+    <!--/SLOT:ads-before-footer-->
+</main>
+
+  <section class="container section" aria-label="Другие инструменты"><h2 class="section-title">Другие инструменты</h2><div class="chips"><a class="chip" href="/calculators/finance/tax-freelancer/"><span>💼</span>Налог фрилансера</a><a class="chip" href="/calculators/finance/vacation-pay/"><span>🏖️</span>Отпускные</a><a class="chip" href="/calculators/finance/mortgage/"><span>🏠</span>Ипотека</a><a class="chip" href="/calculators/finance/deposit/"><span>💰</span>Калькулятор вкладов</a><a class="chip" href="/generators/resume/"><span>📄</span>Резюме</a><a class="chip" href="/generators/power-of-attorney/"><span>✍️</span>Доверенность</a><a class="chip" href="/generators/contract/"><span>📋</span>Договор</a><a class="chip" href="/generators/leave-request/"><span>🗓️</span>Заявление на отпуск</a><a class="chip" href="/converters/image-converter/"><span>🖼️</span>Сжатие изображений</a><a class="chip" href="/converters/csv-to-xlsx/"><span>📑</span>CSV → Excel</a><a class="chip" href="/converters/pdf-to-word/"><span>📄</span>PDF → Word</a><a class="chip" href="/games/"><span>🎮</span>Мини-игры</a><a class="chip" href="/converters/qr-generator/"><span>📱</span>QR-код</a><a class="chip" href="/calculators/finance/penalty/"><span>💳</span>Пеня</a><a class="chip" href="/calculators/finance/vat/"><span>🧾</span>НДС</a><a class="chip" href="/calculators/construction/brick/"><span>🧱</span>Кирпич</a><a class="chip" href="/calculators/finance/alimony/"><span>👪</span>Алименты</a><a class="chip" href="/calculators/construction/wallpaper/"><span>🧻</span>Обои</a><a class="chip" href="/calculators/construction/"><span>🏗️</span>Стройка и ремонт</a><a class="chip" href="/calculators/construction/tile/"><span>🔲</span>Плитка</a><a class="chip" href="/calculators/construction/laminate/"><span>🪵</span>Ламинат</a><a class="chip" href="/calculators/construction/plaster/"><span>🪨</span>Штукатурка</a><a class="chip" href="/calculators/construction/paint/"><span>🪣</span>Краска</a><a class="chip" href="/calculators/finance/"><span>🧮</span>Финансы и налоги</a><a class="chip" href="/calculators/finance/credit/"><span>🏦</span>Кредит</a><a class="chip" href="/calculators/finance/sick-leave/"><span>🤒</span>Больничный</a><a class="chip" href="/calculators/finance/maternity/"><span>👶</span>Декретные</a><a class="chip" href="/calculators/finance/ndfl/"><span>📊</span>НДФЛ и вычеты</a><a class="chip" href="/calculators/finance/ip-insurance/"><span>🧑‍💼</span>Взносы ИП</a><a class="chip" href="/calculators/finance/salary-delay/"><span>⏰</span>Задержка зарплаты</a><a class="chip" href="/calculators/finance/compound-interest/"><span>📈</span>Сложный процент</a><a class="chip" href="/calculators/finance/average-earnings/"><span>📅</span>Средний заработок</a><a class="chip" href="/generators/invoice/"><span>💳</span>Счёт</a><a class="chip" href="/generators/report/"><span>📊</span>Отчёт</a><a class="chip" href="/converters/dadata/"><span>🔎</span>DaData</a><a class="chip" href="/converters/seo-translit/"><span>🔤</span>SEO транслит</a></div></section>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav" aria-label="Разделы сайта">
+        <a href="/calculators/">Калькуляторы</a>
+        <a href="/generators/">Документы</a>
+        <a href="/converters/">Конвертеры</a>
+        <a href="/blog/">Статьи и инструкции</a>
+        <a href="/reviews/">Отзывы</a>
+        <a href="/popular/">Популярное</a>
+
+        <a href="/glossary/">Глоссарий</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Служебные страницы">
+        <a href="/about/">О проекте</a>
+        <a href="/contact/">Контакты</a>
+        <a href="/privacy/">Конфиденциальность</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
+

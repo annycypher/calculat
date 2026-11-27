@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Взносы ИП 2026: сколько платить — проверка виджета соцсетей | Калькулятор Док</title>
+<meta property="og:url" content="https://calc-doc.ru/blog/vznosy-ip-2026/">
+<link rel="canonical" href="https://calc-doc.ru/blog/vznosy-ip-2026/">
+<style>
+  /* Подложка проверки: имитация обычной страницы сайта. Сам виджет стилизует social-widget.css. */
+  :root{ --ink:#111827; --muted:#6B7280; --bg:#F8FAFC; }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .info-bar{position:sticky;top:0;z-index:50;background:#F5F3FF;border-bottom:1px solid #E9E4F8;
+    padding:10px 16px;font-size:13.5px;color:#4C1D95;text-align:center}
+  .info-bar b{color:#2E1065}
+  main{max-width:720px;margin:0 auto;padding:28px 18px 120vh}
+  main h1{font-size:26px;line-height:1.25;margin:6px 0 10px}
+  main .lead{color:#374151;font-size:17px}
+  main h2{font-size:20px;margin-top:34px}
+  main p{color:#374151}
+  .badge{display:inline-block;background:#EDE9FE;color:#6D28D9;font-size:12.5px;font-weight:600;
+    padding:3px 10px;border-radius:999px;letter-spacing:.02em}
+</style>
+<!-- боевые файлы виджета: те же, что подключаются на страницах сайта -->
+<link rel="stylesheet" href="/social-widget.css?v=1" />
+</head>
+<body>
+
+<div class="info-bar">
+  <b>Проверка боевого виджета соцсетей.</b>
+  Каналы приходят из <code>/api/social.php</code> (реестр панели), стили и скрипт — из
+  <code>/social-widget.css</code> и <code>/js/social-widget.js</code>.
+  Язычок справа всегда на месте; окно уже 1000px — круглая кнопка внизу справа.
+</div>
+
+<main>
+  <span class="badge">Тестовая страница</span>
+  <h1>Взносы ИП 2026: сколько платить и как посчитать</h1>
+  <p class="lead">Это подложка для проверки виджета: та же геометрия, что в согласованном демо,
+    но данные о каналах — настоящие, из реестра админки.</p>
+
+  <h2>Что проверяем</h2>
+  <p><b>Десктоп:</b> у правого края висит фиолетовый язычок, нажатие раскрывает панель слева от него.
+    <b>Телефон:</b> вместо язычка — круглая кнопка внизу справа, нажатие поднимает нижний лист.</p>
+  <p>Список «Наши каналы» строится из <b>content/social/channels.json</b>: только включённые каналы
+    с заполненной ссылкой. Пустая ссылка (канал заведён, но адрес ещё не прислали) в виджет не попадает.</p>
+
+  <h2>Кнопки внизу панели</h2>
+  <p>«Поделиться» открывает системное меню шаринга, если оно есть; иначе ссылка копируется
+    с подтверждением. «Скопировать ссылку» всегда кладёт в буфер адрес текущей страницы.</p>
+
+  <h2>Скролл</h2>
+  <p>Прокрутите страницу — иконка не убегает ни вверх, ни вниз.</p>
+</main>
+
+<script src="/js/social-widget.js?v=1" defer></script>
+</body>
+</html>

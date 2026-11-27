@@ -1,0 +1,62 @@
+{
+ "https://calc-doc.ru/": {
+  "status": 200,
+  "size": 143787,
+  "md5": "d314d0aac57df093557099c5f965a277",
+  "banners": 0,
+  "style": 0,
+  "slots": 11,
+  "pairs": 11,
+  "errors": 0
+ },
+ "https://calc-doc.ru/calculators/": {
+  "status": 200,
+  "size": 55786,
+  "md5": "abc7b74d72800ebdb3a651399d59118c",
+  "banners": 0,
+  "style": 0,
+  "slots": 9,
+  "pairs": 9,
+  "errors": 0
+ },
+ "https://calc-doc.ru/blog/": {
+  "status": 200,
+  "size": 62905,
+  "md5": "3bb146d6b8fc710aa71bea79083e86f4",
+  "banners": 0,
+  "style": 0,
+  "slots": 9,
+  "pairs": 9,
+  "errors": 0
+ },
+ "https://calc-doc.ru/calculators/finance/dosrochnoe/": {
+  "status": 200,
+  "size": 57915,
+  "md5": "6c5c49f916e9da5c62269d10691d2cbd",
+  "banners": 0,
+  "style": 0,
+  "slots": 10,
+  "pairs": 10,
+  "errors": 0
+ },
+ "https://calc-doc.ru/converters/qr-generator/": {
+  "status": 200,
+  "size": 55208,
+  "md5": "9beacb7697f95a47f2a51e6c47dbe082",
+  "banners": 0,
+  "style": 0,
+  "slots": 9,
+  "pairs": 9,
+  "errors": 0
+ },
+ "https://calc-doc.ru/blog/avto-rashod-topliva/": {
+  "status": 200,
+  "size": 45407,
+  "md5": "f104865d2a886eefb396afc6927319f0",
+  "banners": 0,
+  "style": 0,
+  "slots": 9,
+  "pairs": 9,
+  "errors": 0
+ }
+}

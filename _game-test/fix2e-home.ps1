@@ -1,4 +1,4 @@
-# fix2e-home.ps1 — Fix 2e: вынос inline-блока home-inline (home.css) из index.html
+﻿# fix2e-home.ps1 — Fix 2e: вынос inline-блока home-inline (home.css) из index.html
 # в новый файл /css/home-inline.css (UTF-8 no-BOM). На месте блока — асинхронный
 # <link media="print" onload="this.media='all'"> + <noscript>, паттерн как у bundle.css.
 # Идемпотентно: если <style id="home-inline"> уже нет — пропуск.

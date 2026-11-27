@@ -1,4 +1,4 @@
-# check-add-tool.ps1 — тест чек-листа «новый инструмент» (шаг 12.0).
+﻿# check-add-tool.ps1 — тест чек-листа «новый инструмент» (шаг 12.0).
 #
 # Сервер не нужен: тест работает с движком чек-листа и состоянием в content/add-tool.json.
 # Запуск: powershell -NoProfile -ExecutionPolicy Bypass -File _game-test\check-add-tool.ps1

@@ -1,0 +1,216 @@
+﻿=== inc\seo.php ===
+26: require_once __DIR__ . '/pages.php';        // site_pages_list(), site_page_file()
+27: require_once __DIR__ . '/ads.php';          // ads_service_pages(): служебные страницы (политика, поиск, 404)
+42: function seo_file(): string {
+48: function seo_criteria(): array {
+68: function seo_tone(int $score): string {
+74: function seo_tone_title(string $tone): string {
+81: function seo_tag_texts(DOMDocument $doc, string $tag): array {
+92: function seo_link_path(string $href): string {
+103: function seo_inside_nav(DOMNode $node, array $navs): bool {
+111: function seo_count_words(string $text): int {
+116: function seo_parse(string $html): array {
+204: function seo_read(string $rel): string {
+212: function seo_sitemap(): array {
+228: function seo_norm(string $text): string {
+233: function seo_days_ago(string $date): int {
+246: function seo_check_row(string $title, int $max, bool $pass, string $note, ?int $points = null): array {
+253: function seo_has_key(string $text, string $keyword): bool {
+270: function seo_key_occurrences(array $textTokens, array $keyTokens): int {
+285: function seo_density(string $text, string $keyword): float {
+294: function seo_analyze(string $rel, string $html, array $opts = array()): array {
+422: function seo_meta_map(array $pages, array &$cache): array {
+434: function seo_scan(array $only = array(), bool $with_dupes = true): array {
+523: function seo_scan_find(array $scan, string $rel): array {
+531: function seo_scan_worst(array $scan, int $limit = 0, string $tone = ''): array {
+542: function seo_scan_save(array $scan): bool {
+551: function seo_scan_get(): array {
+564: function seo_scan_orphans(array $scan, bool $withService = false): array {
+574: function seo_scan_stale(array $scan, int $days = SEO_FRESH_DAYS): array {
+584: function seo_scan_nodate(array $scan): array {
+593: function seo_scan_dupes(array $scan): array {
+625: function seo_scan_suggest_sources(string $rel, array $scan): array {
+644: function seo_data_save(array $patch): bool {
+653: function seo_positions(): array {
+672: function seo_position_save(array $in, string $id = ''): array {
+713: function seo_position_delete(string $id): bool {
+723: function seo_position_points(array $rows): array {
+739: function seo_position_trend(array $rows): array {
+763: function seo_positions_tracked(): array {
+786: function seo_positions_summary(): array {
+800: function seo_keywords_set(string $rel, string $keyword): array {
+818: function seo_stop_words(): array {
+827: function seo_keyword_from(string $h1): string {
+853: function seo_tokens(string $text): array {
+858: function seo_stem(string $word): string {
+864: function seo_keyword(string $rel, string $h1, array $overrides = array()): string {
+873: function seo_keywords_saved(): array {
+=== inc\seo-gsc.php ===
+20: function seo_gsc_dir(): string {
+23: function seo_gsc_db(): string {
+26: function seo_gsc_ensure(): void {
+32: function seo_gsc_pdo(): PDO {
+46: function seo_gsc_init(): void {
+99: function seo_gsc_setting(string $name, string $default = ''): string {
+105: function seo_gsc_set_setting(string $name, string $value): void {
+111: function seo_gsc_key_file(): string {
+115: function seo_gsc_key_load(): ?array {
+125: function seo_gsc_key_save(array $key): void {
+136: function seo_gsc_key_delete(): void {
+144: function seo_gsc_log(string $api, string $status, int $code, string $note = ''): void {
+154: function seo_gsc_b64(string $data): string {
+157: function seo_gsc_jwt(array $key, string $scope): string {
+174: function seo_gsc_access_token(array $key, bool $force = false): string {
+203: function seo_gsc_http(string $url, string $method, array $headers, string $body = ''): array {
+228: function seo_gsc_sites(array $key): array {
+242: function seo_gsc_site(array $key): string {
+252: function seo_gsc_query(array $key, string $site, string $day, int $startRow): array {
+273: function seo_gsc_collect_day(array $key, string $site, string $day): array {
+328: function seo_gsc_inspect_url(array $key, string $site, string $url): array {
+366: function seo_gsc_verdict_indexed(string $verdict): bool {
+371: function seo_gsc_run(): array {
+408: function seo_gsc_latest_dates(int $n): array {
+413: function seo_gsc_latest_day(): string {
+417: function seo_gsc_days_count(): int {
+420: function seo_gsc_metrics(array $dates): array {
+441: function seo_gsc_top_queries(int $limit = 20): array {
+450: function seo_top_queries(int $limit = 20, int $days = 28): array {
+468: function seo_gsc_series(int $days = 90): array {
+476: function seo_gsc_pages(array $dates, int $limit = 15): array {
+485: function seo_gsc_query_clicks(array $dates): array {
+496: function seo_gsc_growth(int $days = 7, int $limit = 10): array {
+516: function seo_gsc_alerts(): array {
+537: function seo_gsc_prune(int $months = 6): int {
+=== inc\seo-psi.php ===
+12: function seo_psi_init(): void {
+39: function seo_psi_key(): string { return seo_gsc_setting('psi_api_key', ''); }
+40: function seo_psi_set_key(string $key): void { seo_gsc_set_setting('psi_api_key', trim($key)); }
+42: function seo_psi_pages(): array {
+45: function seo_psi_add_page(string $url, string $label): void {
+49: function seo_psi_set_active(int $id, bool $active): void {
+53: function seo_psi_delete_page(int $id): void {
+59: function seo_psi_fetch(string $url): array {
+86: function seo_psi_run_page(int $pageId): array {
+105: function seo_psi_run_all(): array {
+131: function seo_psi_latest(): array {
+156: function seo_psi_series(int $pageId): array {
+162: function seo_psi_summary(): array {
+=== inc\seo-batches.php ===
+25: require_once __DIR__ . '/seo-gsc.php';
+31: function seo_batch_init(): void {
+58: function seo_batch_migrate(): void {
+82: function seo_batch_published_urls(string $cluster = 'units'): array {
+103: function seo_batch_url_path(string $url): string {
+113: function seo_batch_url_set(array $urls): array {
+124: function seo_batch_created_human(array $batch): string {
+130: function seo_batch_find_duplicate(string $cluster, array $urls): ?array {
+145: function seo_batch_create(string $cluster = 'units', array $urls = array(), string $source = 'published'): array {
+182: function seo_batch_delete(int $batchId): array {
+200: function seo_batch_sync(int $batchId): void {
+215: function seo_batch_check(int $batchId): array {
+282: function seo_batch_analytics_paths(): array {
+298: function seo_batch_selftest(): array {
+336: function seo_batch_selftest_save(array $res): void {
+347: function seo_batch_selftest_last(): ?array {
+355: function seo_batch_selftest_label(string $verdict): string {
+363: function seo_batch_unit_set(int $unitId, string $status): void {
+376: function seo_batch_list(): array {
+380: function seo_batch_by_id(int $batchId): ?array {
+387: function seo_batch_units(int $batchId): array {
+393: function seo_batch_status_badge(string $status): string {
+401: function seo_batch_source_label(array $unit): string {
+=== inc\seo-quickwins.php ===
+25: require_once __DIR__ . '/seo-gsc.php';
+36: function seo_qw_init(): void {
+58: function seo_qw_int(string $key, int $default): int {
+62: function seo_qw_float(string $key, float $default): float {
+66: function seo_qw_thresholds(): array {
+76: function seo_qw_save_thresholds(array $post): void {
+100: function seo_qw_rules(array $r, array $thr): array {
+113: function seo_qw_rule_label(string $rule): string {
+116: function seo_qw_action(string $rule, array $r): string {
+127: function seo_qw_generate(): array {
+179: function seo_qw_list(string $status = ''): array {
+190: function seo_qw_counts(): array {
+199: function seo_qw_set_status(int $id, string $status): void {
+=== seo\index.php ===
+5: require __DIR__ . '/../inc/config.php';
+6: require __DIR__ . '/../inc/auth.php';
+7: require __DIR__ . '/../inc/ui.php';
+8: require __DIR__ . '/../inc/seo-gsc.php';
+9: require __DIR__ . '/../inc/seo-yandex.php';
+10: require __DIR__ . '/../inc/seo-quickwins.php';
+14: require_login();
+50: $hasKey = seo_gsc_key_load() !== null;
+54: $cronToken = seo_gsc_setting('cron_token', '');
+55: $cronReqHost = isset($_SERVER['HTTP_HOST']) ? (string)$_SERVER['HTTP_HOST'] : '';
+56: $cronHost = ($cronReqHost === '' || preg_match('~(^|//|:)(127\.0\.0\.1|localhost|\[::1\])~i', $cronReqHost))
+58: $cronCmd = "curl -s 'https://" . $cronHost . '/' . basename(PANEL_DIR) . "/seo/cron-gsc.php?token=" . $cronToken . "' >/dev/null 2>&1";
+59: $latest = seo_gsc_latest_day();
+69: $daysCount = seo_gsc_days_count();
+70: $metrics = array(
+75: $top = seo_top_queries(20);
+76: $series = seo_gsc_series(90);
+77: $chartLabels = array();
+78: $chartClicks = array();
+79: $chartImpr = array();
+85: $pages = seo_gsc_pages(seo_gsc_latest_dates(28), 15);
+86: $growth = seo_gsc_growth(7, 10);
+87: $alerts = seo_gsc_alerts();
+88: $yaConnected = seo_ya_connected();
+89: $yaNeedsReconnect = seo_ya_needs_reconnect();
+90: $yaIndexed = seo_ya_index_count();
+91: $yaMetrics = array('day' => seo_ya_metrics(seo_gsc_latest_dates(1)), 'week' => seo_ya_metrics(seo_gsc_latest_dates(7)), 'month' => seo_ya_metrics(seo_gsc_latest_dates(28)));
+93: $qwFilter = (string)($_GET['qw'] ?? 'new');
+95: $qw = seo_qw_list($qwFilter === 'all' ? '' : $qwFilter);
+96: $qwCounts = seo_qw_counts();
+97: $qwThr = seo_qw_thresholds();
+=== seo\speed.php ===
+5: require __DIR__ . '/../inc/config.php';
+6: require __DIR__ . '/../inc/auth.php';
+7: require __DIR__ . '/../inc/ui.php';
+8: require __DIR__ . '/../inc/seo-gsc.php';
+9: require __DIR__ . '/../inc/seo-psi.php';
+13: require_login();
+32: $key = seo_psi_key();
+33: $pages = seo_psi_latest();
+34: $summary = seo_psi_summary();
+=== seo\speed-setup.php ===
+5: require __DIR__ . '/../inc/config.php';
+6: require __DIR__ . '/../inc/auth.php';
+7: require __DIR__ . '/../inc/ui.php';
+8: require __DIR__ . '/../inc/seo-gsc.php';
+9: require __DIR__ . '/../inc/seo-psi.php';
+13: require_login();
+60: $key = seo_psi_key();
+61: $pages = seo_psi_pages();
+62: $token = seo_gsc_setting('psi_cron_token', '');
+63: $host = isset($_SERVER['HTTP_HOST']) ? (string)$_SERVER['HTTP_HOST'] : 'calc-doc.ru';
+64: $cronUrl = 'https://' . $host . '/' . basename(PANEL_DIR) . '/seo/cron-psi.php?token=' . $token;
+=== seo\setup.php ===
+6: require __DIR__ . '/../inc/config.php';
+7: require __DIR__ . '/../inc/auth.php';
+8: require __DIR__ . '/../inc/ui.php';
+9: require __DIR__ . '/../inc/seo-gsc.php';
+13: require_login();
+85: $key = seo_gsc_key_load();
+86: $sites = json_decode(seo_gsc_setting('gsc_sites', '[]'), true);
+88: $site = seo_gsc_setting('gsc_site', '');
+89: $token = seo_gsc_setting('cron_token', '');
+90: $host = isset($_SERVER['HTTP_HOST']) ? (string)$_SERVER['HTTP_HOST'] : 'calc-doc.ru';
+94: $cronHost = ($host === '' || preg_match('~(^|//|:)(127\.0\.0\.1|localhost|\[::1\])~i', $host))
+96: $cronUrl = 'https://' . $cronHost . '/' . basename(PANEL_DIR) . '/seo/cron-gsc.php?token=' . $token;
+99: $cronCmd = "curl -s '" . $cronUrl . "' >/dev/null 2>&1";
+=== seo\cron-gsc.php ===
+12: require __DIR__ . '/../inc/config.php';
+13: require __DIR__ . '/../inc/seo-gsc.php';
+17: $token = isset($_GET['token']) ? (string)$_GET['token'] : '';
+18: $expected = seo_gsc_setting('cron_token', '');
+24: $res = seo_gsc_run();
+=== seo\cron-psi.php ===
+5: require __DIR__ . '/../inc/config.php';
+6: require __DIR__ . '/../inc/seo-gsc.php';
+7: require __DIR__ . '/../inc/seo-psi.php';
+12: $token = isset($_GET['token']) ? (string)$_GET['token'] : '';
+13: $expected = seo_gsc_setting('psi_cron_token', '');
+19: $res = seo_psi_run_all();

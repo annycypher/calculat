@@ -310,3 +310,11 @@
     /* Ссылка «Все калькуляторы» под кнопками ипотечного мини-инструмента (26.09.2026). */
     .t-all{display:block;margin-top:10px;padding-top:9px;border-top:1px solid var(--line);text-align:center;font-size:12.5px;font-weight:600;color:var(--vio);text-decoration:none}
     .t-all:hover{text-decoration:underline}
+/* Мобильная главная (27.10.2026): этот файл подключён ПОСЛЕ инлайнового блока home-critical
+   и без правила ниже перебивает его @media(max-width:760px){.grid{1fr}}. Из-за этого на
+   телефоне треки 1fr упирались в min-content: три карточки по 174 px давали документ
+   606 px при экране 390 px, и Chrome зумил страницу до 0,64. Там же .steps: три колонки
+   с gap 36px требуют минимум 360 px (3x96 + 72), то есть экран от 408 px. Ниже 640 px —
+   одна колонка в обеих сетках (значения как в источнике home.css, @media 960/760);
+   от 641 px и выше вёрстка не меняется. */
+@media(max-width:640px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:26px}}

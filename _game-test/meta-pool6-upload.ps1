@@ -1,0 +1,43 @@
+﻿# meta-pool6-upload.ps1 — финальная выгрузка Пула 6: все страницы (og-синхрон) + content/meta.json.
+param([switch]$DryRun)
+$ErrorActionPreference = 'Stop'
+$root = 'C:\Users\krs3d\.cline\data\workspaces\chat\calc_docs'
+$cfg = @{}
+Get-Content (Join-Path $root 'sweb-migration\deploy.env') | ForEach-Object {
+  $l = $_.Trim()
+  if ($l -and -not $l.StartsWith('#') -and $l.Contains('=')) { $i = $l.IndexOf('='); $cfg[$l.Substring(0, $i).Trim()] = $l.Substring($i + 1).Trim() }
+}
+$hostName = $cfg['HOST']; $user = $cfg['USER']; $pass = $cfg['PASS']
+$port = if ($cfg['PORT']) { [int]$cfg['PORT'] } else { 21 }
+$remote = $cfg['REMOTE_PATH'].TrimEnd('/')
+function Put-FtpFile([string]$local, [string]$rel) {
+  $bytes = [IO.File]::ReadAllBytes($local)
+  for ($try = 1; $try -le 4; $try++) {
+    try {
+      $req = [System.Net.FtpWebRequest]::Create("ftp://${hostName}:${port}${remote}/${rel}")
+      $req.Method = [System.Net.WebRequestMethods+Ftp]::UploadFile
+      $req.UseBinary = $true; $req.UsePassive = $true; $req.KeepAlive = $false; $req.Timeout = 60000
+      $req.Credentials = New-Object System.Net.NetworkCredential($user, $pass)
+      $req.ContentLength = $bytes.Length
+      $s = $req.GetRequestStream(); $s.Write($bytes, 0, $bytes.Length); $s.Close()
+      $r = $req.GetResponse(); $r.Close()
+      return ('OK ' + $bytes.Length + ' B')
+    } catch { if ($try -eq 4) { throw $_.Exception.Message }; Start-Sleep -Seconds 3 }
+  }
+}
+$items = @()
+Get-ChildItem $root -Recurse -File -Filter *.html | Where-Object { $_.FullName -notmatch '\\(_backup|backups|_archive|admin-panel-x7k2|content|orig-texts|sweb-migration|shots|img|js|css|fonts|media|icons|libs|_game-test|Инженерные|Досрочное погашение|вордстат кальк)\\' } | ForEach-Object {
+  $rel = $_.FullName.Substring($root.Length + 1) -replace '\\', '/'
+  $items += [pscustomobject]@{ Local = $_.FullName; Remote = $rel }
+}
+$items += [pscustomobject]@{ Local = (Join-Path $root 'content\meta.json'); Remote = 'content/meta.json' }
+
+Write-Host "Хостинг: ${hostName}:${port}${remote}" -ForegroundColor Cyan
+Write-Host "Файлов к выгрузке: $($items.Count)" -ForegroundColor Cyan
+if ($DryRun) { foreach ($i in $items) { Write-Host ('  [upload] ' + $i.Remote) }; Write-Host 'DryRun.' -ForegroundColor Yellow; return }
+$ok = 0; $bad = 0
+foreach ($i in $items) {
+  try { $msg = Put-FtpFile $i.Local $i.Remote; Write-Host ("  [+]{0} — {1}" -f $i.Remote, $msg) -ForegroundColor Green; $ok++ }
+  catch { Write-Host ("  [!]{0} — {1}" -f $i.Remote, $_.Exception.Message) -ForegroundColor Red; $bad++ }
+}
+Write-Host ("Готово: залито {0}, ошибок {1}." -f $ok, $bad) -ForegroundColor Cyan

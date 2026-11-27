@@ -9,14 +9,12 @@
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!--EDIT:title--><title>Отзывы о калькуляторах CalcDoc — мнения и оценки</title><!--/EDIT:title-->
-  <!--EDIT:description--><meta name="description" content="Отзывы посетителей CalcDoc о калькуляторах и генераторах: как оставить отзыв, как он проверяется, когда появляется на странице и что мы показываем." /><!--/EDIT:description-->
+  <!--EDIT:title-->  <title>Отзывы о CalcDoc — оценки и мнения пользователей</title>
+  <meta name="description" content="Отзывы о калькуляторах и генераторах CalcDoc: 5 отзывов, средняя оценка 4,8 из 5. Расскажите, какой инструмент вам помог, — отзыв публикуется после проверки." />
   <link rel="canonical" href="https://calc-doc.ru/reviews/" />
   <meta name="robots" content="index, follow" />
-  <!--EDIT:og-->
-  <meta property="og:title" content="Отзывы" />
-  <meta property="og:description" content="Отзывы посетителей CalcDoc о калькуляторах и генераторах: как оставить отзыв, как он проверяется, когда появляется на странице и что мы показываем." />
-<!--/EDIT:og-->
+  <meta property="og:title" content="Отзывы о CalcDoc — оценки и мнения пользователей" />
+  <meta property="og:description" content="Отзывы о калькуляторах и генераторах CalcDoc: 5 отзывов, средняя оценка 4,8 из 5. Расскажите, какой инструмент вам помог, — отзыв публикуется после проверки." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CalcDoc" />
   <meta property="og:url" content="https://calc-doc.ru/reviews/" />
@@ -50,18 +48,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: transform 0.12s, box-shadow 0.12s; }
 .btn-primary { background: var(--primary); color: rgb(255, 255, 255); box-shadow: rgba(109, 93, 252, 0.35) 0px 6px 20px; }
 .btn-ghost { border-color: var(--border); background: var(--card-bg); }
+.btn-glass { border-color: var(--border); background: var(--bg-soft); color: var(--text); }
 .section { padding: 48px 0px; }
-.section-title { font-size: clamp(22px, 3vw, 32px); margin: 0px 0px 24px; letter-spacing: -0.02em; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
-.card { display: flex; flex-direction: column; gap: 6px; padding: 24px; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: transform 0.15s, border-color 0.15s; }
-.card-icon { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; font-size: 21px; line-height: 1; margin-bottom: 6px; background: var(--primary-soft); border: 1px solid var(--border); }
-.card-icon svg { width: 24px; height: 24px; display: block; }
-.card-icon .ci-a { fill: none; stroke: var(--primary); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.card-icon .ci-b { fill: none; stroke: var(--icon-cyan); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.card-icon .ci-fa { fill: rgba(109, 93, 252, 0.18); stroke: var(--primary); stroke-width: 1.5; stroke-linejoin: round; }
-.card-icon .ci-fb { fill: rgba(75, 184, 221, 0.2); stroke: var(--icon-cyan); stroke-width: 1.5; stroke-linejoin: round; }
-.card h3 { margin: 0px; font-size: 20px; }
-.card p { margin: 0px; color: var(--text-muted); font-size: 15px; }
 html.calcdoc-consent .cookie-banner{display:none!important}
 .cookie-banner { position: fixed; left: 0px; right: 0px; bottom: 0px; z-index: 1000; background: var(--card-bg); color: var(--text); border-top: 1px solid var(--border); box-shadow: rgba(0, 0, 0, 0.08) 0px -6px 24px; padding: 10px 14px !important; }
 .cookie-banner .container { display: flex; align-items: center; gap: 12px !important; flex-wrap: nowrap !important; justify-content: flex-start !important; padding: 0 !important; }
@@ -69,20 +57,27 @@ html.calcdoc-consent .cookie-banner{display:none!important}
 .cookie-banner a { color: var(--primary); text-decoration: underline; }
 .cookie-actions { display: flex; gap: 10px; flex-wrap: nowrap; flex-shrink: 0; }
 .cookie-actions .btn { padding: 8px 14px !important; font-size: 13px !important; white-space: nowrap; flex-shrink: 0; }
-.prose { max-width: 760px; }
+.prose { max-width: 1120px; }
 .prose p, .prose li { color: var(--text-muted); }
 .tool-hero { padding: 40px 0px 8px; }
 .tool-hero h1 { margin: 0px 0px 12px; letter-spacing: -0.02em; }
 .breadcrumbs { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
 .breadcrumbs a { color: var(--primary); }
 .tool-meta { color: var(--text-muted); font-size: 15px; }
+/* Обложка-герой статьи: figure.post-cover стоит сразу под заголовком
+   (разметку собирает inc/article-template.php, CSS едет в новые статьи из этой страницы-образца). */
+.post-cover { margin: 18px 0 0; border-radius: var(--radius); overflow: hidden; }
+.post-cover img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) { .post-cover { border-radius: 12px; } }
+
 :root[data-theme="light"] { --bg: #ffffff; --bg-soft: #f5f6fb; --text: #1b1c2e; --text-muted: #5a5c72; --border: #e4e6f0; --primary: #6d5dfc; --primary-dark: #5646e0; --primary-soft: #eeebff; --icon-cyan: #2f9fc4; --accent: #f4a340; --card-bg: #ffffff; --shadow: 0 8px 30px rgba(28, 25, 60, .08); }
 .action-bar { position: fixed; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 80; }
 .act-btn { width: 46px; height: 46px; border-radius: 14px; border: 1px solid var(--border); background: var(--card-bg); color: var(--primary); box-shadow: var(--shadow); display: grid; place-items: center; cursor: pointer; font-size: 0px; transition: transform 0.12s, border-color 0.12s, color 0.12s; }
 .act-btn svg { width: 20px; height: 20px; }
 @media (max-width: 640px){.action-bar { flex-direction: row; right: 12px; bottom: 12px; }}
+.seo-formula { margin: 14px 0px; padding: 16px 20px; border-radius: var(--radius-sm); text-align: center; background: var(--primary-soft); border: 1px dashed color-mix(in srgb, var(--primary) 45%, var(--border)); font-weight: 700; color: var(--primary); letter-spacing: 0.01em; }
 header.app-header { --htxt: #f1eef9; --hmut: #9a92b0; --hvio: #a78bfa; --hline: rgba(255, 255, 255, .11); --hline-2: rgba(255, 255, 255, .22); --hglass: rgba(255, 255, 255, .05); --hglass-2: rgba(255, 255, 255, .08); position: sticky; top: 0px; z-index: 50; background: rgba(11, 9, 19, 0.72); backdrop-filter: blur(16px); border-bottom: 1px solid var(--hline); color: var(--htxt); transition: background 0.3s, border-color 0.3s; }
-header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1180px; margin: 0px auto; padding: 0px 24px; height: 76px; }
+header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1120px; margin: 0px auto; padding: 0px 24px; height: 76px; }
 header.app-header .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--htxt); }
 header.app-header .logo-mark { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(139, 92, 246, 0.16); border: 1px solid rgba(167, 139, 250, 0.35); color: var(--hvio); }
 header.app-header .logo-mark svg { display: block; width: 20px; height: 20px; }
@@ -90,7 +85,6 @@ header.app-header .logo b { font-family: Unbounded, sans-serif; font-weight: 600
 header.app-header .main-nav { display: flex; flex-wrap: nowrap; align-items: center; gap: 26px; margin-left: auto; }
 header.app-header .nav-item { position: relative; display: flex; align-items: center; }
 header.app-header .nav-link { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding: 0px; border-radius: 0px; background: none; color: var(--hmut); text-decoration: none; font-weight: 600; font-size: 14.5px; transition: color 0.2s; }
-header.app-header .nav-item.is-active > .nav-link, header.app-header .main-nav a.active, header.app-header .main-nav a[aria-current="page"] { color: var(--hvio); background: none; font-weight: 600; }
 header.app-header .logo b span { color: var(--hvio); }
 header.app-header .nav-burger { display: none; width: 44px; height: 44px; border-radius: 12px; background: var(--hglass); border: 1px solid var(--hline); color: var(--htxt); cursor: pointer; place-items: center; }
 header.app-header .head-cta, header.app-header .header-actions { display: flex; align-items: center; gap: 12px; margin-left: 0px; }
@@ -110,21 +104,107 @@ header.app-header .search-input { width: 150px; padding: 7px 12px 7px 30px; bord
 header.app-header .head-cta #installBtn svg, header.app-header .header-actions #installBtn svg { display: block; width: 20px; height: 20px; }
 :root[data-theme="light"] header.app-header .head-cta #installBtn, :root[data-theme="light"] header.app-header .header-actions #installBtn { background: var(--hglass); border-color: var(--hline); color: var(--hvio); }
 </style>
-<link rel="stylesheet" href="/bundle.css?v=62" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=62" /></noscript>
+<link rel="stylesheet" href="/bundle.css?v=65" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=65" /></noscript>
   <meta name="theme-color" content="#6d5dfc" />
-    <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-      (function(m,e,t,r,i,k,a){
-          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-          m[i].l=1*new Date();
-          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112558731', 'ym');
-
-      ym(112558731, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "CalcDoc — онлайн-калькуляторы",
+        "url": "https://calc-doc.ru/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "RUB"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": 4.7999999999999998,
+            "reviewCount": 5,
+            "bestRating": 5,
+            "worstRating": 1
+        },
+        "review": [
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Надежда"
+                },
+                "datePublished": "2026-09-28",
+                "reviewBody": "Очень удобно с расчётами, понравилось!",
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": 5,
+                    "bestRating": 5,
+                    "worstRating": 1
+                }
+            },
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Мария"
+                },
+                "datePublished": "2026-09-23",
+                "reviewBody": "Приятный внешний вид, удобный и понятный функционал. Мне понравилось",
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": 5,
+                    "bestRating": 5,
+                    "worstRating": 1
+                }
+            },
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Анна"
+                },
+                "datePublished": "2026-09-23",
+                "reviewBody": "Супер! Отличный инструмент. Буду пользоваться",
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": 5,
+                    "bestRating": 5,
+                    "worstRating": 1
+                }
+            },
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "samson"
+                },
+                "datePublished": "2026-09-23",
+                "reviewBody": "норм, еще надо калкалятор по облигациям!",
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": 4,
+                    "bestRating": 5,
+                    "worstRating": 1
+                }
+            },
+            {
+                "@type": "Review",
+                "author": {
+                    "@type": "Person",
+                    "name": "Vlad333"
+                },
+                "datePublished": "2026-09-19",
+                "reviewBody": "Удобно супер)",
+                "reviewRating": {
+                    "@type": "Rating",
+                    "ratingValue": 5,
+                    "bestRating": 5,
+                    "worstRating": 1
+                }
+            }
+        ]
+    }
   </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/112558731" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
 </head>
 <body>
   <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
@@ -152,8 +232,8 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-link" href="/generators/">Генераторы</a>
-          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Генераторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
           <div class="nav-panel" id="navFiles">
             <a href="/generators/auto/">Автомобильные</a>
             <a href="/generators/auto/raspiska/">Расписка</a>
@@ -163,7 +243,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
             <a href="/generators/power-of-attorney/">Доверенность</a>
             <a href="/generators/report/">Отчёт</a>
             <a href="/generators/resume/">Резюме</a>
-            <a class="nav-all" href="/generators/">Все генераторы</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
           </div>
         </div>
         <div class="nav-item">
@@ -205,95 +285,68 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <div class="container tool-hero">
       <nav class="breadcrumbs"><a href="/">Главная</a> / Отзывы</nav>
       <h1>Отзывы о CalcDoc</h1>
-      <p class="tool-meta">Отзывы пока не оставлены — будете первым, кто поставит звёзды.</p>
+      <p class="tool-meta">Средняя оценка <strong>4,8 из 5</strong> — по 5 отзывам. Здесь только отзывы, прошедшие проверку.</p>
     </div>
 
-<!--SLOT:banner-top-->
-<!--/SLOT:banner-top-->
-    <!--SLOT:ads-top-->
-    <!--/SLOT:ads-top-->
     <div class="container section">
-    <!--SLOT:ads-after-tool-->
-    <!--/SLOT:ads-after-tool-->
       <div class="prose">
-        <!--EDIT:seo-->
-        <p>Отзывы на этой странице появляются только после проверки: спам и реклама сюда не попадают, а решение по каждому тексту принимает человек — владелец сайта.</p>
-        <h2>Как оставить отзыв</h2>
-        <p>Оставить отзыв можно на любой странице калькулятора: форма — внизу страницы, сразу под блоком отзывов. Почту мы не спрашиваем, оценка — по желанию.</p>
-        <ul>
-          <li>Откройте страницу инструмента, о котором хотите написать: например <a href="/calculators/finance/mortgage/">ипотечный калькулятор</a> или <a href="/generators/invoice/">генератор счёта на оплату</a>.</li>
-          <li>Пролистайте до блока «Отзывы» и заполните форму: текст, имя и оценку по желанию.</li>
-          <li>Дождитесь проверки: текст появится в списке на странице инструмента, а самые полезные попадут в <a href="/popular/">популярное</a>.</li>
-        </ul>
-        <!--SLOT:banner-after-tool-->
-        <!--/SLOT:banner-after-tool-->
-        <h2>Что мы публикуем, а что нет</h2>
-        <p>Публикуем отзывы о работе инструментов и о результатах расчётов. Не публикуем рекламу, ссылки на сторонние сервисы и сообщения не по теме. Если нашли ошибку в расчёте — напишите через <a href="/contact/">страницу контактов</a>: такие сообщения мы проверяем в первую очередь.</p>
-<!--/EDIT:seo-->
-        <!--EDIT:faq-->
-        <!--SLOT:banner-mid-->
-        <!--/SLOT:banner-mid-->
-        <!--SLOT:ads-mid-->
-        <!--/SLOT:ads-mid-->
-        <h2>Частые вопросы</h2>
-        <h3>Кто и когда проверяет присланное?</h3>
-        <p>Проверяет владелец сайта вручную: автоматической публикации нет. Проверка занимает от нескольких часов до пары дней — текст появляется на странице инструмента сразу после одобрения.</p>
-        <h3>Почему моей записи нет на странице инструмента?</h3>
-        <p>Три частые причины: текст ещё не проверен, в нём есть ссылка или реклама, либо сообщение не относится к работе инструмента. За критику мы не удаляем: если расчёт оказался неверным, это повод для исправления, и мы пишем об этом в ответе.</p>
-        <h3>Нужна ли почта или регистрация?</h3>
-        <p>Нет. Достаточно имени, текста и, по желанию, оценки. Почту мы не спрашиваем и не показываем на сайте — связаться с автором через сайт посетители не смогут.</p>
-        <h3>Что делать, если нашли ошибку в расчёте?</h3>
-        <p>Напишите на <a href="/contact/">страницу контактов</a>: укажите адрес страницы, введённые данные и результат, который получили. Ошибки в формулах исправляем в первую очередь — от этого зависит доверие ко всем инструментам сайта.</p>
-        <h3>Можно ли предложить новый калькулятор?</h3>
-        <p>Да, и это самый полезный вид обратной связи. Опишите задачу и пример расчёта: если инструмент нужен не только вам, мы добавим его в каталог и отметим в разделе <a href="/popular/">популярное</a>.</p>
-        <h3>Как считается средняя оценка?</h3>
-        <p>Это среднее арифметическое всех одобренных оценок по инструменту: от одной до пяти звёзд. Оценка без текста тоже учитывается, а сообщения без оценки на среднюю не влияют.</p>
+        <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+          <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+            <strong style="font-size:15px;color:var(--text)">Надежда</strong>
+            <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+            <span class="review-date" style="margin-left:auto">28 сентября 2026</span>
+          </p>
+          <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Очень удобно с расчётами, понравилось!</p>
+          <p class="review-source" style="margin:8px 0 0;font-size:13px;color:var(--text-muted)">Отзыв оставлен на странице <a href="/about/">/about/</a></p>
+        </article>
+        <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+          <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+            <strong style="font-size:15px;color:var(--text)">Мария</strong>
+            <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+            <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+          </p>
+          <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Приятный внешний вид, удобный и понятный функционал. Мне понравилось</p>
+          <p class="review-source" style="margin:8px 0 0;font-size:13px;color:var(--text-muted)">Отзыв оставлен на странице <a href="/">/</a></p>
+        </article>
+        <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+          <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+            <strong style="font-size:15px;color:var(--text)">Анна</strong>
+            <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+            <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+          </p>
+          <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Супер! Отличный инструмент. Буду пользоваться</p>
+          <p class="review-source" style="margin:8px 0 0;font-size:13px;color:var(--text-muted)">Отзыв оставлен на странице <a href="/about/">/about/</a></p>
+        </article>
+        <article class="review" data-rating="4" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+          <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+            <strong style="font-size:15px;color:var(--text)">samson</strong>
+            <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 4 из 5">★★★★☆</span>
+            <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+          </p>
+          <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">норм, еще надо калкалятор по облигациям!</p>
+          <p class="review-source" style="margin:8px 0 0;font-size:13px;color:var(--text-muted)">Отзыв оставлен на странице <a href="/calculators/finance/mortgage/">/calculators/finance/mortgage/</a></p>
+        </article>
+        <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+          <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+            <strong style="font-size:15px;color:var(--text)">Vlad333</strong>
+            <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+            <span class="review-date" style="margin-left:auto">19 сентября 2026</span>
+          </p>
+          <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Удобно супер)</p>
+          <p class="review-source" style="margin:8px 0 0;font-size:13px;color:var(--text-muted)">Отзыв оставлен на странице <a href="/">/</a></p>
+        </article>
+        <p style="margin-top:18px">Оставить отзыв можно на любой странице калькулятора — форма внизу страницы. Новый отзыв появится здесь после проверки.</p>
       </div>
     </div>
-          <!--SLOT:reviews-->
-      <!--/SLOT:reviews-->
-<!--/EDIT:faq-->
-      <!--SLOT:banner-footer-->
-      <!--/SLOT:banner-footer-->
-      <section class="reviews" id="reviews-form" data-page="/reviews/" style="max-width:760px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
-        <h2 style="margin:0 0 6px;font-size:20px">Оставить отзыв</h2>
-        <p style="margin:0 0 14px;font-size:14px;color:#a9a4bb">Почту не спрашиваем: нужны только имя, текст и, если хотите, оценка. Отзыв появляется на сайте после проверки.</p>
-        <form method="post" action="/api/reviews.php" data-reviews-form>
-          <input type="hidden" name="page" value="/reviews/" />
-          <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">
-            <label for="reviews-website">Не заполняйте это поле</label>
-            <input type="text" id="reviews-website" name="website" value="" tabindex="-1" autocomplete="off" />
-          </div>
-          <label for="reviews-name">Ваше имя</label>
-          <input type="text" id="reviews-name" name="name" required minlength="2" maxlength="30" autocomplete="name" />
-          <label for="reviews-text">Комментарий</label>
-          <textarea id="reviews-text" name="text" required minlength="10" maxlength="1000" rows="4" style="width:100%"></textarea>
-          <fieldset style="border:0;margin:12px 0 0;padding:0">
-            <legend style="font-size:14px;color:#a9a4bb">Оценка — по желанию</legend>
-            <label style="margin-right:12px"><input type="radio" name="rating" value="0" checked /> без оценки</label>
-            <label style="margin-right:12px"><input type="radio" name="rating" value="5" /> ★★★★★</label>
-            <label style="margin-right:12px"><input type="radio" name="rating" value="4" /> ★★★★</label>
-            <label style="margin-right:12px"><input type="radio" name="rating" value="3" /> ★★★</label>
-            <label style="margin-right:12px"><input type="radio" name="rating" value="2" /> ★★</label>
-            <label><input type="radio" name="rating" value="1" /> ★</label>
-          </fieldset>
-          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px">
-            <button data-metric-goal="отзыв" type="submit">Отправить отзыв</button>
-            <span data-reviews-note style="font-size:13px;color:#a9a4bb">Публикуется после проверки.</span>
-          </div>
-        </form>
-      </section>
-      <script src="/js/reviews.js?v=42" defer></script>
-<!--SLOT:ads-before-footer-->
-    <!--/SLOT:ads-before-footer-->
   </main>
+</main>
 
   <section class="container section" aria-label="Другие инструменты"><h2 class="section-title">Другие инструменты</h2><div class="chips"><a class="chip" href="/calculators/finance/tax-freelancer/"><span>💼</span>Налог фрилансера</a><a class="chip" href="/calculators/finance/vacation-pay/"><span>🏖️</span>Отпускные</a><a class="chip" href="/calculators/finance/mortgage/"><span>🏠</span>Ипотека</a><a class="chip" href="/calculators/finance/deposit/"><span>💰</span>Калькулятор вкладов</a><a class="chip" href="/generators/resume/"><span>📄</span>Резюме</a><a class="chip" href="/generators/power-of-attorney/"><span>✍️</span>Доверенность</a><a class="chip" href="/generators/contract/"><span>📋</span>Договор</a><a class="chip" href="/generators/leave-request/"><span>🗓️</span>Заявление на отпуск</a><a class="chip" href="/converters/image-converter/"><span>🖼️</span>Сжатие изображений</a><a class="chip" href="/converters/csv-to-xlsx/"><span>📑</span>CSV → Excel</a><a class="chip" href="/converters/pdf-to-word/"><span>📄</span>PDF → Word</a><a class="chip" href="/games/"><span>🎮</span>Мини-игры</a><a class="chip" href="/converters/qr-generator/"><span>📱</span>QR-код</a><a class="chip" href="/calculators/finance/penalty/"><span>💳</span>Пеня</a><a class="chip" href="/calculators/finance/vat/"><span>🧾</span>НДС</a><a class="chip" href="/calculators/construction/brick/"><span>🧱</span>Кирпич</a><a class="chip" href="/calculators/finance/alimony/"><span>👪</span>Алименты</a><a class="chip" href="/calculators/construction/wallpaper/"><span>🧻</span>Обои</a><a class="chip" href="/calculators/construction/"><span>🏗️</span>Стройка и ремонт</a><a class="chip" href="/calculators/construction/tile/"><span>🔲</span>Плитка</a><a class="chip" href="/calculators/construction/laminate/"><span>🪵</span>Ламинат</a><a class="chip" href="/calculators/construction/plaster/"><span>🪨</span>Штукатурка</a><a class="chip" href="/calculators/construction/paint/"><span>🪣</span>Краска</a><a class="chip" href="/calculators/finance/"><span>🧮</span>Финансы и налоги</a><a class="chip" href="/calculators/finance/credit/"><span>🏦</span>Кредит</a><a class="chip" href="/calculators/finance/sick-leave/"><span>🤒</span>Больничный</a><a class="chip" href="/calculators/finance/maternity/"><span>👶</span>Декретные</a><a class="chip" href="/calculators/finance/ndfl/"><span>📊</span>НДФЛ и вычеты</a><a class="chip" href="/calculators/finance/ip-insurance/"><span>🧑‍💼</span>Взносы ИП</a><a class="chip" href="/calculators/finance/salary-delay/"><span>⏰</span>Задержка зарплаты</a><a class="chip" href="/calculators/finance/compound-interest/"><span>📈</span>Сложный процент</a><a class="chip" href="/calculators/finance/average-earnings/"><span>📅</span>Средний заработок</a><a class="chip" href="/generators/invoice/"><span>💳</span>Счёт</a><a class="chip" href="/generators/report/"><span>📊</span>Отчёт</a><a class="chip" href="/converters/dadata/"><span>🔎</span>DaData</a><a class="chip" href="/converters/seo-translit/"><span>🔤</span>SEO транслит</a></div></section>
   <footer class="site-footer">
     <div class="container footer-inner">
       <nav class="footer-nav" aria-label="Разделы сайта">
         <a href="/calculators/">Калькуляторы</a>
-        <a href="/generators/">Генераторы</a>
+        <a href="/generators/">Документы</a>
         <a href="/converters/">Конвертеры</a>
         <a href="/blog/">Статьи и инструкции</a>
         <a href="/reviews/">Отзывы</a>
@@ -309,7 +362,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </footer>
 
-  <script defer src="/js/ui-bundle.min.js?v=55"></script>
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
 </body>
 </html>
 

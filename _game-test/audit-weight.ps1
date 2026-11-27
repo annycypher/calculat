@@ -1,4 +1,4 @@
-# audit-weight.ps1 — Task 2e: READ-ONLY weight audit (HTML + inline CSS).
+﻿# audit-weight.ps1 — Task 2e: READ-ONLY weight audit (HTML + inline CSS).
 # По каждому бандл-файлу меряет: общий размер (Б), inline <style> (Б, число блоков),
 # inline style="..." (Б, число атрибутов), «чистый» HTML (общий минус инлайн-CSS).
 # Ничего в сайте не меняет. Отчёт пишет в shots\weight-audit.txt.

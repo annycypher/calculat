@@ -1,4 +1,4 @@
-# fix2-minify-perpage.ps1 - minifitsirovat vse per-page skripty (calc-*/convert-*/gen-*/game-*/...),
+﻿# fix2-minify-perpage.ps1 - minifitsirovat vse per-page skripty (calc-*/convert-*/gen-*/game-*/...),
 # zamenit ssylki v HTML na .min.js s bump ?v. Ispravlyaet tolko podklyucheniya, ne libs/reviews/ui.
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

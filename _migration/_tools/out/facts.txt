@@ -1,0 +1,137 @@
+ФАКТЫ 2026-10-27 01:59:02
+Страниц без Метрики (20): https://calc-doc.ru/reviews/ https://calc-doc.ru/blog/vznosy-ip-2026/ https://calc-doc.ru/converters/unit-converter/kilogrammy-v-funty/ https://calc-doc.ru/converters/unit-converter/funty-v-kilogrammy/ https://calc-doc.ru/converters/unit-converter/kilometry-v-mili/ https://calc-doc.ru/converters/unit-converter/mili-v-kilometry/ https://calc-doc.ru/converters/unit-converter/santimetry-v-dyuymy/ https://calc-doc.ru/converters/unit-converter/dyuymy-v-santimetry/ https://calc-doc.ru/converters/unit-converter/metry-v-futy/ https://calc-doc.ru/converters/unit-converter/futy-v-metry/ https://calc-doc.ru/converters/unit-converter/milligrammy-v-grammy/ https://calc-doc.ru/converters/unit-converter/milligrammy-v-kilogrammy/ https://calc-doc.ru/converters/unit-converter/milligrammy-v-tonny/ https://calc-doc.ru/converters/unit-converter/milligrammy-v-uncii/ https://calc-doc.ru/converters/unit-converter/milligrammy-v-funty/ https://calc-doc.ru/converters/unit-converter/grammy-v-milligrammy/ https://calc-doc.ru/converters/unit-converter/grammy-v-tonny/ https://calc-doc.ru/converters/unit-converter/grammy-v-funty/ https://calc-doc.ru/converters/unit-converter/kilogrammy-v-milligrammy/ https://calc-doc.ru/converters/unit-converter/kilogrammy-v-tonny/
+ Страниц с share (3): https://calc-doc.ru/games/2048/ https://calc-doc.ru/games/bubble/ https://calc-doc.ru/games/water/
+ Страниц без слотов РСЯ (2): https://calc-doc.ru/reviews/ https://calc-doc.ru/privacy/
+Страниц без description: 0 
+Итого дублей: title 0, description 0
+
+СТРАНИЦЫ ПО ГРУППАМ:
+== blog-article (22) ==
+  /blog/otpusknye/                                                 | Как рассчитать отпускные в 2026 году — формула и примеры
+  /blog/avto-rashod-topliva/                                       | Как рассчитать расход топлива автомобиля — метод и формула
+  /blog/avto-vladenie/                                             | Сколько реально стоит владеть автомобилем в 2026 году
+  /blog/avto-osago-kbm/                                            | КБМ в ОСАГО: как копить скидку за безаварийность
+  /blog/nalogovy-vychet-kvartira/                                  | Налоговый вычет за квартиру — сколько вернут в 2026
+  /blog/kak-sostavit-raspisku/                                     | Как составить расписку о получении денег — образец
+  /blog/obem-sistemy-otopleniya-raschet/                           | Объём системы отопления — расчёт радиаторов и труб
+  /blog/gidrostrelka-raschet/                                      | Гидрострелка — расчёт диаметра по мощности котла
+  /blog/teploventilyator-vulkan/                                   | Тепловентилятор для цеха — расчёт мощности и кабеля
+  /blog/moshchnost-kotla-raschet/                                  | Мощность котла отопления — расчёт по площади и объёму
+  /blog/diametr-trub-otopleniya-raschet/                           | Расчёт диаметра труб отопления — таблица DN
+  /blog/rasshiritelnyy-bak-podbor/                                 | Расширительный бак — расчёт объёма и давления
+  /blog/cirkulyacionnyy-nasos-podbor/                              | Циркуляционный насос — расчёт напора и расхода
+  /blog/neustoyka-alimenty/                                        | Неустойка по алиментам — как рассчитать и взыскать
+  /blog/sokrashchenie-sroka-ili-platezh/                           | Сокращение срока или уменьшение платежа — что выгоднее
+  /blog/gibridnaya-strategiya-dosrochnogo/                         | Гибридная стратегия досрочного погашения кредита
+  /blog/dosrochno-ili-na-vklad/                                    | Досрочно погасить кредит или положить на вклад
+  /blog/kak-oformit-dosrochnoe-pogashenie/                         | Как оформить досрочное погашение кредита — 353-ФЗ
+  /blog/kombinirovannoe-dosrochnoe-pogashenie/                     | Комбинированное досрочное погашение — схема и расчёт
+  /blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/ | Сколько незамерзайки нужно для системы отопления
+  /blog/vznosy-ip-2026/                                            | Взносы ИП 2026: фиксированные, 1% и сроки уплаты
+  /blog/nalogovy-vychet-i-dosrochnoe/                              | Досрочное погашение ипотеки и налоговый вычет
+== blog-list (1) ==
+  /blog/                                                           | Блог CalcDoc — инструкции по расчётам с примерами
+== calc-category (3) ==
+  /calculators/finance/                                            | Финансовые калькуляторы — кредит, налоги, зарплата, вклады
+  /calculators/auto/                                               | Авто-калькуляторы — расход топлива, ОСАГО, владение, таможня
+  /calculators/engineering/                                        | Инженерные калькуляторы — отопление, гидрострелка, тепло
+== calc-index (1) ==
+  /calculators/                                                    | Калькуляторы онлайн — 29 инструментов: деньги, стройка, авто
+== calc-tool (29) ==
+  /calculators/finance/tax-freelancer/                             | Калькулятор НПД — налог фрилансера 4% и 6%
+  /calculators/finance/vacation-pay/                               | Калькулятор отпускных 2026 — расчёт за минуту с примерами
+  /calculators/finance/mortgage/                                   | Ипотечный калькулятор 2026 — платёж, переплата, график
+  /calculators/finance/deposit/                                    | Калькулятор вкладов 2026 — доход, капитализация, ставка
+  /calculators/finance/penalty/                                    | Калькулятор пени по ставке ЦБ — расчёт за дни просрочки
+  /calculators/finance/vat/                                        | Калькулятор НДС — выделить из суммы или начислить 20%
+  /calculators/construction/brick/                                 | Калькулятор кирпича — расход на кладку с запасом
+  /calculators/finance/alimony/                                    | Калькулятор неустойки по алиментам — 0,1% за каждый день
+  /calculators/construction/wallpaper/                             | Калькулятор обоев — рулоны на комнату с подгонкой
+  /calculators/construction/tile/                                  | Калькулятор плитки — на пол и стены с запасом
+  /calculators/construction/laminate/                              | Калькулятор ламината — упаковки на комнату
+  /calculators/construction/plaster/                               | Калькулятор штукатурки — расход смеси на м²
+  /calculators/construction/paint/                                 | Калькулятор краски — расход на стены в литрах
+  /calculators/finance/credit/                                     | Кредитный калькулятор — платёж, переплата, график платежей
+  /calculators/finance/sick-leave/                                 | Калькулятор больничного 2026: расчёт по стажу и МРОТ
+  /calculators/finance/maternity/                                  | Калькулятор декретных 2026 — пособие по БиР и уходу
+  /calculators/finance/ndfl/                                       | Калькулятор НДФЛ 2026 — выделить и начислить налог
+  /calculators/finance/ip-insurance/                               | Калькулятор взносов ИП 2026 — фиксированные и 1%
+  /calculators/finance/salary-delay/                               | Компенсация за задержку зарплаты — расчёт по ст. 236
+  /calculators/finance/compound-interest/                          | Калькулятор сложного процента — с пополнениями
+  /calculators/finance/average-earnings/                           | Калькулятор среднего заработка — дневной и месячный
+  /calculators/engineering/otoplenie-obem/                         | Калькулятор объёма системы отопления — теплоноситель
+  /calculators/engineering/gidrostrelka/                           | Калькулятор гидрострелки — диаметр по мощности котла
+  /calculators/engineering/vulkan/                                 | Калькулятор тепловентилятора — мощность и кабель
+  /calculators/auto/fuel/                                          | Калькулятор расхода топлива — на 100 км и поездку
+  /calculators/auto/ownership/                                     | Стоимость владения автомобилем — цена километра
+  /calculators/auto/osago/                                         | Калькулятор ОСАГО 2026 — цена полиса по коэффициентам
+  /calculators/auto/customs/                                       | Таможенный калькулятор авто — пошлина и утильсбор
+  /calculators/finance/dosrochnoe/                                 | Калькулятор досрочного погашения — срок или платёж
+== conv-index (1) ==
+  /converters/                                                     | Конвертеры онлайн — единицы, файлы, QR-коды
+== conv-tool (8) ==
+  /converters/image-converter/                                     | Сжать изображение онлайн — JPG, PNG, WebP без потери
+  /converters/csv-to-xlsx/                                         | CSV в Excel — конвертер с выбором разделителя
+  /converters/pdf-to-word/                                         | PDF в Word — конвертер с сохранением форматирования
+  /converters/ocr/                                                 | Распознать текст с картинки — OCR онлайн бесплатно
+  /converters/dadata/                                              | DaData-конструктор — запросы к API подсказок
+  /converters/qr-generator/                                        | QR-код онлайн — ссылка, Wi-Fi, визитка в PNG и SVG
+  /converters/seo-translit/                                        | SEO-транслит — русский текст в URL и slug онлайн
+  /converters/unit-converter/                                      | Конвертер единиц измерения — длина, масса, температура
+== gen-index (1) ==
+  /generators/                                                     | Генераторы документов — 7 шаблонов с выгрузкой в PDF
+== gen-tool (7) ==
+  /generators/power-of-attorney/                                   | Доверенность — образец 2026 и генератор документа
+  /generators/contract/                                            | Договор онлайн — шаблон с реквизитами, скачать PDF
+  /generators/leave-request/                                       | Заявление на отпуск — образец 2026, скачать PDF
+  /generators/resume/                                              | Резюме онлайн — создать и скачать PDF за 10 минут
+  /generators/invoice/                                             | Счёт на оплату онлайн — образец 2026, PDF с QR-кодом
+  /generators/report/                                              | PDF-отчёт онлайн — титул, таблица, скачивание
+  /generators/auto/                                                | Автодокументы онлайн — расписка при купле-продаже авто
+== glossary-index (1) ==
+  /glossary/                                                       | Глоссарий — финансовые термины простыми словами | CalcDoc
+== glossary-term (10) ==
+  /glossary/effektivnaya-stavka.html                               | Эффективная ставка — что это простыми словами | CalcDoc
+  /glossary/slozhnyy-procent.html                                  | Сложный процент — что это простыми словами | CalcDoc
+  /glossary/pervonachalnyy-vznos.html                              | Первоначальный взнос — что это простыми словами | CalcDoc
+  /glossary/psk-polnaya-stoimost-kredita.html                      | Полная стоимость кредита (ПСК) — простыми словами
+  /glossary/nalogovyy-vychet.html                                  | Налоговый вычет — что это простыми словами | CalcDoc
+  /glossary/ndfl.html                                              | НДФЛ — что это простыми словами | CalcDoc
+  /glossary/klyuchevaya-stavka-cb.html                             | Ключевая ставка ЦБ — что это простыми словами | CalcDoc
+  /glossary/kapitalizaciya-procentov.html                          | Капитализация процентов — что это простыми словами | CalcDoc
+  /glossary/differencirovannyy-platezh.html                        | Дифференцированный платёж — что это простыми словами | CalcDoc
+  /glossary/annuitetnyy-platezh.html                               | Аннуитетный платёж — что это простыми словами | CalcDoc
+== main (1) ==
+  /                                                                | Онлайн-калькуляторы и документы — бесплатно | CalcDoc
+== static (31) ==
+  /contact/                                                        | Контакты CalcDoc: обратная связь, поддержка и почта
+  /reviews/                                                        | Отзывы о CalcDoc — оценки и мнения пользователей
+  /calculators/construction/                                       | Калькуляторы стройки и ремонта — 6 расчётов материалов
+  /games/                                                          | Мини-игры онлайн — перерыв с пользой | CalcDoc
+  /games/2048/                                                     | 2048 онлайн — игра-головоломка: правила и тактика | CalcDoc
+  /games/bubble/                                                   | Пузыри (Bubble Shooter): играть онлайн бесплатно | CalcDoc
+  /games/water/                                                    | Water Glow: сортировка жидкостей онлайн | CalcDoc
+  /converters/unit-converter/kilogrammy-v-funty/                   | Килограммы в фунты: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/funty-v-kilogrammy/                   | Фунты в килограммы: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/kilometry-v-mili/                     | Километры в мили: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/mili-v-kilometry/                     | Мили в километры: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/santimetry-v-dyuymy/                  | Сантиметры в дюймы: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/dyuymy-v-santimetry/                  | Дюймы в сантиметры: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/metry-v-futy/                         | Метры в футы: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/futy-v-metry/                         | Футы в метры: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/celsiy-v-farengeyt/                   | Цельсий в Фаренгейт: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/farengeyt-v-celsiy/                   | Фаренгейт в Цельсий: онлайн-конвертер и таблица перевода
+  /privacy/                                                        | Политика конфиденциальности — CalcDoc
+  /generators/auto/raspiska/                                       | Расписка о получении денег — образец 2026 и генератор PDF
+  /about/                                                          | О проекте CalcDoc: что такое calc-doc и кто его создал
+  /popular/                                                        | Популярное на CalcDoc — что чаще всего открывают
+  /converters/unit-converter/milligrammy-v-grammy/                 | Миллиграммы в граммы: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/milligrammy-v-kilogrammy/             | Миллиграммы в килограммы — онлайн-конвертер и таблица
+  /converters/unit-converter/milligrammy-v-tonny/                  | Миллиграммы в тонны: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/milligrammy-v-uncii/                  | Миллиграммы в унции: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/milligrammy-v-funty/                  | Миллиграммы в фунты: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/grammy-v-milligrammy/                 | Граммы в миллиграммы: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/grammy-v-tonny/                       | Граммы в тонны: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/grammy-v-funty/                       | Граммы в фунты: онлайн-конвертер и таблица перевода
+  /converters/unit-converter/kilogrammy-v-milligrammy/             | Килограммы в миллиграммы — онлайн-конвертер и таблица
+  /converters/unit-converter/kilogrammy-v-tonny/                   | Килограммы в тонны: онлайн-конвертер и таблица перевода

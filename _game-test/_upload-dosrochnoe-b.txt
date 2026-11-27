@@ -1,0 +1,4 @@
+calculators/finance/dosrochnoe/index.html
+calculators/finance/dosrochnoe/dosrochnoe.css
+js/calc-dosrochnoe.js
+js/calc-dosrochnoe.min.js

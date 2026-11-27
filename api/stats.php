@@ -12,7 +12,7 @@
      GET /api/stats.php?p=/blog/  — записать визит конкретной странице (без ?p= путь берётся из Referer).
 
    Ответ (JSON, всегда 200; при сбое хранилища — ok:false):
-     { "ok": true, "date": "2026-09-15", "visits": 12, "hits": 37, "tools": 33, "recorded": 1 }
+     { "ok": true, "date": "2026-09-15", "visits": 12, "hits": 37, "tools": 33, "recorded": 1, "visits_total": 1234, "hits_total": 5678 }
 
    Что лежит на диске: api/data/YYYY-MM-DD.json
      { "hits": 37, "salt": "…", "visitors": { "<16 hex>": 1, … }, "pages": { "/calculators/finance/vat/": 4, … },
@@ -37,6 +37,7 @@ date_default_timezone_set('Europe/Moscow');
 $DIR        = __DIR__ . '/data';   // хранилище счётчика (создаётся автоматически)
 $PRUNE_DAYS = 45;                  // сколько суток хранить файлы дней
 $TOOLS_TTL  = 86400;               // как часто пересчитывать число инструментов (сутки)
+require_once dirname(__DIR__) . '/counts.php';   // единый источник чисел инструментов (calcdoc_counts())
 
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
@@ -271,12 +272,78 @@ function prune($dir, $days) {
   if (!is_array($files)) { return; }
   foreach ($files as $f) {
     $name = basename($f);
-    if ($name === 'tools.json' || $name === 'known.json') { continue; }
+    if ($name === 'tools.json' || $name === 'known.json' || $name === 'totals.json') { continue; }
     $t = @filemtime($f);
     if ($t !== false && $t < $limit) { @unlink($f); }
   }
 }
 
+/* ───── накопитель «за всё время» (не чистится) ─────
+   Файл api/data/totals.json хранит суммарные визиты/просмотры с момента запуска
+   счётчика. Отдельно от файлов дней: те удаляются через 45 суток, а итог живёт всегда.
+   Если файла ещё нет — один раз собираем его из всех имеющихся файлов дней. */
+function totals_file($dir) {
+  return $dir . '/totals.json';
+}
+
+/* Сложить все файлы дней в накопитель (вызывается один раз, когда totals.json ещё нет). */
+function totals_seed($dir) {
+  $totals = array('visits' => 0, 'hits' => 0, 'since' => date('Y-m-d'), 'updated' => date('Y-m-d H:i:s'));
+  $found = false;
+  foreach ((array)glob($dir . '/*.json') as $f) {
+    $name = basename((string)$f, '.json');
+    if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $name)) { continue; }
+    $decoded = json_decode((string)@file_get_contents($f), true);
+    if (!is_array($decoded)) { continue; }
+    $found = true;
+    $totals['hits'] += (int)($decoded['hits'] ?? 0);
+    $totals['visits'] += count((array)($decoded['visitors'] ?? array()));
+  }
+  if (!$found) { return null; }
+  return $totals;
+}
+
+/* Убедиться, что накопитель есть (создать из имеющихся дней, если его нет). */
+function totals_ensure($dir) {
+  $file = totals_file($dir);
+  if (is_file($file)) { return; }
+  $seed = totals_seed($dir);
+  if (!is_array($seed)) {
+    $seed = array('visits' => 0, 'hits' => 0, 'since' => date('Y-m-d'), 'updated' => date('Y-m-d H:i:s'));
+  }
+  @file_put_contents($file, json_encode($seed), LOCK_EX);
+}
+
+/* Прибавить к итогу один визит (hits всегда +1, visits — только если посетитель новый за сутки). */
+function totals_bump($dir, $hits, $visits) {
+  $file = totals_file($dir);
+  $fh = @fopen($file, 'c+b');
+  if (!$fh) { return; }
+  if (!flock($fh, LOCK_EX)) { fclose($fh); return; }
+  $j = json_decode((string)stream_get_contents($fh), true);
+  if (!is_array($j) || !isset($j['hits'])) {
+    $j = totals_seed($dir);
+    if (!is_array($j)) { $j = array('visits' => 0, 'hits' => 0, 'since' => date('Y-m-d'), 'updated' => date('Y-m-d H:i:s')); }
+  }
+  $j['hits']    = (int)($j['hits'] ?? 0) + (int)$hits;
+  $j['visits']  = (int)($j['visits'] ?? 0) + (int)$visits;
+  $j['updated'] = date('Y-m-d H:i:s');
+  ftruncate($fh, 0);
+  rewind($fh);
+  fwrite($fh, json_encode($j));
+  fflush($fh);
+  flock($fh, LOCK_UN);
+  fclose($fh);
+}
+
+/* Прочитать накопитель (для ответа). Файла ещё нет — вернём сумму дней или нули. */
+function totals_read($dir) {
+  $file = totals_file($dir);
+  $j = json_decode((string)@file_get_contents($file), true);
+  if (is_array($j) && isset($j['hits'])) { return $j; }
+  $seed = totals_seed($dir);
+  return is_array($seed) ? $seed : array('visits' => 0, 'hits' => 0, 'since' => date('Y-m-d'), 'updated' => '');
+}
 /* ─────────────────────────── основная работа ─────────────────────────── */
 
 if (!is_dir($DIR)) { @mkdir($DIR, 0755, true); }
@@ -297,7 +364,7 @@ $record = (!$peek) && !is_bot($ua);
 
 $today = date('Y-m-d');
 $file  = $DIR . '/' . $today . '.json';
-$tools = count_tools(dirname(__DIR__), $DIR . '/tools.json', $TOOLS_TTL);
+$tools = calcdoc_counts()['tools'];
 
 if ($record) {
   $ip     = client_ip();
@@ -309,10 +376,13 @@ if ($record) {
   /* Новый или вернувшийся — спрашиваем реестр до записи дня: он знает всех, кто уже приходил в этом месяце. */
   $kind   = visitor_period($DIR . '/known.json', $ip, $ua);
 
-  $state = update_day($file, function ($s) use ($ip, $ua, $today, $page, $host, $src, $device, $kind) {
+  totals_ensure($DIR);
+  $newVisitor = false;
+  $state = update_day($file, function ($s) use ($ip, $ua, $today, $page, $host, $src, $device, $kind, &$newVisitor) {
     $s['hits'] = (int) $s['hits'] + 1;
     $hash  = substr(hash('sha256', $s['salt'] . '|' . $today . '|' . $ip . '|' . $ua), 0, 16);
     $first = !isset($s['visitors'][$hash]);            /* первый визит этого посетителя за сутки */
+    if ($first) { $newVisitor = true; }
     $s['visitors'][$hash] = 1;
     if ($page !== '') {
       $s['pages'][$page] = isset($s['pages'][$page]) ? (int) $s['pages'][$page] + 1 : 1;
@@ -333,8 +403,23 @@ if ($record) {
   });
   if (!is_array($state)) { respond(array('ok' => false, 'error' => 'storage')); }
   prune($DIR, $PRUNE_DAYS);
+  totals_bump($DIR, 1, $newVisitor ? 1 : 0);
 } else {
   $state = read_day($file);
+}
+
+$totals = totals_read($DIR);
+
+/* Пользователи за всё время — из кэша Метрики (content/metrika-cache.json).
+   Кэш обновляет cron раз в сутки; здесь только чтение, API Метрики не дёргаем.
+   Нет значения — поле null (ноль не показываем никогда). */
+$allTimeUsers = null;
+$metrikaCache = dirname(__DIR__) . '/content/metrika-cache.json';
+if (is_file($metrikaCache)) {
+    $mc = json_decode((string)@file_get_contents($metrikaCache), true);
+    if (is_array($mc) && isset($mc['all_time']['users']) && (int)$mc['all_time']['users'] > 0) {
+        $allTimeUsers = (int)$mc['all_time']['users'];
+    }
 }
 
 respond(array(
@@ -346,6 +431,9 @@ respond(array(
   'users'     => count($state['visitors']),
   'hits'      => (int) $state['hits'],
   'tools'     => (int) $tools,
+  'visits_total' => (int) ($totals['visits'] ?? 0),
+  'hits_total'   => (int) ($totals['hits'] ?? 0),
+  'users_all_time' => $allTimeUsers,
   'recorded'  => $record ? 1 : 0,
   'sources'   => $state['sources'],
   'devices'   => $state['devices'],

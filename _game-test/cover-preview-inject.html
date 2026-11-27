@@ -1,0 +1,73 @@
+<!-- ==================================================================
+     ПРЕДПРОСМОТР ОБЛОЖКИ СТАТЬИ — служебный snippet (на прод НЕ заливается).
+     Его содержимое вставляется скриптом _game-test\make-cover-preview.ps1
+     перед </head> в два макета:
+        cover-preview-live.html  — копия живой страницы статьи + обложка-герой;
+        cover-preview-card.html  — копия страницы /blog/ + карточка с обложкой.
+     Что делает snippet:
+       1) добавляет правила обложки, которые предлагается залить в bundle.css
+          (.post-cover для героя в статье, .card-cover для карточки в списке);
+       2) ?pv=b   — вариант B героя (плашка 16:9 с обрезкой вместо «на всю ширину»);
+       3) ?pv=dark — тёмная тема;
+       4) показывает правый нижний бейдж «это макет».
+     ================================================================== -->
+<style id="pv-cover-rules">
+.post-cover img{display:block;width:100%;height:auto;border-radius:14px}
+body.pv-variant-b .post-cover img{aspect-ratio:16/9;object-fit:cover}
+.card-cover{display:block;margin:0 0 12px;border-radius:14px;overflow:hidden;aspect-ratio:1200/630}
+.card-cover img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+</style>
+<style id="pv-stand-css">
+#pv-note{position:fixed;right:14px;bottom:14px;z-index:99999;max-width:340px;background:rgba(17,17,24,.93);color:#fff;font:13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:10px 12px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#pv-note b{color:#ffd86b}
+@media (max-width:560px){#pv-note{left:8px;right:8px;bottom:8px;max-width:none;font-size:12px}}
+</style>
+<script id="pv-stand-js">
+(function () {
+  var q = new URLSearchParams(location.search);
+  var pv = (q.get('pv') || '').toLowerCase();
+  var wantB = pv.indexOf('b') >= 0 || location.hash === '#b';
+  var wantDark = pv.indexOf('dark') >= 0;
+  var wantLight = pv.indexOf('light') >= 0;
+  function boot() {
+    /* Ищем обложку внутри boot: на момент разбора <head> тела страницы ещё нет. */
+    var isArticle = !!document.querySelector('.post-cover');
+    if (wantDark) { document.documentElement.setAttribute('data-theme', 'dark'); }
+    if (wantLight) { document.documentElement.setAttribute('data-theme', 'light'); }
+    if (wantB) document.body.classList.add('pv-variant-b');
+    var n = document.createElement('div');
+    n.id = 'pv-note';
+    var kind = isArticle ? 'Статья: обложка-герой под заголовком'
+                         : 'Список /blog/: обложка вместо иконки в карточке';
+    var what = isArticle ? (wantB ? 'B — плашка 16:9 с обрезкой' : 'A — на всю ширину, картинка целиком')
+                         : 'как будет после публикации';
+    n.innerHTML = '<b>Макет (локальный предпросмотр).</b> ' + kind +
+      '. Вариант: <b>' + what + '</b>.';
+    document.body.appendChild(n);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else { boot(); }
+  /* Скрипты сайта подключаются в конце страницы, то есть выполняются ПОСЛЕ нас и могут
+     вернуть тему/классы обратно. Поэтому доустанавливаем состояние несколько секунд
+     и следим за атрибутом data-theme. */
+  function enforce() {
+    if (wantDark && document.documentElement.getAttribute('data-theme') !== 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+    if (wantLight && document.documentElement.getAttribute('data-theme') !== 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+    if (wantB && document.body && !document.body.classList.contains('pv-variant-b')) {
+      document.body.classList.add('pv-variant-b');
+    }
+  }
+  enforce();
+  window.addEventListener('load', enforce);
+  var pvTicks = 0;
+  var pvTimer = setInterval(function () { enforce(); if (++pvTicks > 80) { clearInterval(pvTimer); } }, 100);
+  if (window.MutationObserver) {
+    new MutationObserver(enforce).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  }
+})();
+</script>

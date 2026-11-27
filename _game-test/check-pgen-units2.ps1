@@ -1,4 +1,4 @@
-# check-pgen-units2.ps1 — приёмка партии units-2 (20 черновиков) до публикации.
+﻿# check-pgen-units2.ps1 — приёмка партии units-2 (20 черновиков) до публикации.
 #
 # Что делает:
 #   1) кладёт бэкап датасета content\pgen-items.json в _backup\2026-09-29-units2-scan\

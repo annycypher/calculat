@@ -1,4 +1,4 @@
-# site-add-metric-goals.ps1 — размечаем кнопки сайта атрибутами data-metric-goal (шаг 6.4 MASTER-FINAL.md).
+﻿# site-add-metric-goals.ps1 — размечаем кнопки сайта атрибутами data-metric-goal (шаг 6.4 MASTER-FINAL.md).
 #
 # Зачем: чтобы в Яндекс.Метрике можно было завести цели на действия посетителя
 # (тип «Клик по кнопке» — выбирается элемент или селектор вида [data-metric-goal="pdf"]).

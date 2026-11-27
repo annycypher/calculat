@@ -1,4 +1,4 @@
-# build-home-opt.ps1 — две правки главной по протоколу PROMPT-PROFILE-MAIN-PAGE.md.
+﻿# build-home-opt.ps1 — две правки главной по протоколу PROMPT-PROFILE-MAIN-PAGE.md.
 #
 #   (1) Инлайн home.css: содержимое home.css вставляется в <head> как <style id="home-inline">
 #       на место строки <link rel="stylesheet" href="/home.css?v=N"> — на главной остаётся

@@ -1,4 +1,4 @@
-# site-add-print.ps1 — подключает единый print.css к страницам с результатом (шаг 8.2).
+﻿# site-add-print.ps1 — подключает единый print.css к страницам с результатом (шаг 8.2).
 #
 # Что делает: берёт страницы calculators\**\index.html и generators\*\index.html, у которых есть
 # блок результата (id="result") или своя кнопка печати (#printBtn), и вставляет перед </head>

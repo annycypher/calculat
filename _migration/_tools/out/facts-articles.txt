@@ -1,0 +1,46 @@
+СТАТЬИ И МЕТА vs ДИСК 2026-10-27 01:59:31
+СТАТЬИ (articles.json): 30
+  №  статус       publish_at    на диске  в sitemap  url
+  1  scheduled    2026-11-03   НЕТ    нет     /blog/kak-oplachivaetsya-bolnichnyy/
+  2  published    2026-10-26   да      да       /blog/vznosy-ip-2026/
+  3  scheduled    2026-11-10   НЕТ    нет     /blog/nalog-samozanyatogo-2026/
+  4  scheduled    2026-11-17   НЕТ    нет     /blog/vychet-lechenie-obuchenie/
+  5  scheduled    2026-11-24   НЕТ    нет     /blog/kak-vydelit-nds/
+  6  draft-hold   -            НЕТ    нет     /blog/kompensaciya-otpuska-pri-uvolnenii/
+  7  scheduled    2026-12-01   НЕТ    нет     /blog/alimenty-skolko-polozheno/
+  8  scheduled    2026-12-08   НЕТ    нет     /blog/kak-vystavit-schet-na-oplatu/
+  9  scheduled    2026-12-15   НЕТ    нет     /blog/dogovor-arendy-kvartiry/
+  10 draft-hold   -            НЕТ    нет     /blog/gosposhlina-v-sud/
+  11 scheduled    2026-12-22   НЕТ    нет     /blog/raschet-materialov-dlya-remonta/
+  12 scheduled    2026-12-29   НЕТ    нет     /blog/annuitet-ili-differencirovannyy-platezh/
+  -  published    -            да      да       /blog/nalogovy-vychet-i-dosrochnoe/
+  -  published    -            да      да       /blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/
+  -  published    -            да      да       /blog/dosrochno-ili-na-vklad/
+  -  published    -            да      да       /blog/gibridnaya-strategiya-dosrochnogo/
+  -  published    -            да      да       /blog/kak-oformit-dosrochnoe-pogashenie/
+  -  published    -            да      да       /blog/kombinirovannoe-dosrochnoe-pogashenie/
+  -  published    -            да      да       /blog/sokrashchenie-sroka-ili-platezh/
+  -  published    -            да      да       /blog/obem-sistemy-otopleniya-raschet/
+  -  published    -            да      да       /blog/rasshiritelnyy-bak-podbor/
+  -  published    -            да      да       /blog/moshchnost-kotla-raschet/
+  -  published    -            да      да       /blog/cirkulyacionnyy-nasos-podbor/
+  -  published    -            да      да       /blog/gidrostrelka-raschet/
+  -  published    -            да      да       /blog/teploventilyator-vulkan/
+  -  published    -            да      да       /blog/diametr-trub-otopleniya-raschet/
+  -  published    -            да      да       /blog/kak-sostavit-raspisku/
+  -  published    -            да      да       /blog/nalogovy-vychet-kvartira/
+  -  published    -            да      да       /blog/otpusknye/
+  -  published    -            да      да       /blog/neustoyka-alimenty/
+
+Папки блога без записи в articles.json:
+  /blog/avto-osago-kbm/
+  /blog/avto-rashod-topliva/
+  /blog/avto-vladenie/
+
+meta.json: ключей 119
+Ключи meta.json без файла на диске (0): 
+Страницы sitemap без записи в meta.json (1): /blog/vznosy-ip-2026/
+
+pgen-items: 40 | статусы: {"published":20,"draft":20} | кластеры: {"units":40}
+pgen-страниц без файла на диске: 20 /converters/unit-converter/kilogrammy-v-grammy/ /converters/unit-converter/grammy-v-kilogrammy/ /converters/unit-converter/kilometry-v-metry/ /converters/unit-converter/metry-v-kilometry/ /converters/unit-converter/metry-v-santimetry/ /converters/unit-converter/santimetry-v-metry/ /converters/unit-converter/litry-v-millilitry/ /converters/unit-converter/millilitry-v-litry/ /converters/unit-converter/gallony-v-litry/ /converters/unit-converter/litry-v-gallony/
+glossary: терминов 10, страниц 0

@@ -1,0 +1,85 @@
+﻿21: add_action('admin_menu', 'calcdoc_admin_menu');
+23: function calcdoc_admin_menu(): void
+30: 'calcdoc_screen_articles',
+35: add_submenu_page('calcdoc', 'Статьи — CalcDoc', 'Статьи', 'edit_posts', 'calcdoc', 'calcdoc_screen_articles');
+36: add_submenu_page('calcdoc', 'Мета-теги — CalcDoc', 'Мета-теги', 'edit_posts', 'calcdoc-meta-tags', 'calcdoc_screen_meta_tags');
+37: add_submenu_page('calcdoc', 'Programmatic — CalcDoc', 'Programmatic', 'manage_options', 'calcdoc-pgen', 'calcdoc_screen_pgen');
+38: add_submenu_page('calcdoc', 'Соцсети — CalcDoc', 'Соцсети', 'edit_posts', 'calcdoc-social', 'calcdoc_screen_social');
+42: * Раньше здесь был add_submenu_page('calcdoc', ...) + remove_submenu_page(),
+45: * из-за чего admin.php?page=calcdoc-article&id=N отдавал 403
+48: add_submenu_page('', 'Статья — CalcDoc', 'Статья', 'edit_posts', 'calcdoc-article', 'calcdoc_screen_article');
+61: function calcdoc_admin_types(): array
+78: function calcdoc_admin_statuses(): array
+86: function calcdoc_admin_status_label(string $status): string
+104: function calcdoc_admin_url(string $page, array $args = array()): string
+117: function calcdoc_admin_ids(array $types, string $status, string $search): array
+139: function calcdoc_admin_current_title(int $post_id): string
+159: function calcdoc_admin_current_description(int $post_id): string
+179: add_action('admin_init', 'calcdoc_admin_handle_post');
+181: function calcdoc_admin_handle_post(): void
+235: function calcdoc_admin_store_meta(int $post_id, string $key, string $value): void
+247: add_action('admin_post_calcdoc_publish_now', 'calcdoc_admin_publish_now');
+249: function calcdoc_admin_publish_now(): void
+271: add_action('admin_post_calcdoc_publish_ready', 'calcdoc_admin_publish_ready');
+273: function calcdoc_admin_publish_ready(): void
+312: add_action('admin_post_calcdoc_toggle_auto', 'calcdoc_admin_toggle_auto');
+314: function calcdoc_admin_toggle_auto(): void
+348: function calcdoc_pgen_admin_url(array $args = array()): string
+353: add_action('admin_post_calcdoc_pgen_publish_party', 'calcdoc_pgen_admin_publish_party');
+359: function calcdoc_pgen_admin_publish_party(): void
+391: add_action('admin_post_calcdoc_pgen_freeze', 'calcdoc_pgen_admin_freeze');
+396: function calcdoc_pgen_admin_freeze(): void
+420: add_action('admin_post_calcdoc_pgen_unfreeze', 'calcdoc_pgen_admin_unfreeze');
+425: function calcdoc_pgen_admin_unfreeze(): void
+442: add_action('admin_post_calcdoc_pgen_mark', 'calcdoc_pgen_admin_mark');
+448: function calcdoc_pgen_admin_mark(): void
+477: function calcdoc_admin_notices(): void
+519: function calcdoc_admin_len(int $len, int $min, int $max): string
+537: function calcdoc_admin_filters(string $page, string $status, string $search, array $extra = array()): void
+565: function calcdoc_admin_pager(string $page, int $total, int $perPage, int $current, array $extra = array()): void
+589: add_action('admin_head', 'calcdoc_admin_css');
+591: function calcdoc_admin_css(): void
+675: function calcdoc_admin_queue_block(): void
+769: function calcdoc_screen_articles(): void
+857: function calcdoc_screen_meta_tags(): void
+962: function calcdoc_admin_body_parts(string $body): array
+972: function calcdoc_admin_body_join(array $parts, string $inner): string
+986: function calcdoc_admin_body_donors(): array
+1014: add_action('admin_post_calcdoc_save_article', 'calcdoc_admin_save_article');
+1016: function calcdoc_admin_save_article(): void
+1118: function calcdoc_screen_article(): void
+1241: add_action('add_meta_boxes', 'calcdoc_admin_add_meta_box');
+1243: function calcdoc_admin_add_meta_box(): void
+1250: function calcdoc_admin_meta_box(WP_Post $post): void
+1294: add_action('save_post', 'calcdoc_admin_save_meta_box', 10, 2);
+1296: function calcdoc_admin_save_meta_box(int $post_id, WP_Post $post): void
+1333: function calcdoc_admin_columns(array $columns): array
+1341: function calcdoc_admin_column_value(string $column, int $post_id): void
+1365: function calcdoc_pgen_badge(string $text, string $kind): string
+1375: function calcdoc_pgen_verdict_label(string $verdict): array
+1389: function calcdoc_pgen_admin_notices(): void
+1418: function calcdoc_screen_pgen(): void
+1681: function calcdoc_social_admin_url(array $args = array()): string
+1690: function calcdoc_social_admin_guard(string $nonce): void
+1704: function calcdoc_social_admin_back(array $args): void
+1717: function calcdoc_social_parse_int($value)
+1734: add_action('admin_post_calcdoc_social_channel', 'calcdoc_social_admin_channel');
+1739: function calcdoc_social_admin_channel(): void
+1762: add_action('admin_post_calcdoc_social_channel_delete', 'calcdoc_social_admin_channel_delete');
+1767: function calcdoc_social_admin_channel_delete(): void
+1779: add_action('admin_post_calcdoc_social_stats', 'calcdoc_social_admin_stats');
+1784: function calcdoc_social_admin_stats(): void
+1822: add_action('admin_post_calcdoc_social_mark', 'calcdoc_social_admin_mark');
+1827: function calcdoc_social_admin_mark(): void
+1843: add_action('admin_post_calcdoc_social_refresh', 'calcdoc_social_admin_refresh');
+1848: function calcdoc_social_admin_refresh(): void
+1869: add_action('admin_post_calcdoc_social_bot', 'calcdoc_social_admin_bot');
+1874: function calcdoc_social_admin_bot(): void
+1899: add_action('admin_post_calcdoc_tg_toggle', 'calcdoc_tg_admin_toggle');
+1905: function calcdoc_tg_admin_toggle(): void
+1934: add_action('admin_post_calcdoc_tg_user', 'calcdoc_tg_admin_user');
+1939: function calcdoc_tg_admin_user(): void
+1964: add_action('admin_post_calcdoc_tg_dry', 'calcdoc_tg_admin_dry');
+1969: function calcdoc_tg_admin_dry(): void
+2000: function calcdoc_social_card(array $c, bool $can_edit): void
+2120: function calcdoc_screen_social(): void

@@ -1,4 +1,4 @@
-<#
+﻿<#
   deploy.ps1 — заливка сайта calc-doc.ru на хостинг (sweb.ru / SpaceWeb).
 
   Запуск (из корня проекта):
@@ -24,6 +24,11 @@
   Белый список дополнен 19.09.2026 после живой проверки: в нём не было папок
   contact, reviews (две страницы из подвала отдавали на calc-doc.ru 404; страницу /advertise/ убрали 20.09.2026 по заданию владельца)
   и файлов seo-article.css, ads.css, offline.html — правки в них заливкой не уезжали.
+
+  Белый список дополнен 30.09.2026: не было папки css. Из-за этого главная
+  ссылалась на /css/home-inline.css, а сервер отдавал 404 — блок статистики
+  (#statsBlock) терял оформление: 156 правил из 701 не доезжали, плашки
+  показывались простым текстом 16 px без линий, колонок и цветных чисел.
 
   Сознательно НЕ заливаем: /rss.xml (ленту собирает панель при публикации статьи,
   inc\publish.php) и generators/_template.html (заготовка для новых генераторов —
@@ -64,7 +69,7 @@ foreach ($k in 'HOST', 'USER', 'REMOTE_PATH') { if (-not $cfg[$k]) { throw "В d
 # popular — страница /popular/: её собирает локальный скрипт _game-test\site-add-popular-page.ps1,
 # а панель пишет только список popular.json в корень сайта. Раньше папки здесь не было, и на живом
 # сайте страница оставалась со старой версией ресурсов (?v=20 вместо общей).
-$dirs = @('about', 'api', 'blog', 'calculators', 'contact', 'converters', 'fonts', 'games', 'generators', 'icons', 'img', 'js', 'libs', 'popular', 'privacy', 'reviews') |
+$dirs = @('about', 'api', 'blog', 'calculators', 'contact', 'converters', 'css', 'fonts', 'games', 'generators', 'icons', 'img', 'js', 'libs', 'popular', 'privacy', 'reviews') |
         Where-Object { Test-Path (Join-Path $root $_) }
 # Что НЕ уходит на сервер:
 #   • api/data — рабочее хранилище счётчика посещений, живёт только на сервере;

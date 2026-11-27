@@ -1,0 +1,21 @@
+﻿
+Warning: PHP Startup: Unable to load dynamic library 'php_imagick.dll' (tried: C:/Users/krs3d/AppData/Roaming/Local/lightning-services/php-8.2.29+0/bin/win64/ext\php_imagick.dll (╨Э╨╡ ╨╜╨░╨╣╨┤╨╡╨╜ ╤Г╨║╨░╨╖╨░╨╜╨╜╤Л╨╣ ╨╝╨╛╨┤╤Г╨╗╤М), C:/Users/krs3d/AppData/Roaming/Local/lightning-services/php-8.2.29+0/bin/win64/ext\php_php_imagick.dll.dll (╨Э╨╡ ╨╜╨░╨╣╨┤╨╡╨╜ ╤Г╨║╨░╨╖╨░╨╜╨╜╤Л╨╣ ╨╝╨╛╨┤╤Г╨╗╤М)) in Unknown on line 0
+db_version: 4 (const 4)
+table wp_cd_seo_scan: ok
+table wp_cd_gsc_daily: ok
+table wp_cd_gsc_queries: ok
+table wp_cd_gsc_log: ok
+table wp_cd_psi_pages: ok
+table wp_cd_psi_results: ok
+fn calcdoc_seo_scan: ok
+fn calcdoc_gsc_run: ok
+fn calcdoc_psi_run_all: ok
+fn calcdoc_gsc_token: ok
+fn calcdoc_psi_summary: ok
+urls: 106 dom: ok mb: ok
+analyze score: 70 tone: warn canonical_ok: yes
+checks: 14 problems: 5
+gsc latest: 2026-10-25 days: 33
+gsc cron next: 1793233800 psi next: 1793583000
+route gsc: ok psi: ok
+psi pages: 14

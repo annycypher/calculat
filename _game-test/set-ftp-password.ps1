@@ -1,4 +1,4 @@
-# set-ftp-password.ps1 — вписать новый пароль FTP в sweb-migration\deploy.env.
+﻿# set-ftp-password.ps1 — вписать новый пароль FTP в sweb-migration\deploy.env.
 #
 # Зачем: после смены пароля в панели sweb его нужно обновить в одном месте — deploy.env.
 # Все 9 скриптов миграции (deploy.ps1, upload-file.ps1, upload-panel.ps1, ftp-get-file.ps1,

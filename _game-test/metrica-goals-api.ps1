@@ -1,4 +1,4 @@
-# metrica-goals-api.ps1 — создание целей счётчика Метрики через Management API.
+﻿# metrica-goals-api.ps1 — создание целей счётчика Метрики через Management API.
 #
 # Что нужно: OAuth-токен Яндекса с правом metrika:write (создаётся на oauth.yandex.ru).
 # Токен хранится в файле sweb-migration\metrica.env (он в .gitignore) — в чат не попадает.

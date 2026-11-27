@@ -1,4 +1,4 @@
-# fix2g-banner-compact-v2.ps1 - Fix 2g v2: force one-line cookie-banner at <=360px.
+﻿# fix2g-banner-compact-v2.ps1 - Fix 2g v2: force one-line cookie-banner at <=360px.
 # v1 left flex-wrap:wrap -> banner wrapped to 2 lines (90px) at <=375px (subpixel rounding).
 # v2 sets flex-wrap:nowrap + text ellipsis so banner stays one line (~59px) at any width.
 $ErrorActionPreference = 'Stop'

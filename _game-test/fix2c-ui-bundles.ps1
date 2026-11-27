@@ -1,4 +1,4 @@
-# fix2c-ui-bundles.ps1 - Fix 2c, chast B: ui.js bez sozdaniya bankera + peresborka + bump.
+﻿# fix2c-ui-bundles.ps1 - Fix 2c, chast B: ui.js bez sozdaniya bankera + peresborka + bump.
 # 1) ui.js: udalyaem sozdanie bankera (SHOW_CONSENT_BANNER/onPrivacy/consented/innerHTML),
 #    vmesto etogo - delegirovanie klika na document po closest('#cookieAccept').
 # 2) Peresborka js/ui-bundle.js (build-ui-bundle.ps1) i js/home-bundle.js (build-home-bundle.ps1).

@@ -1,0 +1,37 @@
+file	title	group	ready	lines	json	ops	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/dashboard.php	Дашборд	Обзор	yes	502	actions.json,ads.json,articles.json,banners.json	0	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/analytics.php	Аналитика	Обзор	yes	459		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/health.php	Проверка сайта	Обзор	yes	282		2	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/articles.php	Статьи	Контент	yes	1760	articles.json	22	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/media.php	Медиа-файлы	Контент	yes	252		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/meta.php	Мета-теги	Контент	yes	227	seo.json	1	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/meta-bulk.php	Массовая мета	Контент	yes	198		3	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/content.php	Текст страниц	Контент	yes	246		2	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/catalog.php	Каталог	Контент	yes	173	catalog.json	0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/add-tool.php	Новый инструмент	Контент	yes	123		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/trash.php	Корзина	Контент	yes	100		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/glossary.php	Глоссарий	Контент	yes	227		4	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/banners.php	Баннеры	Реклама	yes	574		5	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/ads.php	Рекламные блоки	Реклама	yes	619		6	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/media-kit.php	Медиакит	Реклама	yes	206		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/reviews.php	Отзывы	Реклама	yes	452	reviews.json	9	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo-center.php	SEO-центр	Продвижение	yes	587	seo.json	5	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/pgen.php	Programmatic Center	Продвижение	yes	607	pgen-items.json	13	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/index.php	GSC-дашборд	Продвижение	yes	378	r.json	3	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed.php	Скорость	Продвижение	yes	129	r.json	0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup.php	Настройка GSC	Продвижение	yes	183		5	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/wordstat.php	Спрос (Вордстат)	Продвижение	yes	323		4	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/links.php	Перелинковка	Продвижение	yes	448	links.json	1	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/backlinks.php	Бэклинки	Продвижение	yes	402	backlinks.json	4	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/outreach.php	Аутрич	Продвижение	yes	383	outreach.json	4	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/social.php	Соцсети	Продвижение	yes	696	stats-history.json,telegram.json,tg-allowlist.json	10	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/popular.php	Популярное	Продвижение	yes	78	popular.json	0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/backup.php	Бэкапы	Сервис	yes	247		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/publish.php	Публикация	Сервис	yes	262	changes.json,secrets.json	0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/users.php	Пользователи	Сервис	yes	386	actions.json,users.json	0	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/log.php	Журнал	Сервис	yes	111		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/settings.php	Настройки	Сервис	yes	471	secrets.json	8	admin
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/security.php	Безопасность	Сервис	yes	432		0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/reminders.php	Напоминания	Сервис	yes	282		0	
+contact.php	Связаться	Сервис	no	-	-	0	
+C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/mail.php	Почта	Сервис	yes	161	secrets.json	1	

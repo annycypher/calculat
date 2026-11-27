@@ -1,0 +1,179 @@
+АДМИНКА admin-panel-x7k2 — сводка 2026-10-27 01:58:28
+Разделов меню: 36 (готово: 35)
+
+== Обзор ==
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/dashboard.php Дашборд             строк  502  json: actions.json,ads.json,articles.json,banners.json  op: 0  reads/writes: 4/0  [admin]
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/analytics.php Аналитика         строк  459  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/health.php Проверка сайта строк  282  json:   op: 2  reads/writes: 0/0
+== Контент ==
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/articles.php Статьи               строк 1760  json: articles.json  op: 22  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/media.php Медиа-файлы      строк  252  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/meta.php Мета-теги          строк  227  json: seo.json  op: 1  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/meta-bulk.php Массовая мета  строк  198  json:   op: 3  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/content.php Текст страниц  строк  246  json:   op: 2  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/catalog.php Каталог             строк  173  json: catalog.json  op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/add-tool.php Новый инструмент строк  123  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/trash.php Корзина             строк  100  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/glossary.php Глоссарий         строк  227  json:   op: 4  reads/writes: 0/0
+== Реклама ==
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/banners.php Баннеры             строк  574  json:   op: 5  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/ads.php Рекламные блоки строк  619  json:   op: 6  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/media-kit.php Медиакит           строк  206  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/reviews.php Отзывы               строк  452  json: reviews.json  op: 9  reads/writes: 0/0
+== Продвижение ==
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo-center.php SEO-центр             строк  587  json: seo.json  op: 5  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/pgen.php Programmatic Center        строк  607  json: pgen-items.json  op: 13  reads/writes: 0/0  [admin]
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/index.php GSC-дашборд         строк  378  json: r.json  op: 3  reads/writes: 0/0  [admin]
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed.php Скорость           строк  129  json: r.json  op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup.php Настройка GSC     строк  183  json:   op: 5  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/wordstat.php Спрос (Вордстат) строк  323  json:   op: 4  reads/writes: 0/0  [admin]
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/links.php Перелинковка   строк  448  json: links.json  op: 1  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/backlinks.php Бэклинки           строк  402  json: backlinks.json  op: 4  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/outreach.php Аутрич               строк  383  json: outreach.json  op: 4  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/social.php Соцсети             строк  696  json: stats-history.json,telegram.json,tg-allowlist.json  op: 10  reads/writes: 0/0  [admin]
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/popular.php Популярное       строк   78  json: popular.json  op: 0  reads/writes: 0/0
+== Сервис ==
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/backup.php Бэкапы               строк  247  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/publish.php Публикация       строк  262  json: changes.json,secrets.json  op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/users.php Пользователи   строк  386  json: actions.json,users.json  op: 0  reads/writes: 0/0  [admin]
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/log.php Журнал               строк  111  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/settings.php Настройки         строк  471  json: secrets.json  op: 8  reads/writes: 0/0  [admin]
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/security.php Безопасность   строк  432  json:   op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/reminders.php Напоминания     строк  282  json:   op: 0  reads/writes: 0/0
+  contact.php            Связаться         строк    0  json: -  op: 0  reads/writes: 0/0
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/mail.php Почта                 строк  161  json: secrets.json  op: 1  reads/writes: 0/0
+
+МОДУЛИ inc (строк / json):
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php  225  add-tool.json,catalog.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php  767  ads.json,tools.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/article-import.php  307  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/article-template.php  745  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/article-text.php  161  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/articles-queue.php  245  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/articles.php  499  articles.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/auth.php  430  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/backlinks.php  310  backlinks.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/backup.php  318  secrets.json,users.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/banners.php  574  banners.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/cache-lib.php  188  imap-cache.json,links.json,mail-unread.json,metrika-cache.json,seo.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/catalog-lib.php  314  catalog.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php  214  actions.json,attempts.json,users.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/contact.php  196  messages.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/content.php  414  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php  395  changes.json,secrets.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/glossary-lib.php  624  glossary.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/health.php  129  links.json,seo.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php  440  mail-unread.json,secrets.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/links.php  534  links.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/log-lib.php   90  actions.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media-kit-lib.php  136  media-kit.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media.php  499  media.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php  301  meta-bulk-log.json,seo.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php  330  metrika-cache.json,secrets.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/outreach.php  345  outreach.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pages.php  110  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php 1357  pgen-clusters.json,pgen-items.json,pgen-parties.json,pgen-queue.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/popular.php  125  popular.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/publish.php  557  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reminders-lib.php  442  reminders.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reviews-site.php  385  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reviews.php  321  reviews.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php  899  logins.json,rename-plan.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-batches.php  416  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-gsc.php  544  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-psi.php  172  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-quickwins.php  205  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-yandex.php  255  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo.php  881  seo.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/settings.php  491  settings.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social-telegram.php  147  telegram.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social-vk.php   43  vk.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php  662  channels.json,posts-log.json,stats-history.json,telegram.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/stats.php  250  2026-09-18.json,YYYY-MM-DD.json,known.json,tools.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php  768  channels.json,posts-log.json,tg-allowlist.json,tg-reminders.json,tg-state.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ui.php  276  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/wordstat.php  727  pgen-queue.json
+
+СТРАНИЦЫ seo/:
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/auto-publish.php  140  articles.json,manifest.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-gsc.php   26  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-pgen.php   33  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-psi.php   21  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-social-stats.php   36  channels.json,stats-history.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-tg-bot.php   47  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-yandex.php   31  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/index.php  378  r.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup-yandex.php  103  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup.php  183  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed-setup.php  127  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed.php  129  r.json
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/wordstat.php  323  -
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/yandex-callback.php   61  -
+
+JSON-КАРТА (файл -> писателей/читателей):
+  2026-09-18.json              W:0  R:0   
+  YYYY-MM-DD.json              W:0  R:0   
+  actions.json                 W:1  R:3   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php
+  add-tool.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php
+  ads.json                     W:1  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php
+  articles.json                W:1  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/articles.php
+  attempts.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php
+  backlinks.json               W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/backlinks.php
+  banners.json                 W:1  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/banners.php
+  catalog.json                 W:2  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php,C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/catalog-lib.php
+  changes.json                 W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php
+  channels.json                W:2  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php,C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php
+  glossary.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/glossary-lib.php
+  imap-cache.json              W:0  R:0   
+  known.json                   W:0  R:0   
+  links.json                   W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/links.php
+  logins.json                  W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php
+  mail-unread.json             W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php
+  manifest.json                W:0  R:0   
+  media-kit.json               W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media-kit-lib.php
+  media.json                   W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media.php
+  messages.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/contact.php
+  meta-bulk-log.json           W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php
+  metrika-cache.json           W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php
+  outreach.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/outreach.php
+  pgen-clusters.json           W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php
+  pgen-items.json              W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php
+  pgen-parties.json            W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php
+  pgen-queue.json              W:2  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php,C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/wordstat.php
+  popular.json                 W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/popular.php
+  posts-log.json               W:2  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php,C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php
+  r.json                       W:0  R:0   
+  reminders.json               W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reminders-lib.php
+  rename-plan.json             W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php
+  reviews.json                 W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reviews.php
+  secrets.json                 W:3  R:3   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php,C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php,C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php
+  seo.json                     W:2  R:2   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php,C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo.php
+  settings.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/settings.php
+  stats-history.json           W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php
+  telegram.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php
+  tg-allowlist.json            W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php
+  tg-reminders.json            W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php
+  tg-state.json                W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php
+  tools.json                   W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php
+  users.json                   W:1  R:1   C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php
+  vk.json                      W:0  R:1   
+
+ФАЙЛЫ seo/ и api/ (cron-кандидаты):
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/auto-publish.php    5939 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-gsc.php    1044 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-pgen.php    1484 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-psi.php     711 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-social-stats.php    1842 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-tg-bot.php    2486 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-yandex.php    1336 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/index.php   23126 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup-yandex.php    5556 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup.php   11848 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed-setup.php    6877 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed.php    7774 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/wordstat.php   20115 Б
+  C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/yandex-callback.php    2476 Б
+  api/contact.php                       4119 Б
+  api/reviews.php                       4049 Б
+  api/social.php                        4521 Б
+  api/stats.php                        25152 Б

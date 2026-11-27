@@ -1,4 +1,4 @@
-# perf-chrome.ps1 — локальный замер страницы сайта в Chrome (headless) без Lighthouse.
+﻿# perf-chrome.ps1 — локальный замер страницы сайта в Chrome (headless) без Lighthouse.
 #
 # Зачем: Lighthouse локально не поставить (нет Node), PageSpeed API без ключа отдаёт «квота исчерпана».
 # Что делает:

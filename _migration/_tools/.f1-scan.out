@@ -1,0 +1,9 @@
+﻿
+Warning: PHP Startup: Unable to load dynamic library 'php_imagick.dll' (tried: C:/Users/krs3d/AppData/Roaming/Local/lightning-services/php-8.2.29+0/bin/win64/ext\php_imagick.dll (Не найден указанный модуль), C:/Users/krs3d/AppData/Roaming/Local/lightning-services/php-8.2.29+0/bin/win64/ext\php_php_imagick.dll.dll (Не найден указанный модуль)) in Unknown on line 0
+took: 18.3s
+summary: {"scanned":106,"total":106,"ok":93,"warn":12,"err":0,"avg":91,"worst":70,"dupe_titles":0,"dupe_descs":0,"no_sitemap":1,"service":1,"orphans":13,"stale":0,"no_date":1,"dupes":0}
+state: {"scanned":106,"total":106,"at":"2026-10-28 12:57:04"}
+first3: 
+  /privacy/ score=60 code=200 canon=no problems=7
+  /glossary/differencirovannyy-platezh.html score=70 code=200 canon=no problems=5
+  /glossary/effektivnaya-stavka.html score=70 code=200 canon=no problems=5

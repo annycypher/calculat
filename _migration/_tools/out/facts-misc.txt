@@ -1,0 +1,42 @@
+JS И ПРОЧЕЕ 2026-10-27 02:01:03
+js/: файлов 110, пар .js/.min.js 47, суммарно 831 КБ
+JS, не подключённый ни на одной странице sitemap (16):
+  ads.js (4 КБ)
+  chunkload.js (6 КБ)
+  gen-raspiska.js (8 КБ)
+  generator-engine.js (10 КБ)
+  generator-norms.js (7 КБ)
+  home.js (20 КБ)
+  metrica-goals.js (3 КБ)
+  print-result.js (8 КБ)
+  search-index.js (26 КБ)
+  search-results.js (2 КБ)
+  share-params.js (6 КБ)
+  share-png.js (12 КБ)
+  share.js (7 КБ)
+  social-widget.js (10 КБ)
+  tool-of-day.js (10 КБ)
+  ui.js (19 КБ)
+
+JSON панели: есть локально — secrets.json, settings.json
+JSON панели: ОТСУТСТВУЮТ локально (15) — actions.json, ads.json, banners.json, users.json, backlinks.json, outreach.json, popular.json, stats-history.json, telegram.json, tg-allowlist.json, tg-reminders.json, tg-state.json, vk.json, tools.json, rename-plan.json
+Всего .json в content/: 17
+
+Служебные HTML вне sitemap:
+  404.html         26805 Б  noindex=да  title=404 — страница не найдена — CalcDoc
+  offline.html     17345 Б  noindex=да  title=Вы офлайн — CalcDoc
+  search.html      28355 Б  noindex=да  title=Поиск по сайту — CalcDoc
+  widget-demo/CalcDoc_виджет_соцсети_демо.html   16194 Б  noindex=НЕТ
+
+robots.txt:
+  User-agent: *
+  Allow: /
+  Disallow: /search.html
+  Disallow: /offline.html
+  Disallow: /generators/_*
+  Disallow: /_backup/
+  Disallow: /api/
+  Disallow: /_sysudh2xsye/
+  Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&fbclid
+  Sitemap: https://calc-doc.ru/sitemap.xml
+  Sitemap: https://calc-doc.ru/sitemap-units.xml

@@ -1,4 +1,4 @@
-# cdp-metrics.ps1 — замер главного потока страницы через DevTools Protocol.
+﻿# cdp-metrics.ps1 — замер главного потока страницы через DevTools Protocol.
 # Зачем: без Lighthouse получить объективные числа по TBT: длинные задачи, FCP/LCP,
 # суммарное время скриптов (Performance.getMetrics). Пробник _game-test\tbt-probe.js
 # ставится ДО скриптов страницы (Page.addScriptToEvaluateOnNewDocument).

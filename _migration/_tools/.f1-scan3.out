@@ -1,0 +1,9 @@
+﻿
+Warning: PHP Startup: Unable to load dynamic library 'php_imagick.dll' (tried: C:/Users/krs3d/AppData/Roaming/Local/lightning-services/php-8.2.29+0/bin/win64/ext\php_imagick.dll (╨Э╨╡ ╨╜╨░╨╣╨┤╨╡╨╜ ╤Г╨║╨░╨╖╨░╨╜╨╜╤Л╨╣ ╨╝╨╛╨┤╤Г╨╗╤М), C:/Users/krs3d/AppData/Roaming/Local/lightning-services/php-8.2.29+0/bin/win64/ext\php_php_imagick.dll.dll (╨Э╨╡ ╨╜╨░╨╣╨┤╨╡╨╜ ╤Г╨║╨░╨╖╨░╨╜╨╜╤Л╨╣ ╨╝╨╛╨┤╤Г╨╗╤М)) in Unknown on line 0
+took: 36.1s
+summary: {"scanned":106,"total":106,"ok":92,"warn":13,"err":0,"avg":91,"worst":65,"dupe_titles":0,"dupe_descs":0,"no_sitemap":0,"service":1,"orphans":12,"stale":0,"no_date":0,"dupes":0}
+state: {"scanned":106,"total":106,"at":"2026-10-28 13:56:43"}
+first3: 
+  /privacy/ score=60 code=200 canon=no problems=7
+  /glossary/differencirovannyy-platezh.html score=65 code=200 canon=no problems=6
+  /glossary/effektivnaya-stavka.html score=70 code=200 canon=no problems=5

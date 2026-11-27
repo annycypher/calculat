@@ -1,0 +1,2918 @@
+{
+    "generated_at": "2026-10-27 01:58:28",
+    "sections": [
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/dashboard.php",
+            "title": "Дашборд",
+            "group": "Обзор",
+            "ready": true,
+            "exists": true,
+            "lines": 502,
+            "bytes": 35215,
+            "json": [
+                "actions.json",
+                "ads.json",
+                "articles.json",
+                "banners.json"
+            ],
+            "includes": [
+                "/inc/imap.php"
+            ],
+            "ops": [],
+            "forms": 5,
+            "buttons": 5,
+            "reads": 4,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/analytics.php",
+            "title": "Аналитика",
+            "group": "Обзор",
+            "ready": true,
+            "exists": true,
+            "lines": 459,
+            "bytes": 30189,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/health.php",
+            "title": "Проверка сайта",
+            "group": "Обзор",
+            "ready": true,
+            "exists": true,
+            "lines": 282,
+            "bytes": 18037,
+            "json": [],
+            "includes": [
+                "/inc/deploy.php",
+                "/inc/health.php",
+                "/inc/links.php",
+                "/inc/media.php",
+                "/inc/seo.php"
+            ],
+            "ops": [
+                "make_copies",
+                "rescan"
+            ],
+            "forms": 2,
+            "buttons": 2,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/articles.php",
+            "title": "Статьи",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 1760,
+            "bytes": 121636,
+            "json": [
+                "articles.json"
+            ],
+            "includes": [
+                "/inc/articles-queue.php",
+                "/inc/deploy.php",
+                "/inc/links.php",
+                "/inc/publish.php"
+            ],
+            "ops": [
+                "add_block",
+                "add_faq",
+                "add_rel",
+                "blog_cards",
+                "clear_image",
+                "create_html",
+                "create_text",
+                "delete",
+                "deploy_now",
+                "import",
+                "parse_html",
+                "parse_text",
+                "prep_copies_cover",
+                "preview",
+                "publish",
+                "publish_ready",
+                "save_deploy",
+                "save_preview",
+                "unpublish",
+                "upload_cover",
+                "upload_og_cover",
+                "use_demo"
+            ],
+            "forms": 10,
+            "buttons": 40,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/media.php",
+            "title": "Медиа-файлы",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 252,
+            "bytes": 16653,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 4,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/meta.php",
+            "title": "Мета-теги",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 227,
+            "bytes": 12630,
+            "json": [
+                "seo.json"
+            ],
+            "includes": [
+                "/inc/deploy.php"
+            ],
+            "ops": [
+                "save"
+            ],
+            "forms": 2,
+            "buttons": 2,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/meta-bulk.php",
+            "title": "Массовая мета",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 198,
+            "bytes": 11321,
+            "json": [],
+            "includes": [
+                "/inc/deploy.php"
+            ],
+            "ops": [
+                "apply",
+                "cancel",
+                "preview"
+            ],
+            "forms": 2,
+            "buttons": 5,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/content.php",
+            "title": "Текст страниц",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 246,
+            "bytes": 15533,
+            "json": [],
+            "includes": [
+                "/inc/deploy.php"
+            ],
+            "ops": [
+                "deploy_now",
+                "save"
+            ],
+            "forms": 2,
+            "buttons": 5,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/catalog.php",
+            "title": "Каталог",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 173,
+            "bytes": 11288,
+            "json": [
+                "catalog.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 8,
+            "buttons": 8,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/add-tool.php",
+            "title": "Новый инструмент",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 123,
+            "bytes": 7123,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 3,
+            "buttons": 3,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/trash.php",
+            "title": "Корзина",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 100,
+            "bytes": 5869,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 3,
+            "buttons": 3,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/glossary.php",
+            "title": "Глоссарий",
+            "group": "Контент",
+            "ready": true,
+            "exists": true,
+            "lines": 227,
+            "bytes": 15529,
+            "json": [],
+            "includes": [
+                "/inc/glossary-lib.php",
+                "/inc/seo.php"
+            ],
+            "ops": [
+                "del",
+                "publish",
+                "save",
+                "seed"
+            ],
+            "forms": 5,
+            "buttons": 5,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/banners.php",
+            "title": "Баннеры",
+            "group": "Реклама",
+            "ready": true,
+            "exists": true,
+            "lines": 574,
+            "bytes": 36795,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "delete",
+                "fit",
+                "render",
+                "save",
+                "toggle"
+            ],
+            "forms": 4,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/ads.php",
+            "title": "Рекламные блоки",
+            "group": "Реклама",
+            "ready": true,
+            "exists": true,
+            "lines": 619,
+            "bytes": 40478,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "delete",
+                "global_off",
+                "global_on",
+                "render",
+                "save",
+                "toggle"
+            ],
+            "forms": 6,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/media-kit.php",
+            "title": "Медиакит",
+            "group": "Реклама",
+            "ready": true,
+            "exists": true,
+            "lines": 206,
+            "bytes": 12286,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 2,
+            "buttons": 3,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/reviews.php",
+            "title": "Отзывы",
+            "group": "Реклама",
+            "ready": true,
+            "exists": true,
+            "lines": 452,
+            "bytes": 31579,
+            "json": [
+                "reviews.json"
+            ],
+            "includes": [],
+            "ops": [
+                "black_add",
+                "black_del",
+                "delete",
+                "hide",
+                "pending",
+                "publish",
+                "render",
+                "spam",
+                "update"
+            ],
+            "forms": 11,
+            "buttons": 11,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo-center.php",
+            "title": "SEO-центр",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 587,
+            "bytes": 45475,
+            "json": [
+                "seo.json"
+            ],
+            "includes": [],
+            "ops": [
+                "key_del",
+                "key_save",
+                "pos_del",
+                "pos_save",
+                "scan"
+            ],
+            "forms": 5,
+            "buttons": 5,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/pgen.php",
+            "title": "Programmatic Center",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 607,
+            "bytes": 42118,
+            "json": [
+                "pgen-items.json"
+            ],
+            "includes": [
+                "/inc/seo-gsc.php"
+            ],
+            "ops": [
+                "batch_add",
+                "batch_check",
+                "batch_delete",
+                "batch_selftest",
+                "batch_unit",
+                "drop_drafts",
+                "generate",
+                "index_now",
+                "party_from_ready",
+                "priority",
+                "publish",
+                "qa",
+                "qa_drafts"
+            ],
+            "forms": 13,
+            "buttons": 17,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/index.php",
+            "title": "GSC-дашборд",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 378,
+            "bytes": 23126,
+            "json": [
+                "r.json"
+            ],
+            "includes": [],
+            "ops": [
+                "qw_generate",
+                "qw_status",
+                "qw_thresholds"
+            ],
+            "forms": 5,
+            "buttons": 8,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed.php",
+            "title": "Скорость",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 129,
+            "bytes": 7774,
+            "json": [
+                "r.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 2,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup.php",
+            "title": "Настройка GSC",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 183,
+            "bytes": 11848,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "delete_key",
+                "regen_token",
+                "select_site",
+                "test",
+                "upload_key"
+            ],
+            "forms": 5,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/wordstat.php",
+            "title": "Спрос (Вордстат)",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 323,
+            "bytes": 20115,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "delete_load",
+                "pgen_queue",
+                "pgen_queue_clear",
+                "upload"
+            ],
+            "forms": 5,
+            "buttons": 5,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/links.php",
+            "title": "Перелинковка",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 448,
+            "bytes": 35849,
+            "json": [
+                "links.json"
+            ],
+            "includes": [],
+            "ops": [
+                "scan"
+            ],
+            "forms": 3,
+            "buttons": 4,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/backlinks.php",
+            "title": "Бэклинки",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 402,
+            "bytes": 26685,
+            "json": [
+                "backlinks.json"
+            ],
+            "includes": [],
+            "ops": [
+                "add",
+                "delete",
+                "status",
+                "update"
+            ],
+            "forms": 5,
+            "buttons": 5,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/outreach.php",
+            "title": "Аутрич",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 383,
+            "bytes": 24392,
+            "json": [
+                "outreach.json"
+            ],
+            "includes": [],
+            "ops": [
+                "add",
+                "delete",
+                "move",
+                "update"
+            ],
+            "forms": 5,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/social.php",
+            "title": "Соцсети",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 696,
+            "bytes": 38261,
+            "json": [
+                "stats-history.json",
+                "telegram.json",
+                "tg-allowlist.json"
+            ],
+            "includes": [],
+            "ops": [
+                "add_channel",
+                "add_post",
+                "bot_allow_add",
+                "bot_allow_remove",
+                "del_post",
+                "delete_channel",
+                "manual_stats",
+                "refresh",
+                "save_token",
+                "update_channel"
+            ],
+            "forms": 11,
+            "buttons": 11,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/popular.php",
+            "title": "Популярное",
+            "group": "Продвижение",
+            "ready": true,
+            "exists": true,
+            "lines": 78,
+            "bytes": 4305,
+            "json": [
+                "popular.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 1,
+            "buttons": 1,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/backup.php",
+            "title": "Бэкапы",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 247,
+            "bytes": 16571,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 2,
+            "buttons": 2,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/publish.php",
+            "title": "Публикация",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 262,
+            "bytes": 16937,
+            "json": [
+                "changes.json",
+                "secrets.json"
+            ],
+            "includes": [
+                "/inc/cache-lib.php",
+                "/inc/deploy.php"
+            ],
+            "ops": [],
+            "forms": 5,
+            "buttons": 7,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/users.php",
+            "title": "Пользователи",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 386,
+            "bytes": 27100,
+            "json": [
+                "actions.json",
+                "users.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 7,
+            "buttons": 7,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/log.php",
+            "title": "Журнал",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 111,
+            "bytes": 6550,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 1,
+            "buttons": 1,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/settings.php",
+            "title": "Настройки",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 471,
+            "bytes": 37491,
+            "json": [
+                "secrets.json"
+            ],
+            "includes": [
+                "/inc/deploy.php",
+                "/inc/imap.php"
+            ],
+            "ops": [
+                "ftp_check",
+                "imap_check",
+                "metrika_check",
+                "render",
+                "save",
+                "save_ftp",
+                "save_imap",
+                "save_metrika"
+            ],
+            "forms": 6,
+            "buttons": 9,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/security.php",
+            "title": "Безопасность",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 432,
+            "bytes": 31051,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 7,
+            "buttons": 7,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/reminders.php",
+            "title": "Напоминания",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 282,
+            "bytes": 17312,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 6,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "contact.php",
+            "title": "Связаться",
+            "group": "Сервис",
+            "ready": false,
+            "exists": false
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/mail.php",
+            "title": "Почта",
+            "group": "Сервис",
+            "ready": true,
+            "exists": true,
+            "lines": 161,
+            "bytes": 12432,
+            "json": [
+                "secrets.json"
+            ],
+            "includes": [
+                "/inc/imap.php"
+            ],
+            "ops": [
+                "refresh"
+            ],
+            "forms": 2,
+            "buttons": 2,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        }
+    ],
+    "inc": [
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php",
+            "lines": 225,
+            "bytes": 15413,
+            "json": [
+                "add-tool.json",
+                "catalog.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 2,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php",
+            "lines": 767,
+            "bytes": 49062,
+            "json": [
+                "ads.json",
+                "tools.json"
+            ],
+            "includes": [
+                "/pages.php",
+                "/publish.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 5,
+            "writes": 3,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/article-import.php",
+            "lines": 307,
+            "bytes": 15886,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/article-template.php",
+            "lines": 745,
+            "bytes": 48644,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 1,
+            "buttons": 1,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/article-text.php",
+            "lines": 161,
+            "bytes": 7130,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/articles-queue.php",
+            "lines": 245,
+            "bytes": 10276,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/articles.php",
+            "lines": 499,
+            "bytes": 25297,
+            "json": [
+                "articles.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/auth.php",
+            "lines": 430,
+            "bytes": 22706,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 2,
+            "writes": 2,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/backlinks.php",
+            "lines": 310,
+            "bytes": 15989,
+            "json": [
+                "backlinks.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/backup.php",
+            "lines": 318,
+            "bytes": 17546,
+            "json": [
+                "secrets.json",
+                "users.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/banners.php",
+            "lines": 574,
+            "bytes": 28859,
+            "json": [
+                "banners.json"
+            ],
+            "includes": [
+                "/backup.php",
+                "/media.php",
+                "/pages.php",
+                "/publish.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 3,
+            "writes": 2,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/cache-lib.php",
+            "lines": 188,
+            "bytes": 10301,
+            "json": [
+                "imap-cache.json",
+                "links.json",
+                "mail-unread.json",
+                "metrika-cache.json",
+                "seo.json"
+            ],
+            "includes": [
+                "/backup.php",
+                "/deploy.php",
+                "/publish.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/catalog-lib.php",
+            "lines": 314,
+            "bytes": 15623,
+            "json": [
+                "catalog.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php",
+            "lines": 214,
+            "bytes": 13265,
+            "json": [
+                "actions.json",
+                "attempts.json",
+                "users.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 2,
+            "writes": 2,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/contact.php",
+            "lines": 196,
+            "bytes": 10596,
+            "json": [
+                "messages.json"
+            ],
+            "includes": [
+                "/settings.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/content.php",
+            "lines": 414,
+            "bytes": 22316,
+            "json": [],
+            "includes": [
+                "/config.php",
+                "/pages.php",
+                "/publish.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php",
+            "lines": 395,
+            "bytes": 19549,
+            "json": [
+                "changes.json",
+                "secrets.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 3,
+            "writes": 5,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/glossary-lib.php",
+            "lines": 624,
+            "bytes": 60642,
+            "json": [
+                "glossary.json"
+            ],
+            "includes": [
+                "/deploy.php",
+                "/publish.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/health.php",
+            "lines": 129,
+            "bytes": 6177,
+            "json": [
+                "links.json",
+                "seo.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php",
+            "lines": 440,
+            "bytes": 22022,
+            "json": [
+                "mail-unread.json",
+                "secrets.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 3,
+            "writes": 2,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/links.php",
+            "lines": 534,
+            "bytes": 29962,
+            "json": [
+                "links.json"
+            ],
+            "includes": [
+                "/pages.php",
+                "/seo.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/log-lib.php",
+            "lines": 90,
+            "bytes": 4197,
+            "json": [
+                "actions.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media-kit-lib.php",
+            "lines": 136,
+            "bytes": 6978,
+            "json": [
+                "media-kit.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media.php",
+            "lines": 499,
+            "bytes": 25259,
+            "json": [
+                "media.json"
+            ],
+            "includes": [
+                "/backup.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 2,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php",
+            "lines": 301,
+            "bytes": 16189,
+            "json": [
+                "meta-bulk-log.json",
+                "seo.json"
+            ],
+            "includes": [
+                "/seo.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 2,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php",
+            "lines": 330,
+            "bytes": 17096,
+            "json": [
+                "metrika-cache.json",
+                "secrets.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 3,
+            "writes": 3,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/outreach.php",
+            "lines": 345,
+            "bytes": 20122,
+            "json": [
+                "outreach.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pages.php",
+            "lines": 110,
+            "bytes": 5830,
+            "json": [],
+            "includes": [
+                "/backup.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php",
+            "lines": 1357,
+            "bytes": 82468,
+            "json": [
+                "pgen-clusters.json",
+                "pgen-items.json",
+                "pgen-parties.json",
+                "pgen-queue.json"
+            ],
+            "includes": [
+                "/article-template.php",
+                "/deploy.php",
+                "/pages.php",
+                "/publish.php",
+                "/reminders-lib.php",
+                "/seo.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 4,
+            "writes": 4,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/popular.php",
+            "lines": 125,
+            "bytes": 6879,
+            "json": [
+                "popular.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/publish.php",
+            "lines": 557,
+            "bytes": 32415,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reminders-lib.php",
+            "lines": 442,
+            "bytes": 33509,
+            "json": [
+                "reminders.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 3,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reviews-site.php",
+            "lines": 385,
+            "bytes": 22444,
+            "json": [],
+            "includes": [
+                "/article-template.php",
+                "/pages.php",
+                "/publish.php",
+                "/reviews.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reviews.php",
+            "lines": 321,
+            "bytes": 15633,
+            "json": [
+                "reviews.json"
+            ],
+            "includes": [
+                "/settings.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 2,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php",
+            "lines": 899,
+            "bytes": 55009,
+            "json": [
+                "logins.json",
+                "rename-plan.json"
+            ],
+            "includes": [
+                "/publish.php",
+                "/settings.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 2,
+            "admin": 1,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-batches.php",
+            "lines": 416,
+            "bytes": 23860,
+            "json": [],
+            "includes": [
+                "/seo-gsc.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-gsc.php",
+            "lines": 544,
+            "bytes": 27482,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-psi.php",
+            "lines": 172,
+            "bytes": 8633,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-quickwins.php",
+            "lines": 205,
+            "bytes": 9725,
+            "json": [],
+            "includes": [
+                "/seo-gsc.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo-yandex.php",
+            "lines": 255,
+            "bytes": 13166,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo.php",
+            "lines": 881,
+            "bytes": 51335,
+            "json": [
+                "seo.json"
+            ],
+            "includes": [
+                "/ads.php",
+                "/pages.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 5,
+            "writes": 2,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/settings.php",
+            "lines": 491,
+            "bytes": 27842,
+            "json": [
+                "settings.json"
+            ],
+            "includes": [
+                "/pages.php",
+                "/publish.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social-telegram.php",
+            "lines": 147,
+            "bytes": 7894,
+            "json": [
+                "telegram.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social-vk.php",
+            "lines": 43,
+            "bytes": 2382,
+            "json": [
+                "vk.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php",
+            "lines": 662,
+            "bytes": 31562,
+            "json": [
+                "channels.json",
+                "posts-log.json",
+                "stats-history.json",
+                "telegram.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 4,
+            "writes": 6,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/stats.php",
+            "lines": 250,
+            "bytes": 12529,
+            "json": [
+                "2026-09-18.json",
+                "YYYY-MM-DD.json",
+                "known.json",
+                "tools.json"
+            ],
+            "includes": [
+                "/pages.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php",
+            "lines": 768,
+            "bytes": 36292,
+            "json": [
+                "channels.json",
+                "posts-log.json",
+                "tg-allowlist.json",
+                "tg-reminders.json",
+                "tg-state.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 3,
+            "writes": 3,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ui.php",
+            "lines": 276,
+            "bytes": 21016,
+            "json": [],
+            "includes": [
+                "/deploy.php",
+                "/imap.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/wordstat.php",
+            "lines": 727,
+            "bytes": 38791,
+            "json": [
+                "pgen-queue.json"
+            ],
+            "includes": [
+                "/pages.php",
+                "/seo.php"
+            ],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 1,
+            "writes": 1,
+            "admin": 0,
+            "csrf": 0
+        }
+    ],
+    "seo": [
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/auto-publish.php",
+            "lines": 140,
+            "bytes": 5939,
+            "json": [
+                "articles.json",
+                "manifest.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-gsc.php",
+            "lines": 26,
+            "bytes": 1044,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-pgen.php",
+            "lines": 33,
+            "bytes": 1484,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-psi.php",
+            "lines": 21,
+            "bytes": 711,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-social-stats.php",
+            "lines": 36,
+            "bytes": 1842,
+            "json": [
+                "channels.json",
+                "stats-history.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-tg-bot.php",
+            "lines": 47,
+            "bytes": 2486,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-yandex.php",
+            "lines": 31,
+            "bytes": 1336,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/index.php",
+            "lines": 378,
+            "bytes": 23126,
+            "json": [
+                "r.json"
+            ],
+            "includes": [],
+            "ops": [
+                "qw_generate",
+                "qw_status",
+                "qw_thresholds"
+            ],
+            "forms": 5,
+            "buttons": 8,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup-yandex.php",
+            "lines": 103,
+            "bytes": 5556,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "disconnect",
+                "regen_token",
+                "save_client"
+            ],
+            "forms": 4,
+            "buttons": 4,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup.php",
+            "lines": 183,
+            "bytes": 11848,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "delete_key",
+                "regen_token",
+                "select_site",
+                "test",
+                "upload_key"
+            ],
+            "forms": 5,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed-setup.php",
+            "lines": 127,
+            "bytes": 6877,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "add_page",
+                "delete_page",
+                "regen_token",
+                "save_key",
+                "toggle"
+            ],
+            "forms": 6,
+            "buttons": 6,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed.php",
+            "lines": 129,
+            "bytes": 7774,
+            "json": [
+                "r.json"
+            ],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 2,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/wordstat.php",
+            "lines": 323,
+            "bytes": 20115,
+            "json": [],
+            "includes": [],
+            "ops": [
+                "delete_load",
+                "pgen_queue",
+                "pgen_queue_clear",
+                "upload"
+            ],
+            "forms": 5,
+            "buttons": 5,
+            "reads": 0,
+            "writes": 0,
+            "admin": 1,
+            "csrf": 1
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/yandex-callback.php",
+            "lines": 61,
+            "bytes": 2476,
+            "json": [],
+            "includes": [],
+            "ops": [],
+            "forms": 0,
+            "buttons": 0,
+            "reads": 0,
+            "writes": 0,
+            "admin": 0,
+            "csrf": 0
+        }
+    ],
+    "json_map": {
+        "actions.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/dashboard.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/log-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php"
+            ]
+        },
+        "ads.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/dashboard.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php"
+            ]
+        },
+        "articles.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/dashboard.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/articles.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/articles.php"
+            ]
+        },
+        "banners.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/dashboard.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/banners.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/banners.php"
+            ]
+        },
+        "seo.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/seo.php"
+            ]
+        },
+        "catalog.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/catalog-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/catalog-lib.php"
+            ]
+        },
+        "reviews.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reviews.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reviews.php"
+            ]
+        },
+        "pgen-items.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php"
+            ]
+        },
+        "r.json": {
+            "read_by": [],
+            "write_by": []
+        },
+        "links.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/links.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/links.php"
+            ]
+        },
+        "backlinks.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/backlinks.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/backlinks.php"
+            ]
+        },
+        "outreach.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/outreach.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/outreach.php"
+            ]
+        },
+        "stats-history.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php"
+            ]
+        },
+        "telegram.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php"
+            ]
+        },
+        "tg-allowlist.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ]
+        },
+        "popular.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/popular.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/popular.php"
+            ]
+        },
+        "changes.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php"
+            ]
+        },
+        "secrets.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/deploy.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php"
+            ]
+        },
+        "users.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php"
+            ]
+        },
+        "add-tool.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/add-tool-lib.php"
+            ]
+        },
+        "tools.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/ads.php"
+            ]
+        },
+        "imap-cache.json": {
+            "read_by": [],
+            "write_by": []
+        },
+        "mail-unread.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/imap.php"
+            ]
+        },
+        "metrika-cache.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/metrika.php"
+            ]
+        },
+        "attempts.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/config.php"
+            ]
+        },
+        "messages.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/contact.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/contact.php"
+            ]
+        },
+        "glossary.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/glossary-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/glossary-lib.php"
+            ]
+        },
+        "media-kit.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media-kit-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media-kit-lib.php"
+            ]
+        },
+        "media.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/media.php"
+            ]
+        },
+        "meta-bulk-log.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/meta.php"
+            ]
+        },
+        "pgen-clusters.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php"
+            ]
+        },
+        "pgen-parties.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php"
+            ]
+        },
+        "pgen-queue.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/wordstat.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/pgen.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/wordstat.php"
+            ]
+        },
+        "reminders.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reminders-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/reminders-lib.php"
+            ]
+        },
+        "logins.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php"
+            ]
+        },
+        "rename-plan.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/security-lib.php"
+            ]
+        },
+        "settings.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/settings.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/settings.php"
+            ]
+        },
+        "vk.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social-vk.php"
+            ],
+            "write_by": []
+        },
+        "channels.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ]
+        },
+        "posts-log.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/social.php",
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ]
+        },
+        "2026-09-18.json": {
+            "read_by": [],
+            "write_by": []
+        },
+        "YYYY-MM-DD.json": {
+            "read_by": [],
+            "write_by": []
+        },
+        "known.json": {
+            "read_by": [],
+            "write_by": []
+        },
+        "tg-reminders.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ]
+        },
+        "tg-state.json": {
+            "read_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ],
+            "write_by": [
+                "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/inc/tg-bot.php"
+            ]
+        },
+        "manifest.json": {
+            "read_by": [],
+            "write_by": []
+        }
+    },
+    "cron_files": [
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/auto-publish.php",
+            "bytes": 5939
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-gsc.php",
+            "bytes": 1044
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-pgen.php",
+            "bytes": 1484
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-psi.php",
+            "bytes": 711
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-social-stats.php",
+            "bytes": 1842
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-tg-bot.php",
+            "bytes": 2486
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/cron-yandex.php",
+            "bytes": 1336
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/index.php",
+            "bytes": 23126
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup-yandex.php",
+            "bytes": 5556
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/setup.php",
+            "bytes": 11848
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed-setup.php",
+            "bytes": 6877
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/speed.php",
+            "bytes": 7774
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/wordstat.php",
+            "bytes": 20115
+        },
+        {
+            "file": "C:/Users/krs3d/.cline/data/workspaces/chat/calc_docs/admin-panel-x7k2/seo/yandex-callback.php",
+            "bytes": 2476
+        },
+        {
+            "file": "api/contact.php",
+            "bytes": 4119
+        },
+        {
+            "file": "api/reviews.php",
+            "bytes": 4049
+        },
+        {
+            "file": "api/social.php",
+            "bytes": 4521
+        },
+        {
+            "file": "api/stats.php",
+            "bytes": 25152
+        }
+    ],
+    "root_files": [
+        {
+            "file": "404.html",
+            "bytes": 26805
+        },
+        {
+            "file": "626c0e04e4d89be55103d4e4cd3d19f0.txt",
+            "bytes": 32
+        },
+        {
+            "file": "ADMIN-MARKERS.md",
+            "bytes": 14566
+        },
+        {
+            "file": "AUDIT.md",
+            "bytes": 39180
+        },
+        {
+            "file": "CONTENT-PLAN.md",
+            "bytes": 60456
+        },
+        {
+            "file": "CONTENT-REPORT.md",
+            "bytes": 45146
+        },
+        {
+            "file": "CalcDoc_ТЗ_для_нейросети.md",
+            "bytes": 80449
+        },
+        {
+            "file": "CalcDoc_ТЗ_исправление_проблем.md",
+            "bytes": 41390
+        },
+        {
+            "file": "CalcDoc_ТЗ_сниппеты_и_разметка.docx",
+            "bytes": 46571
+        },
+        {
+            "file": "CalcDoc_промпт_для_нейросети.txt",
+            "bytes": 5704
+        },
+        {
+            "file": "CalcDoc_тексты_исправлений.md",
+            "bytes": 24139
+        },
+        {
+            "file": "FAQ-Пул4-вопросы.txt",
+            "bytes": 2163
+        },
+        {
+            "file": "HANDOFF.md",
+            "bytes": 23426
+        },
+        {
+            "file": "MASTER-FINAL.md",
+            "bytes": 36383
+        },
+        {
+            "file": "PROGRESS.md",
+            "bytes": 1264322
+        },
+        {
+            "file": "PROMPT-ADMIN-SECURITY.md",
+            "bytes": 19113
+        },
+        {
+            "file": "PROMPT-ADMIN-V4.md",
+            "bytes": 23271
+        },
+        {
+            "file": "PROMPT-AUTO-CALCS.md",
+            "bytes": 31900
+        },
+        {
+            "file": "PROMPT-FIX-SITEMAP-XML.md",
+            "bytes": 3701
+        },
+        {
+            "file": "PROMPT-GENERATORS-SCENARIOS.md",
+            "bytes": 58199
+        },
+        {
+            "file": "PROMPT-MAX-SHARE.md",
+            "bytes": 9906
+        },
+        {
+            "file": "PROMPT-PANEL-DEVELOPMENT.md",
+            "bytes": 11544
+        },
+        {
+            "file": "PROMPT-PROFILE-MAIN-PAGE.md",
+            "bytes": 13307
+        },
+        {
+            "file": "README.md",
+            "bytes": 7200
+        },
+        {
+            "file": "REFERENCE-TARIFY-2026.md",
+            "bytes": 9983
+        },
+        {
+            "file": "SEO-ОПИСАНИЯ-СТРАНИЦ.md",
+            "bytes": 5923
+        },
+        {
+            "file": "SEO-ЯДРА-СТРАНИЦ.md",
+            "bytes": 31540
+        },
+        {
+            "file": "_headers",
+            "bytes": 1664
+        },
+        {
+            "file": "_redirects",
+            "bytes": 522
+        },
+        {
+            "file": "ads.css",
+            "bytes": 2319
+        },
+        {
+            "file": "apple-touch-icon.png",
+            "bytes": 7151
+        },
+        {
+            "file": "bundle.css",
+            "bytes": 61036
+        },
+        {
+            "file": "cacert.pem",
+            "bytes": 229042
+        },
+        {
+            "file": "calc-doc-seo-3a1889bed24b.json",
+            "bytes": 2354
+        },
+        {
+            "file": "clinerules",
+            "bytes": 2887
+        },
+        {
+            "file": "counts.php",
+            "bytes": 2799
+        },
+        {
+            "file": "cx-articles.php",
+            "bytes": 84341
+        },
+        {
+            "file": "cx-content.php",
+            "bytes": 15533
+        },
+        {
+            "file": "cx-inc__article-template.php",
+            "bytes": 44270
+        },
+        {
+            "file": "cx-inc__articles.php",
+            "bytes": 22646
+        },
+        {
+            "file": "cx-inc__publish.php",
+            "bytes": 23493
+        },
+        {
+            "file": "favicon-16x16.png",
+            "bytes": 456
+        },
+        {
+            "file": "favicon-32x32.png",
+            "bytes": 841
+        },
+        {
+            "file": "favicon.ico",
+            "bytes": 3596
+        },
+        {
+            "file": "games.css",
+            "bytes": 4889
+        },
+        {
+            "file": "google4975606b16bf6ff1.html",
+            "bytes": 54
+        },
+        {
+            "file": "header.css",
+            "bytes": 22040
+        },
+        {
+            "file": "home.css",
+            "bytes": 35916
+        },
+        {
+            "file": "index.html",
+            "bytes": 118651
+        },
+        {
+            "file": "manifest.webmanifest",
+            "bytes": 988
+        },
+        {
+            "file": "offline.html",
+            "bytes": 17345
+        },
+        {
+            "file": "og-cover.png",
+            "bytes": 387747
+        },
+        {
+            "file": "og-glossary.png",
+            "bytes": 161105
+        },
+        {
+            "file": "og-glossary_calc_doc.webp",
+            "bytes": 26100
+        },
+        {
+            "file": "popular.json",
+            "bytes": 314
+        },
+        {
+            "file": "print.css",
+            "bytes": 7495
+        },
+        {
+            "file": "robots-production.txt",
+            "bytes": 971
+        },
+        {
+            "file": "robots.txt",
+            "bytes": 1585
+        },
+        {
+            "file": "rss.xml",
+            "bytes": 11395
+        },
+        {
+            "file": "search.html",
+            "bytes": 28355
+        },
+        {
+            "file": "seo-article.css",
+            "bytes": 4440
+        },
+        {
+            "file": "service-worker.js",
+            "bytes": 6883
+        },
+        {
+            "file": "sitemap-units.xml",
+            "bytes": 2487
+        },
+        {
+            "file": "sitemap.xml",
+            "bytes": 19748
+        },
+        {
+            "file": "social-widget.css",
+            "bytes": 6566
+        },
+        {
+            "file": "styles.css",
+            "bytes": 30006
+        },
+        {
+            "file": "uw-articles.php",
+            "bytes": 84119
+        },
+        {
+            "file": "ux2-articles.php",
+            "bytes": 43800
+        },
+        {
+            "file": "ux2-inc__ui.php",
+            "bytes": 19051
+        },
+        {
+            "file": "ux2b-articles.php",
+            "bytes": 78229
+        },
+        {
+            "file": "wordstat-seeds.md",
+            "bytes": 10225
+        },
+        {
+            "file": "yandex_3b32a6793b16fb8b.html",
+            "bytes": 142
+        },
+        {
+            "file": "ЗАПРОС-ХОСТИНГУ-HTTP2.md",
+            "bytes": 4508
+        },
+        {
+            "file": "ИНСТРУКЦИЯ-ПУБЛИКАЦИЯ.md",
+            "bytes": 7144
+        },
+        {
+            "file": "ОПИСАНИЕ-РАЗДЕЛА-СТАТЬИ.md",
+            "bytes": 25927
+        },
+        {
+            "file": "ОТКРЫТИЕ-16.md",
+            "bytes": 21035
+        },
+        {
+            "file": "ОТЧЁТ-15.md",
+            "bytes": 42350
+        },
+        {
+            "file": "ОТЧЁТ-16.md",
+            "bytes": 26463
+        },
+        {
+            "file": "ОТЧЁТ-17-seo-etap1.md",
+            "bytes": 19695
+        },
+        {
+            "file": "ОТЧЁТ-18-seo-etap2.md",
+            "bytes": 19241
+        },
+        {
+            "file": "ОТЧЁТ-19-seo.md",
+            "bytes": 9316
+        },
+        {
+            "file": "ОТЧЁТ-20-сайт-открыт.md",
+            "bytes": 7340
+        },
+        {
+            "file": "ОТЧЁТ-21-контрольные-замеры.md",
+            "bytes": 6123
+        },
+        {
+            "file": "ОТЧЁТ-22-https-редирект.md",
+            "bytes": 7891
+        },
+        {
+            "file": "ОТЧЁТ-23-rsya-этап-R1-аудит.md",
+            "bytes": 20402
+        },
+        {
+            "file": "ОТЧЁТ-24-rsya-R2-пункты-4-и-5.md",
+            "bytes": 11017
+        },
+        {
+            "file": "ОТЧЁТ-25-метки-целей-и-H2.md",
+            "bytes": 8654
+        },
+        {
+            "file": "ОТЧЁТ-26-цели-ждём-токен.md",
+            "bytes": 6875
+        },
+        {
+            "file": "ОТЧЁТ-27-цели-созданы.md",
+            "bytes": 4650
+        },
+        {
+            "file": "ОТЧЁТ-28-rsya-R4-черновики-статей.md",
+            "bytes": 7834
+        },
+        {
+            "file": "ОТЧЁТ-29-P1.1-аудит-панели.md",
+            "bytes": 6897
+        },
+        {
+            "file": "ОТЧЁТ-30-P1-готовность-панели.md",
+            "bytes": 8921
+        },
+        {
+            "file": "ОТЧЁТ-31-P2.1-библиотека-заливки.md",
+            "bytes": 7052
+        },
+        {
+            "file": "ОТЧЁТ-32-P2.2-кнопка-публикации.md",
+            "bytes": 6180
+        },
+        {
+            "file": "ОТЧЁТ-33-P2.3-FTP-форма.md",
+            "bytes": 5634
+        },
+        {
+            "file": "ОТЧЁТ-34-P2.4-тест-публикации-и-отката.md",
+            "bytes": 4022
+        },
+        {
+            "file": "ОТЧЁТ-35-P3.1-3.2-аналитика-метрика-и-счётчик.md",
+            "bytes": 7478
+        },
+        {
+            "file": "ОТЧЁТ-36-P3.3-3.4-недельный-отчёт-и-CSV.md",
+            "bytes": 5968
+        },
+        {
+            "file": "ОТЧЁТ-37-P4-редактор-меты.md",
+            "bytes": 7537
+        },
+        {
+            "file": "ОТЧЁТ-38-P5-массовая-правка-меты.md",
+            "bytes": 5965
+        },
+        {
+            "file": "ОТЧЁТ-39-P6-счётчик-писем.md",
+            "bytes": 8714
+        },
+        {
+            "file": "ОТЧЁТ-40-P7-финал.md",
+            "bytes": 20505
+        },
+        {
+            "file": "ОТЧЁТ-41-F-надстройка-безопасности.md",
+            "bytes": 8331
+        },
+        {
+            "file": "ОТЧЁТ-42-шаг-0.3-маркеры.md",
+            "bytes": 9504
+        },
+        {
+            "file": "ОТЧЁТ-43-ипотека-карточка-крошки-тест.md",
+            "bytes": 9248
+        },
+        {
+            "file": "ОТЧЁТ-44-раздел-панели-Текст-страниц.md",
+            "bytes": 8765
+        },
+        {
+            "file": "ОТЧЁТ-45-удобство-панели.md",
+            "bytes": 8384
+        },
+        {
+            "file": "ОТЧЁТ-46-удобство-панели-2.md",
+            "bytes": 7409
+        },
+        {
+            "file": "ОТЧЁТ-47-картинки-в-редакторе.md",
+            "bytes": 7237
+        },
+        {
+            "file": "ОТЧЁТ-48-подпись-обложка-заливка.md",
+            "bytes": 6041
+        },
+        {
+            "file": "ОТЧЁТ-49-панель-настройки-медиакит.md",
+            "bytes": 5107
+        },
+        {
+            "file": "ОТЧЁТ-50-оглавление-ctrl-s-автосохранение-og.md",
+            "bytes": 5538
+        },
+        {
+            "file": "ОТЧЁТ-51-проверка-сайта.md",
+            "bytes": 6418
+        },
+        {
+            "file": "ОТЧЁТ-52-глоссарий.md",
+            "bytes": 7857
+        },
+        {
+            "file": "ОТЧЁТ-53-третья-кнопка-мобильной-шапки.md",
+            "bytes": 6916
+        },
+        {
+            "file": "ОТЧЁТ-54-шапка-промежутки-цвет-кнопка-на-пк.md",
+            "bytes": 7608
+        },
+        {
+            "file": "ОТЧЁТ-55-кнопка-скачать-стекло-и-фиолетовая-стрелка.md",
+            "bytes": 5174
+        },
+        {
+            "file": "ОТЧЁТ-56-кнопка-кэша.md",
+            "bytes": 7353
+        },
+        {
+            "file": "ОТЧЁТ-57-выпадающие-списки-в-панели.md",
+            "bytes": 6099
+        },
+        {
+            "file": "ОТЧЁТ-58-поиск-в-мобильном-меню.md",
+            "bytes": 4622
+        },
+        {
+            "file": "ОТЧЁТ-59-счётчик-посетителей.md",
+            "bytes": 6646
+        },
+        {
+            "file": "ОТЧЁТ-60-токен-метрики.md",
+            "bytes": 7034
+        },
+        {
+            "file": "ОТЧЁТ-61-код-метрики-приложение-не-найдено.md",
+            "bytes": 5935
+        },
+        {
+            "file": "ОТЧЁТ-62-новое-приложение-метрики.md",
+            "bytes": 3902
+        },
+        {
+            "file": "ОТЧЁТ-63-токен-метрики-работает.md",
+            "bytes": 5602
+        },
+        {
+            "file": "ОТЧЁТ-64-глоссарий-подвал-и-термины.md",
+            "bytes": 7290
+        },
+        {
+            "file": "ОТЧЁТ-65-подтверждение-google.md",
+            "bytes": 3872
+        },
+        {
+            "file": "ОТЧЁТ-66-цели-метрики.md",
+            "bytes": 6912
+        },
+        {
+            "file": "ОТЧЁТ-67-robots.txt.md",
+            "bytes": 4502
+        },
+        {
+            "file": "ОТЧЁТ-68-обложки-карточек-блога.md",
+            "bytes": 11052
+        },
+        {
+            "file": "ОТЧЁТ-69-кнопка-карточки-блога.md",
+            "bytes": 5243
+        },
+        {
+            "file": "ПАНЕЛЬ-ПО-РАЗДЕЛАМ.md",
+            "bytes": 41635
+        },
+        {
+            "file": "ПЕРЕНОС-14.md",
+            "bytes": 4441
+        },
+        {
+            "file": "ПЛАН_ПРОДВИЖЕНИЯ.md",
+            "bytes": 13885
+        },
+        {
+            "file": "ЧЕК-ЛИСТ-ВЕБМАСТЕР.md",
+            "bytes": 10120
+        },
+        {
+            "file": "ЧЕК-ЛИСТ-ПАНЕЛЬ-ВЛАДЕЛЬЦУ.md",
+            "bytes": 21451
+        },
+        {
+            "file": "ШРИФТЫ.md",
+            "bytes": 1601
+        }
+    ]
+}

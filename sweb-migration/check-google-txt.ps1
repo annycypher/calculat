@@ -1,4 +1,4 @@
-<#
+﻿<#
   check-google-txt.ps1 — проверка TXT-записи подтверждения Google для домена calc-doc.ru.
 
   Зачем: «Домен» в Search Console подтверждается TXT-записью вида

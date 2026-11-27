@@ -9,13 +9,13 @@
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!--EDIT:title--><title>Инженерные калькуляторы онлайн | CalcDoc</title><!--/EDIT:title-->
-  <!--EDIT:description--><meta name="description" content="Инженерные калькуляторы онлайн: объём системы отопления, гидрострелка, тепловентилятор. Расчёты для дома и цеха с формулами — бесплатно, без регистрации." /><!--/EDIT:description-->
+  <!--EDIT:title--><title>Инженерные калькуляторы — отопление, гидрострелка, тепло</title><!--/EDIT:title-->
+  <!--EDIT:description--><meta name="description" content="Расчёты для дома и цеха: объём системы отопления, гидрострелка, тепловентилятор. Формулы, таблицы и примеры — считайте с проверкой, бесплатно." /><!--/EDIT:description-->
   <link rel="canonical" href="https://calc-doc.ru/calculators/engineering/" />
   <meta name="robots" content="index, follow" />
   <!--EDIT:og-->
-  <meta property="og:title" content="Инженерные расчёты — CalcDoc" />
-  <meta property="og:description" content="Объём системы отопления, гидрострелка и теплообменник, тепловентилятор «Вулкан»: расчёт в браузере." />
+  <meta property="og:title" content="Инженерные калькуляторы — отопление, гидрострелка, тепло" />
+  <meta property="og:description" content="Расчёты для дома и цеха: объём системы отопления, гидрострелка, тепловентилятор. Формулы, таблицы и примеры — считайте с проверкой, бесплатно." />
 <!--/EDIT:og-->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CalcDoc" />
@@ -83,7 +83,7 @@ html.calcdoc-consent .cookie-banner{display:none!important}
 .act-btn svg { width: 20px; height: 20px; }
 @media (max-width: 640px){.action-bar { flex-direction: row; right: 12px; bottom: 12px; }}
 header.app-header { --htxt: #f1eef9; --hmut: #9a92b0; --hvio: #a78bfa; --hline: rgba(255, 255, 255, .11); --hline-2: rgba(255, 255, 255, .22); --hglass: rgba(255, 255, 255, .05); --hglass-2: rgba(255, 255, 255, .08); position: sticky; top: 0px; z-index: 50; background: rgba(11, 9, 19, 0.72); backdrop-filter: blur(16px); border-bottom: 1px solid var(--hline); color: var(--htxt); transition: background 0.3s, border-color 0.3s; }
-header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1180px; margin: 0px auto; padding: 0px 24px; height: 76px; }
+header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1120px; margin: 0px auto; padding: 0px 24px; height: 76px; }
 header.app-header .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--htxt); }
 header.app-header .logo-mark { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(139, 92, 246, 0.16); border: 1px solid rgba(167, 139, 250, 0.35); color: var(--hvio); }
 header.app-header .logo-mark svg { display: block; width: 20px; height: 20px; }
@@ -110,7 +110,7 @@ header.app-header .search-input { width: 150px; padding: 7px 12px 7px 30px; bord
 header.app-header .head-cta #installBtn svg, header.app-header .header-actions #installBtn svg { display: block; width: 20px; height: 20px; }
 :root[data-theme="light"] header.app-header .head-cta #installBtn, :root[data-theme="light"] header.app-header .header-actions #installBtn { background: var(--hglass); border-color: var(--hline); color: var(--hvio); }
 </style>
-<link rel="stylesheet" href="/bundle.css?v=62" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=62" /></noscript>
+<link rel="stylesheet" href="/bundle.css?v=65" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=65" /></noscript>
   <meta name="theme-color" content="#6d5dfc" />
   <script type="application/ld+json">
   {
@@ -140,10 +140,14 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     "mainEntity": [
       { "@type": "Question", "name": "Зачем считать объём системы отопления до покупки?", "acceptedAnswer": { "@type": "Answer", "text": "От объёма теплоносителя зависят мощность котла, объём расширительного бака и количество воды для заполнения системы. Ошибка в расчёте оборачивается частым включением котла, шумом в трубах и перерасходом топлива." } },
       { "@type": "Question", "name": "Что даёт расчёт гидрострелки и теплообменника?", "acceptedAnswer": { "@type": "Answer", "text": "Гидрострелка развязывает контуры: котловой и отопительный перестают мешать друг другу по расходу и температуре. Калькулятор подбирает её диаметр по мощности и разнице температур, а для теплообменника считает число пластин по тепловой нагрузке." } },
-      { "@type": "Question", "name": "Почему для тепловентилятора нужен расчёт электрики?", "acceptedAnswer": { "@type": "Answer", "text": "Мощность задаёт ток: например, 60 кВт — это около 91 А, отсюда сечение кабеля (25 мм²) и номинал автомата (100 А). Без расчёта линия перегревается, а автомат срабатывает на пуске." } }
+      { "@type": "Question", "name": "Почему для тепловентилятора нужен расчёт электрики?", "acceptedAnswer": { "@type": "Answer", "text": "Мощность задаёт ток: например, 60 кВт — это около 91 А, отсюда сечение кабеля (25 мм²) и номинал автомата (100 А). Без расчёта линия перегревается, а автомат срабатывает на пуске." } },
+      { "@type": "Question", "name": "гидрострелка расчёт онлайн", "acceptedAnswer": { "@type": "Answer", "text": "Гидрострелка расчёт онлайн — подбор диаметра и параметров гидравлического разделителя по расходу теплоносителя и мощности. Разделитель выравнивает давление между котловым и отопительным контурами, поэтому его размер подбирают по скорости потока в пределах 0,1–0,5 м/с. Сделать это по вашим данным можно через инженерные калькуляторы." } },
+      { "@type": "Question", "name": "циркуляционный насос как подобрать", "acceptedAnswer": { "@type": "Answer", "text": "Циркуляционный насос подбирают по напору и расходу, которые покрывают теплопотери дома. Сначала считают потребный расход теплоносителя, затем гидравлическое сопротивление контура, и по этим двум величинам выбирают насос с подходящей напорной характеристикой. Сделать это по вашим данным можно через инженерные калькуляторы." } },
+      { "@type": "Question", "name": "расчёт мощности котла по площади", "acceptedAnswer": { "@type": "Answer", "text": "Мощность котла по площади считают примерно как 1 кВт на 10 м² отапливаемой площади, добавляя запас на климат, высоту потолков и теплопотери. Для точного подбора учитывают материал стен, окна, назначение здания и горячее водоснабжение. Сделать это по вашим данным можно через инженерные калькуляторы." } },
+      { "@type": "Question", "name": "сколько незамерзайки нужно в систему отопления", "acceptedAnswer": { "@type": "Answer", "text": "Объём незамерзайки в системе отопления зависит от объёма контура — котла, труб и радиаторов — и выбранной концентрации. Производители указывают долю концентрата в растворе, а заливать его нужно с небольшим запасом на расширение при нагреве. Сделать это по вашим данным можно через инженерные калькуляторы." } }
     ]
   }
-</script>
+  </script>
   <!-- Yandex.Metrika counter -->
   <script type="text/javascript">
       (function(m,e,t,r,i,k,a){
@@ -157,6 +161,17 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/112558731" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
+<!--SETTINGS:metrika-->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+ym(112558731, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112558731" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!--/SETTINGS:metrika-->
 </head>
 <body>
   <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
@@ -184,8 +199,8 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-link" href="/generators/">Генераторы</a>
-          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Генераторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
           <div class="nav-panel" id="navFiles">
             <a href="/generators/auto/">Автомобильные</a>
             <a href="/generators/auto/raspiska/">Расписка</a>
@@ -195,7 +210,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
             <a href="/generators/power-of-attorney/">Доверенность</a>
             <a href="/generators/report/">Отчёт</a>
             <a href="/generators/resume/">Резюме</a>
-            <a class="nav-all" href="/generators/">Все генераторы</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
           </div>
         </div>
         <div class="nav-item">
@@ -282,7 +297,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
         <span class="eyebrow">Инженерные расчёты</span>
         <h2>Инженерные расчёты: что считать до покупки</h2>
         <p>Инженерные расчёты — часть проекта: рядом <a href="/">главная страница CalcDoc со всеми инструментами</a>.</p>
-        <!--EDIT:updated--><p class="tool-meta">Обновлено: 21 сентября 2026</p><!--/EDIT:updated-->
+        <!--EDIT:updated--><p class="tool-meta">Обновлено: 27 октября 2026</p><!--/EDIT:updated-->
         <p>Инженерная часть дома — отопление, гидравлика, электрика — стоит дорого, а ошибки в ней видны не сразу: их показывает первый мороз, шум в трубах или сработавший автомат. Здесь собраны расчёты, которые делают <strong>до</strong> покупки оборудования, чтобы не переплатить за лишнюю мощность и не остаться с недогретым домом.</p>
         <p><strong>Объём системы отопления.</strong> Первый расчёт отвечает на вопрос, который обычно выясняется уже после монтажа: сколько теплоносителя в системе. Считаются секции радиаторов, объём труб по диаметрам и длинам, вода в котле и в трубах тёплого пола. Итог — литры в системе, объём расширительного бака с запасом и количество воды для первого заполнения: с этой цифрой понятно, сколько покупать антифриза и чем заполнять контур.</p>
         <p><strong>Гидрострелка и теплообменник.</strong> Второй инструмент про гидравлику: когда в системе несколько контуров со своими насосами, они начинают мешать друг другу — расход в одном падает, температура «плывёт». Гидрострелка развязывает котловой и отопительный контуры; калькулятор подбирает её диаметр по мощности, разнице температур и расходу и переводит результат в реальные типоразмеры. Второй режим — подбор пластинчатого теплообменника: по тепловой нагрузке и температурам считается требуемая поверхность и число пластин.</p>
@@ -311,6 +326,22 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           <summary>Почему для тепловентилятора нужен расчёт электрики?</summary>
           <div class="seo-faq-b"><p>Мощность задаёт ток: например, 60 кВт — это около 91 А, отсюда сечение кабеля (25 мм²) и номинал автомата (100 А). Без расчёта линия перегревается, а автомат срабатывает на пуске.</p></div>
         </details>
+<details class="seo-faq">
+<summary>гидрострелка расчёт онлайн</summary>
+<div class="seo-faq-b"><p>Гидрострелка расчёт онлайн — подбор диаметра и параметров гидравлического разделителя по расходу теплоносителя и мощности. Разделитель выравнивает давление между котловым и отопительным контурами, поэтому его размер подбирают по скорости потока в пределах 0,1–0,5 м/с. Сделать это по вашим данным можно через <a href="/calculators/engineering/">инженерные калькуляторы</a>.</p></div>
+</details>
+<details class="seo-faq">
+<summary>циркуляционный насос как подобрать</summary>
+<div class="seo-faq-b"><p>Циркуляционный насос подбирают по напору и расходу, которые покрывают теплопотери дома. Сначала считают потребный расход теплоносителя, затем гидравлическое сопротивление контура, и по этим двум величинам выбирают насос с подходящей напорной характеристикой. Сделать это по вашим данным можно через <a href="/calculators/engineering/">инженерные калькуляторы</a>.</p></div>
+</details>
+<details class="seo-faq">
+<summary>расчёт мощности котла по площади</summary>
+<div class="seo-faq-b"><p>Мощность котла по площади считают примерно как 1 кВт на 10 м² отапливаемой площади, добавляя запас на климат, высоту потолков и теплопотери. Для точного подбора учитывают материал стен, окна, назначение здания и горячее водоснабжение. Сделать это по вашим данным можно через <a href="/calculators/engineering/">инженерные калькуляторы</a>.</p></div>
+</details>
+<details class="seo-faq">
+<summary>сколько незамерзайки нужно в систему отопления</summary>
+<div class="seo-faq-b"><p>Объём незамерзайки в системе отопления зависит от объёма контура — котла, труб и радиаторов — и выбранной концентрации. Производители указывают долю концентрата в растворе, а заливать его нужно с небольшим запасом на расширение при нагреве. Сделать это по вашим данным можно через <a href="/calculators/engineering/">инженерные калькуляторы</a>.</p></div>
+</details>
 <!--/EDIT:faq-->
         <span class="eyebrow">Смотрите также</span>
         <div class="seo-links">
@@ -326,8 +357,45 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <!--SLOT:banner-footer-->
     <!--/SLOT:banner-footer-->
           <!--SLOT:reviews-->
+          <section class="reviews-block" id="reviews" data-count="4" data-total="5" data-average="4.8" data-rated="5" style="max-width:1120px;margin:28px auto 10px;padding:18px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)">
+  <h2 style="margin:0 0 6px;font-size:20px">Отзывы пользователей</h2>
+  <p class="reviews-avg" style="margin:0 0 14px;font-size:14px;color:var(--text-muted)">Средняя оценка <strong style="color:var(--text)">4,8 из 5</strong> — по 5 отзывам. Считаем только отзывы с оценкой.</p>
+  <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+    <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+      <strong style="font-size:15px;color:var(--text)">Надежда</strong>
+      <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+      <span class="review-date" style="margin-left:auto">28 сентября 2026</span>
+    </p>
+    <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Очень удобно с расчётами, понравилось!</p>
+  </article>
+  <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+    <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+      <strong style="font-size:15px;color:var(--text)">Мария</strong>
+      <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+      <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+    </p>
+    <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Приятный внешний вид, удобный и понятный функционал. Мне понравилось</p>
+  </article>
+  <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+    <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+      <strong style="font-size:15px;color:var(--text)">Анна</strong>
+      <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+      <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+    </p>
+    <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Супер! Отличный инструмент. Буду пользоваться</p>
+  </article>
+  <article class="review" data-rating="4" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+    <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+      <strong style="font-size:15px;color:var(--text)">samson</strong>
+      <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 4 из 5">★★★★☆</span>
+      <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+    </p>
+    <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">норм, еще надо калкалятор по облигациям!</p>
+  </article>
+  <p class="reviews-more" style="margin:12px 0 0;font-size:14px">Показаны 4 свежих из 5 — <a href="/reviews/">читайте все отзывы</a> · <a href="#reviews-form">оставить отзыв</a></p>
+</section>
           <!--/SLOT:reviews-->
-      <section class="reviews" id="reviews-form" data-page="/calculators/engineering/" style="max-width:760px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
+      <section class="reviews" id="reviews-form" data-page="/calculators/engineering/" style="max-width:1120px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
         <h2 style="margin:0 0 6px;font-size:20px">Оставить отзыв</h2>
         <p style="margin:0 0 14px;font-size:14px;color:#a9a4bb">Почту не спрашиваем: нужны только имя, текст и, если хотите, оценка. Отзыв появляется на сайте после проверки.</p>
         <form method="post" action="/api/reviews.php" data-reviews-form>
@@ -365,7 +433,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <div class="container footer-inner">
       <nav class="footer-nav" aria-label="Разделы сайта">
         <a href="/calculators/">Калькуляторы</a>
-        <a href="/generators/">Генераторы</a>
+        <a href="/generators/">Документы</a>
         <a href="/converters/">Конвертеры</a>
         <a href="/blog/">Статьи и инструкции</a>
         <a href="/reviews/">Отзывы</a>
@@ -381,7 +449,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </footer>
 
-  <script defer src="/js/ui-bundle.min.js?v=55"></script>
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
 </body>
 </html>
 

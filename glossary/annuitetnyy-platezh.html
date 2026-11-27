@@ -10,17 +10,21 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!--EDIT:title--><title>Аннуитетный платёж — что это простыми словами | CalcDoc</title><!--/EDIT:title-->
-  <!--EDIT:description--><meta name="description" content="Равные платежи по кредиту: каждый месяц одна и та же сумма, внутри которой проценты и возврат долга." /><!--/EDIT:description-->
+  <!--EDIT:description--><meta name="description" content="Аннуитетный платёж — одинаковый платёж по кредиту каждый месяц: внутри проценты и возврат долга. Сравните с дифференцированным на примере с цифрами." /><!--/EDIT:description-->
   <link rel="canonical" href="https://calc-doc.ru/glossary/annuitetnyy-platezh.html" />
   <meta name="robots" content="index, follow" />
   <!--EDIT:og-->
   <meta property="og:title" content="Аннуитетный платёж — что это простыми словами | CalcDoc" />
-  <meta property="og:description" content="Равные платежи по кредиту: каждый месяц одна и та же сумма, внутри которой проценты и возврат долга." />
+  <meta property="og:description" content="Аннуитетный платёж — одинаковый платёж по кредиту каждый месяц: внутри проценты и возврат долга. Сравните с дифференцированным на примере с цифрами." />
+  <meta property="og:image" content="https://calc-doc.ru/og-glossary_calc_doc.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Глоссарий CalcDoc — финансовые термины простыми словами" />
 <!--/EDIT:og-->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CalcDoc" />
   <meta property="og:url" content="https://calc-doc.ru/glossary/annuitetnyy-platezh.html" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
 <link rel="manifest" href="/manifest.webmanifest" />
     <style>
       /* @font-face инлайном — вместо внешнего файла шрифтов: убирает цепочку HTML → CSS → woff2 (Lighthouse: 937 мс). Начертаний девять — все сохранены. */
@@ -49,9 +53,18 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; border: 1px solid transparent; transition: transform 0.12s, box-shadow 0.12s; }
 .btn-primary { background: var(--primary); color: rgb(255, 255, 255); box-shadow: rgba(109, 93, 252, 0.35) 0px 6px 20px; }
 .btn-ghost { border-color: var(--border); background: var(--card-bg); }
-.btn-glass { border-color: var(--border); background: var(--bg-soft); color: var(--text); }
 .section { padding: 48px 0px; }
 .section-title { font-size: clamp(22px, 3vw, 32px); margin: 0px 0px 24px; letter-spacing: -0.02em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.card { display: flex; flex-direction: column; gap: 6px; padding: 24px; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: transform 0.15s, border-color 0.15s; }
+.card-icon { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; font-size: 21px; line-height: 1; margin-bottom: 6px; background: var(--primary-soft); border: 1px solid var(--border); }
+.card-icon svg { width: 24px; height: 24px; display: block; }
+.card-icon .ci-a { fill: none; stroke: var(--primary); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.card-icon .ci-b { fill: none; stroke: var(--icon-cyan); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.card-icon .ci-fa { fill: rgba(109, 93, 252, 0.18); stroke: var(--primary); stroke-width: 1.5; stroke-linejoin: round; }
+.card-icon .ci-fb { fill: rgba(75, 184, 221, 0.2); stroke: var(--icon-cyan); stroke-width: 1.5; stroke-linejoin: round; }
+.card h3 { margin: 0px; font-size: 20px; }
+.card p { margin: 0px; color: var(--text-muted); font-size: 15px; }
 html.calcdoc-consent .cookie-banner{display:none!important}
 .cookie-banner { position: fixed; left: 0px; right: 0px; bottom: 0px; z-index: 1000; background: var(--card-bg); color: var(--text); border-top: 1px solid var(--border); box-shadow: rgba(0, 0, 0, 0.08) 0px -6px 24px; padding: 10px 14px !important; }
 .cookie-banner .container { display: flex; align-items: center; gap: 12px !important; flex-wrap: nowrap !important; justify-content: flex-start !important; padding: 0 !important; }
@@ -70,7 +83,7 @@ html.calcdoc-consent .cookie-banner{display:none!important}
 .act-btn svg { width: 20px; height: 20px; }
 @media (max-width: 640px){.action-bar { flex-direction: row; right: 12px; bottom: 12px; }}
 header.app-header { --htxt: #f1eef9; --hmut: #9a92b0; --hvio: #a78bfa; --hline: rgba(255, 255, 255, .11); --hline-2: rgba(255, 255, 255, .22); --hglass: rgba(255, 255, 255, .05); --hglass-2: rgba(255, 255, 255, .08); position: sticky; top: 0px; z-index: 50; background: rgba(11, 9, 19, 0.72); backdrop-filter: blur(16px); border-bottom: 1px solid var(--hline); color: var(--htxt); transition: background 0.3s, border-color 0.3s; }
-header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1180px; margin: 0px auto; padding: 0px 24px; height: 76px; }
+header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1120px; margin: 0px auto; padding: 0px 24px; height: 76px; }
 header.app-header .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--htxt); }
 header.app-header .logo-mark { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(139, 92, 246, 0.16); border: 1px solid rgba(167, 139, 250, 0.35); color: var(--hvio); }
 header.app-header .logo-mark svg { display: block; width: 20px; height: 20px; }
@@ -78,6 +91,7 @@ header.app-header .logo b { font-family: Unbounded, sans-serif; font-weight: 600
 header.app-header .main-nav { display: flex; flex-wrap: nowrap; align-items: center; gap: 26px; margin-left: auto; }
 header.app-header .nav-item { position: relative; display: flex; align-items: center; }
 header.app-header .nav-link { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding: 0px; border-radius: 0px; background: none; color: var(--hmut); text-decoration: none; font-weight: 600; font-size: 14.5px; transition: color 0.2s; }
+header.app-header .nav-item.is-active > .nav-link, header.app-header .main-nav a.active, header.app-header .main-nav a[aria-current="page"] { color: var(--hvio); background: none; font-weight: 600; }
 header.app-header .logo b span { color: var(--hvio); }
 header.app-header .nav-burger { display: none; width: 44px; height: 44px; border-radius: 12px; background: var(--hglass); border: 1px solid var(--hline); color: var(--htxt); cursor: pointer; place-items: center; }
 header.app-header .head-cta, header.app-header .header-actions { display: flex; align-items: center; gap: 12px; margin-left: 0px; }
@@ -113,7 +127,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
   <!-- /Yandex.Metrika counter -->
 </head>
 <body>
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
   <header class="site-header app-header">
     <div class="container header-inner">
       <a class="logo" href="/" aria-label="CalcDoc — на главную">
@@ -138,8 +152,8 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-link" href="/generators/">Генераторы</a>
-          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Генераторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
           <div class="nav-panel" id="navFiles">
             <a href="/generators/auto/">Автомобильные</a>
             <a href="/generators/auto/raspiska/">Расписка</a>
@@ -149,7 +163,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
             <a href="/generators/power-of-attorney/">Доверенность</a>
             <a href="/generators/report/">Отчёт</a>
             <a href="/generators/resume/">Резюме</a>
-            <a class="nav-all" href="/generators/">Все генераторы</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
           </div>
         </div>
         <div class="nav-item">
@@ -188,12 +202,12 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </header>
     <main>
-<style>.glossary-abc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.glossary-chip{display:inline-block;min-width:34px;text-align:center;padding:6px 10px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none}.glossary-letter{margin:18px 0 6px;font-size:20px}.glossary-list{margin:0 0 14px;padding-left:20px}.glossary-list li{margin:4px 0}.glossary-note{color:var(--text-muted);font-size:14px}</style>
+<style>.glossary-abc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.glossary-chip{display:inline-block;min-width:34px;text-align:center;padding:6px 10px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none}.glossary-letter{margin:18px 0 6px;font-size:20px}.glossary-list{margin:0 0 14px;padding-left:20px}.glossary-list li{margin:4px 0}.glossary-note{color:var(--text-muted);font-size:14px}.glossary-banner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:var(--shadow)}</style>
 <div class="container tool-hero">
   <nav class="breadcrumbs"><a href="/">Главная</a> / <a href="/glossary/">Глоссарий</a> / Аннуитетный платёж</nav>
   <h1>Аннуитетный платёж</h1>
   <p class="tool-meta">Равные платежи по кредиту: каждый месяц одна и та же сумма, внутри которой проценты и возврат долга.</p>
-  <!--EDIT:updated--><p class="tool-meta" style="margin-top:6px">Обновлено: 24 сентября 2026</p><!--/EDIT:updated-->
+  <!--EDIT:updated--><p class="tool-meta" style="margin-top:6px">Обновлено: 19 ноября 2026</p><!--/EDIT:updated-->
 </div>
 <!--SLOT:banner-top-->
 <!--/SLOT:banner-top-->
@@ -211,7 +225,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
 </div>
 <div class="container section">
   <h2 class="section-title">Рядом в глоссарии</h2>
-  <p class="glossary-abc"><a class="glossary-chip" href="/glossary/">Весь глоссарий</a></p>
+  <p class="glossary-abc"><a class="glossary-chip" href="/glossary/differencirovannyy-platezh.html">Дифференцированный платёж</a><a class="glossary-chip" href="/glossary/psk-polnaya-stoimost-kredita.html">ПСК — полная стоимость кредита</a><a class="glossary-chip" href="/calculators/finance/credit/">Кредитный калькулятор</a><a class="glossary-chip" href="/glossary/">Весь глоссарий</a></p>
 </div>
 <!--SLOT:banner-footer-->
 <!--/SLOT:banner-footer-->
@@ -224,7 +238,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <div class="container footer-inner">
       <nav class="footer-nav" aria-label="Разделы сайта">
         <a href="/calculators/">Калькуляторы</a>
-        <a href="/generators/">Генераторы</a>
+        <a href="/generators/">Документы</a>
         <a href="/converters/">Конвертеры</a>
         <a href="/blog/">Статьи и инструкции</a>
         <a href="/reviews/">Отзывы</a>
@@ -240,10 +254,10 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </footer>
 
-  <script defer src="/js/ui-bundle.min.js?v=55"></script>
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"Аннуитетный платёж","description":"Равные платежи по кредиту: каждый месяц одна и та же сумма, внутри которой проценты и возврат долга.","url":"https://calc-doc.ru/glossary/annuitetnyy-platezh.html","inDefinedTermSet":{"@type":"DefinedTermSet","name":"Глоссарий CalcDoc","url":"https://calc-doc.ru/glossary/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-doc.ru/"},{"@type":"ListItem","position":2,"name":"Глоссарий","item":"https://calc-doc.ru/glossary/"},{"@type":"ListItem","position":3,"name":"Аннуитетный платёж","item":"https://calc-doc.ru/glossary/annuitetnyy-platezh.html"}]}</script>
-  </body>
+</body>
 </html>
 
 

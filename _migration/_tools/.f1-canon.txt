@@ -1,0 +1,13 @@
+﻿seo-center.php:65: $scan = seo_scan();
+seo-center.php:292: <td><?php echo h((string)$row['lastmod']); ?>
+seo-center.php:293: <div class="hint"><?php echo h(ago((string)$row['lastmod'] . ' 12:00:00')); ?> ·
+seo-center.php:294: прошло дней: <?php echo (int)$row['lastmod_days']; ?></div></td>
+seo-center.php:354: <tr><td>Карта сайта</td><td><?php echo (string)$detail['lastmod'] !== ''
+seo-center.php:355: ? 'последнее изменение: ' . h((string)$detail['lastmod']) : 'страницы нет в карте сайта'; ?></td></tr>
+seo.php:222: $out[$path] = preg_match('#<lastmod>(.*?)</lastmod>#is', $block, $lm) ? trim((string)$lm[1]) : '';
+seo.php:313: $last  = (string)($opts['lastmod'] ?? '');
+seo.php:413: 'density' => $dens, 'lastmod' => $last, 'lastmod_days' => $days, 'in_sitemap' => $days >= 0,
+seo.php:434: function seo_scan(array $only = array(), bool $with_dupes = true): array {
+seo.php:464: 'lastmod'    => (string)($map[$rel] ?? ''),
+seo.php:506: elseif ((int)$row['lastmod_days'] > SEO_FRESH_DAYS) { $s['stale']++; }
+seo.php:578: if ((int)($row['lastmod_days'] ?? 0) > $days) { $out[] = $row; }

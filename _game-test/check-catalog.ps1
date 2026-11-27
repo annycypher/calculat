@@ -1,4 +1,4 @@
-# check-catalog.ps1 — тест каталога главной страницы (шаг 11.2).
+﻿# check-catalog.ps1 — тест каталога главной страницы (шаг 11.2).
 #
 # Сервер не нужен: тест разбирает index.html, работает с моделью каталога и возвращает файлы как были.
 # Запуск: powershell -NoProfile -ExecutionPolicy Bypass -File _game-test\check-catalog.ps1

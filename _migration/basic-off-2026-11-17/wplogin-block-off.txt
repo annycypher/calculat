@@ -1,0 +1,16 @@
+# --- wp-login basic-auth 2026-11-16 (ОТКЛЮЧЕНО 17.11.2026 по решению владельца) ---
+# Причина: вход с другого компьютера требовал пароль «первой двери», которого не было под рукой;
+# владелец выбрал вариант «полностью убрать дверь». Пароль по-прежнему в ~/.htpasswd-wplogin (600).
+# Включить обратно: снять «# » с девяти строк <IfModule> … </IfModule> ниже (или вернуть бэкап).
+# Откат одной командой: ~/backups/wplogin-off-2026-11-17/htaccess-before-20261117.bak
+# <IfModule mod_auth_basic.c>
+# <IfModule mod_authn_file.c>
+#   <FilesMatch "^wp-login\.php$">
+#     AuthType Basic
+#     AuthName "calc-doc.ru admin"
+#     AuthUserFile /home/n/novidesiru/.htpasswd-wplogin
+#     Require valid-user
+#   </FilesMatch>
+# </IfModule>
+# </IfModule>
+# --- /wp-login basic-auth 2026-11-16 ---

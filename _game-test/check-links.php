@@ -125,6 +125,34 @@ check('страница требует вход и токен формы',
 check('в меню перелинковка открыта',
     has((string)@file_get_contents(SITE . '/admin-panel-x7k2/inc/ui.php'), "'links.php'"));
 
+/* ── 5. Похожие расчёты и блоки перелинковки (шаг 7-Б.3) ── */
+say('');
+say('5. Похожие расчёты и блоки перелинковки');
+$section = links_section_of('/calculators/finance/mortgage/');
+check('раздел страницы определяется', $section === '/calculators/finance/', $section);
+
+$sim = links_similar_calcs($back, '/calculators/finance/mortgage/', 4);
+check('блок «Похожие расчёты» собирается: 2–4 ссылки',
+    count($sim) >= 2 && count($sim) <= 4, 'ссылок: ' . count($sim));
+check('в блоке нет самой страницы',
+    !has(json_encode($sim, JSON_UNESCAPED_UNICODE), '"/calculators/finance/mortgage/"'));
+$near = 0;
+foreach ($sim as $simRow) { if (!empty($simRow['near'])) { $near++; } }
+check('в блоке есть соседи по разделу', $near > 0, 'соседей: ' . $near);
+$simHtml = links_block_html($sim);
+check('HTML блока собирается в разметке сайта',
+    has($simHtml, 'class="seo-links"') && has($simHtml, 'Похожие расчёты') && has($simHtml, '<a href="'));
+
+$blockCount = links_block_count('/calculators/finance/mortgage/');
+check('счётчик видит блок ссылок на странице', $blockCount >= 2, 'ссылок в блоке: ' . $blockCount);
+$covTest = links_block_summary($back, 5);
+check('сводка по блокам перелинковки считается',
+    (int)$covTest['pages'] > 0 && (int)$covTest['with_block'] > 0,
+    'страниц: ' . (int)$covTest['pages'] . ', с блоком: ' . (int)$covTest['with_block']);
+check('сводка показывает не больше строк, чем просили', count((array)$covTest['none']) <= 5);
+check('страница панели содержит карточку «Похожие расчёты»',
+    has($page, 'Похожие расчёты под страницей') && has($page, 'links_similar_calcs'));
+
 say('');
 say('Проверок: ' . $n . ', пройдено: ' . $ok . ', провалено: ' . $fail);
 say('Файл скана возвращён как был.');

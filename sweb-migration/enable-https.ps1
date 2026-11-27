@@ -1,4 +1,4 @@
-# Включение/проверка HTTPS на sweb.
+﻿# Включение/проверка HTTPS на sweb.
 #   .\enable-https.ps1          — только проверка: сертификаты, https-ответ, редиректы
 #   .\enable-https.ps1 -Apply   — залить .htaccess из репозитория (если сертификат уже выдан)
 #   .\enable-https.ps1 -DeleteProbe — удалить с сервера служебный tls-probe.php

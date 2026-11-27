@@ -405,7 +405,7 @@ check('видно, с какой страницы пришёл каждый от
 
 /* Разметка для поисковиков */
 check('разметка JSON-LD на странице есть',
-    has($r['b'], 'application/ld+json') && has($r['b'], '"@type": "Service"'));
+    has($r['b'], 'application/ld+json') && has($r['b'], '"@type": "SoftwareApplication"'));
 check('средний балл отдан поисковикам только от трёх оценок',
     has($r['b'], '"AggregateRating"') && has($r['b'], '"ratingValue": 4.3') && has($r['b'], '"reviewCount": 4'));
 check('все отзывы перечислены в разметке', substr_count($r['b'], '"@type": "Review"') === 5);

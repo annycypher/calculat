@@ -1,0 +1,5524 @@
+{
+    "schema": 1,
+    "generated_at": "2026-11-01T16:56:46+00:00",
+    "sources": {
+        "snapshot": "cutover-fs.tsv",
+        "urls": "cutover-urls.txt",
+        "wp_base": "http://calcdocwp.local"
+    },
+    "baseline": {
+        "index_html_sha256": "03EF87C925A354C6EE5879BBB6986082FD60DC5DBCBB3CD37A7FE35CCF3DBE47",
+        "index_html_size": 144811,
+        "htaccess_sha256": "699C3499148EACDE7032233DCA36E2B5C6B75C523B005BECC8E1793305358D27",
+        "htaccess_size": 15045
+    },
+    "counts": {
+        "snapshot_paths": 5016,
+        "snapshot_dirs": 610,
+        "snapshot_files": 4406,
+        "urls": 116,
+        "move_tree_roots": 10,
+        "move_calc_roots": 18,
+        "move_files": 3,
+        "moved_files_total": 116,
+        "moved_bytes_total": 6177728,
+        "verdicts": {
+            "EDIT_HTACCESS": 1,
+            "KEEP_ASSET": 1,
+            "KEEP_DIR": 3,
+            "MOVE_CALC": 62,
+            "MOVE_FILE": 3,
+            "MOVE_ROOT": 1,
+            "MOVE_TREE": 154,
+            "STAY": 28,
+            "STAY_API": 52,
+            "STAY_ASSET": 170,
+            "STAY_LEGACY": 247,
+            "STAY_PROTECT": 1,
+            "WP": 4293
+        }
+    },
+    "backup_root": "backups/static-2026-11-01",
+    "operations": {
+        "move_trees": [
+            {
+                "path": "about",
+                "files": 1,
+                "bytes": 54421,
+                "target": "backups/static-2026-11-01/about"
+            },
+            {
+                "path": "blog",
+                "files": 23,
+                "bytes": 1196395,
+                "target": "backups/static-2026-11-01/blog"
+            },
+            {
+                "path": "contact",
+                "files": 1,
+                "bytes": 39923,
+                "target": "backups/static-2026-11-01/contact"
+            },
+            {
+                "path": "converters",
+                "files": 29,
+                "bytes": 1381681,
+                "target": "backups/static-2026-11-01/converters"
+            },
+            {
+                "path": "games",
+                "files": 4,
+                "bytes": 269118,
+                "target": "backups/static-2026-11-01/games"
+            },
+            {
+                "path": "generators",
+                "files": 10,
+                "bytes": 577047,
+                "target": "backups/static-2026-11-01/generators"
+            },
+            {
+                "path": "glossary",
+                "files": 11,
+                "bytes": 367049,
+                "target": "backups/static-2026-11-01/glossary"
+            },
+            {
+                "path": "popular",
+                "files": 1,
+                "bytes": 37953,
+                "target": "backups/static-2026-11-01/popular"
+            },
+            {
+                "path": "privacy",
+                "files": 1,
+                "bytes": 37627,
+                "target": "backups/static-2026-11-01/privacy"
+            },
+            {
+                "path": "reviews",
+                "files": 1,
+                "bytes": 37059,
+                "target": "backups/static-2026-11-01/reviews"
+            }
+        ],
+        "move_calc": [
+            {
+                "path": "calculators/auto",
+                "files": 5,
+                "bytes": 339271,
+                "target": "backups/static-2026-11-01/calculators/auto"
+            },
+            {
+                "path": "calculators/construction",
+                "files": 7,
+                "bytes": 395377,
+                "target": "backups/static-2026-11-01/calculators/construction"
+            },
+            {
+                "path": "calculators/engineering",
+                "files": 4,
+                "bytes": 303415,
+                "target": "backups/static-2026-11-01/calculators/engineering"
+            },
+            {
+                "path": "calculators/finance/alimony",
+                "files": 1,
+                "bytes": 61573,
+                "target": "backups/static-2026-11-01/calculators/finance/alimony"
+            },
+            {
+                "path": "calculators/finance/average-earnings",
+                "files": 1,
+                "bytes": 61008,
+                "target": "backups/static-2026-11-01/calculators/finance/average-earnings"
+            },
+            {
+                "path": "calculators/finance/compound-interest",
+                "files": 1,
+                "bytes": 60891,
+                "target": "backups/static-2026-11-01/calculators/finance/compound-interest"
+            },
+            {
+                "path": "calculators/finance/credit",
+                "files": 1,
+                "bytes": 72034,
+                "target": "backups/static-2026-11-01/calculators/finance/credit"
+            },
+            {
+                "path": "calculators/finance/deposit",
+                "files": 1,
+                "bytes": 65309,
+                "target": "backups/static-2026-11-01/calculators/finance/deposit"
+            },
+            {
+                "path": "calculators/finance/ip-insurance",
+                "files": 1,
+                "bytes": 61565,
+                "target": "backups/static-2026-11-01/calculators/finance/ip-insurance"
+            },
+            {
+                "path": "calculators/finance/maternity",
+                "files": 1,
+                "bytes": 63401,
+                "target": "backups/static-2026-11-01/calculators/finance/maternity"
+            },
+            {
+                "path": "calculators/finance/mortgage",
+                "files": 1,
+                "bytes": 69963,
+                "target": "backups/static-2026-11-01/calculators/finance/mortgage"
+            },
+            {
+                "path": "calculators/finance/ndfl",
+                "files": 1,
+                "bytes": 65708,
+                "target": "backups/static-2026-11-01/calculators/finance/ndfl"
+            },
+            {
+                "path": "calculators/finance/penalty",
+                "files": 1,
+                "bytes": 62552,
+                "target": "backups/static-2026-11-01/calculators/finance/penalty"
+            },
+            {
+                "path": "calculators/finance/salary-delay",
+                "files": 1,
+                "bytes": 62472,
+                "target": "backups/static-2026-11-01/calculators/finance/salary-delay"
+            },
+            {
+                "path": "calculators/finance/sick-leave",
+                "files": 1,
+                "bytes": 65758,
+                "target": "backups/static-2026-11-01/calculators/finance/sick-leave"
+            },
+            {
+                "path": "calculators/finance/tax-freelancer",
+                "files": 1,
+                "bytes": 66192,
+                "target": "backups/static-2026-11-01/calculators/finance/tax-freelancer"
+            },
+            {
+                "path": "calculators/finance/vacation-pay",
+                "files": 1,
+                "bytes": 64793,
+                "target": "backups/static-2026-11-01/calculators/finance/vacation-pay"
+            },
+            {
+                "path": "calculators/finance/vat",
+                "files": 1,
+                "bytes": 61910,
+                "target": "backups/static-2026-11-01/calculators/finance/vat"
+            }
+        ],
+        "move_files": [
+            {
+                "path": "calculators/index.html",
+                "size": 56748,
+                "target": "backups/static-2026-11-01/calculators/index.html"
+            },
+            {
+                "path": "calculators/finance/index.html",
+                "size": 60638,
+                "target": "backups/static-2026-11-01/calculators/finance/index.html"
+            },
+            {
+                "path": "calculators/finance/dosrochnoe/index.html",
+                "size": 58877,
+                "target": "backups/static-2026-11-01/calculators/finance/dosrochnoe/index.html"
+            }
+        ],
+        "rename_root": {
+            "from": "index.html",
+            "to": "index.static.html",
+            "order": "last"
+        }
+    },
+    "keep": {
+        "asset": "calculators/finance/dosrochnoe/dosrochnoe.css",
+        "asset_size": 16604,
+        "dirs": [
+            "calculators",
+            "calculators/finance",
+            "calculators/finance/dosrochnoe"
+        ],
+        "pre_wp_rules": [
+            "RewriteRule ^calculators/?$ /index.php [L]",
+            "RewriteRule ^calculators/finance/?$ /index.php [L]",
+            "RewriteRule ^calculators/finance/dosrochnoe/?$ /index.php [L]"
+        ],
+        "directory_index": "DirectoryIndex index.php",
+        "error_document": "ErrorDocument 404 /index.php?error=404",
+        "htaccess_order": "edit .htaccess -> grep checks -> wp rewrite flush --hard -> verify one WP block -> move static -> rename index.html last"
+    },
+    "moved_files": [
+        {
+            "path": "about/index.html",
+            "size": 54421,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/about/index.html"
+        },
+        {
+            "path": "blog/avto-osago-kbm/index.html",
+            "size": 47407,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/avto-osago-kbm/index.html"
+        },
+        {
+            "path": "blog/avto-rashod-topliva/index.html",
+            "size": 45055,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/avto-rashod-topliva/index.html"
+        },
+        {
+            "path": "blog/avto-vladenie/index.html",
+            "size": 48816,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/avto-vladenie/index.html"
+        },
+        {
+            "path": "blog/cirkulyacionnyy-nasos-podbor/index.html",
+            "size": 49624,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/cirkulyacionnyy-nasos-podbor/index.html"
+        },
+        {
+            "path": "blog/diametr-trub-otopleniya-raschet/index.html",
+            "size": 49417,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/diametr-trub-otopleniya-raschet/index.html"
+        },
+        {
+            "path": "blog/dosrochno-ili-na-vklad/index.html",
+            "size": 51894,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/dosrochno-ili-na-vklad/index.html"
+        },
+        {
+            "path": "blog/gibridnaya-strategiya-dosrochnogo/index.html",
+            "size": 51683,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/gibridnaya-strategiya-dosrochnogo/index.html"
+        },
+        {
+            "path": "blog/gidrostrelka-raschet/index.html",
+            "size": 48655,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/gidrostrelka-raschet/index.html"
+        },
+        {
+            "path": "blog/index.html",
+            "size": 58997,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/index.html"
+        },
+        {
+            "path": "blog/kak-oformit-dosrochnoe-pogashenie/index.html",
+            "size": 53223,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/kak-oformit-dosrochnoe-pogashenie/index.html"
+        },
+        {
+            "path": "blog/kak-sostavit-raspisku/index.html",
+            "size": 67013,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/kak-sostavit-raspisku/index.html"
+        },
+        {
+            "path": "blog/kombinirovannoe-dosrochnoe-pogashenie/index.html",
+            "size": 52990,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/kombinirovannoe-dosrochnoe-pogashenie/index.html"
+        },
+        {
+            "path": "blog/moshchnost-kotla-raschet/index.html",
+            "size": 49081,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/moshchnost-kotla-raschet/index.html"
+        },
+        {
+            "path": "blog/nalogovy-vychet-i-dosrochnoe/index.html",
+            "size": 52314,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/nalogovy-vychet-i-dosrochnoe/index.html"
+        },
+        {
+            "path": "blog/nalogovy-vychet-kvartira/index.html",
+            "size": 47002,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/nalogovy-vychet-kvartira/index.html"
+        },
+        {
+            "path": "blog/neustoyka-alimenty/index.html",
+            "size": 61652,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/neustoyka-alimenty/index.html"
+        },
+        {
+            "path": "blog/obem-sistemy-otopleniya-raschet/index.html",
+            "size": 48199,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/obem-sistemy-otopleniya-raschet/index.html"
+        },
+        {
+            "path": "blog/otpusknye/index.html",
+            "size": 55674,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/otpusknye/index.html"
+        },
+        {
+            "path": "blog/rasshiritelnyy-bak-podbor/index.html",
+            "size": 48131,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/rasshiritelnyy-bak-podbor/index.html"
+        },
+        {
+            "path": "blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/index.html",
+            "size": 59159,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/index.html"
+        },
+        {
+            "path": "blog/sokrashchenie-sroka-ili-platezh/index.html",
+            "size": 53237,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/sokrashchenie-sroka-ili-platezh/index.html"
+        },
+        {
+            "path": "blog/teploventilyator-vulkan/index.html",
+            "size": 50322,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/teploventilyator-vulkan/index.html"
+        },
+        {
+            "path": "blog/vznosy-ip-2026/index.html",
+            "size": 46850,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/blog/vznosy-ip-2026/index.html"
+        },
+        {
+            "path": "contact/index.html",
+            "size": 39923,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/contact/index.html"
+        },
+        {
+            "path": "converters/csv-to-xlsx/index.html",
+            "size": 52736,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/csv-to-xlsx/index.html"
+        },
+        {
+            "path": "converters/dadata/index.html",
+            "size": 55806,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/dadata/index.html"
+        },
+        {
+            "path": "converters/image-converter/index.html",
+            "size": 52673,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/image-converter/index.html"
+        },
+        {
+            "path": "converters/index.html",
+            "size": 55862,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/index.html"
+        },
+        {
+            "path": "converters/ocr/index.html",
+            "size": 63557,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/ocr/index.html"
+        },
+        {
+            "path": "converters/pdf-to-word/index.html",
+            "size": 53488,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/pdf-to-word/index.html"
+        },
+        {
+            "path": "converters/qr-generator/index.html",
+            "size": 55586,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/qr-generator/index.html"
+        },
+        {
+            "path": "converters/seo-translit/index.html",
+            "size": 59515,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/seo-translit/index.html"
+        },
+        {
+            "path": "converters/unit-converter/celsiy-v-farengeyt/index.html",
+            "size": 44813,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/celsiy-v-farengeyt/index.html"
+        },
+        {
+            "path": "converters/unit-converter/dyuymy-v-santimetry/index.html",
+            "size": 43901,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/dyuymy-v-santimetry/index.html"
+        },
+        {
+            "path": "converters/unit-converter/farengeyt-v-celsiy/index.html",
+            "size": 44993,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/farengeyt-v-celsiy/index.html"
+        },
+        {
+            "path": "converters/unit-converter/funty-v-kilogrammy/index.html",
+            "size": 43839,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/funty-v-kilogrammy/index.html"
+        },
+        {
+            "path": "converters/unit-converter/futy-v-metry/index.html",
+            "size": 43657,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/futy-v-metry/index.html"
+        },
+        {
+            "path": "converters/unit-converter/grammy-v-funty/index.html",
+            "size": 44274,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/grammy-v-funty/index.html"
+        },
+        {
+            "path": "converters/unit-converter/grammy-v-milligrammy/index.html",
+            "size": 44350,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/grammy-v-milligrammy/index.html"
+        },
+        {
+            "path": "converters/unit-converter/grammy-v-tonny/index.html",
+            "size": 44120,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/grammy-v-tonny/index.html"
+        },
+        {
+            "path": "converters/unit-converter/index.html",
+            "size": 48240,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/index.html"
+        },
+        {
+            "path": "converters/unit-converter/kilogrammy-v-funty/index.html",
+            "size": 43883,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/kilogrammy-v-funty/index.html"
+        },
+        {
+            "path": "converters/unit-converter/kilogrammy-v-milligrammy/index.html",
+            "size": 44582,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/kilogrammy-v-milligrammy/index.html"
+        },
+        {
+            "path": "converters/unit-converter/kilogrammy-v-tonny/index.html",
+            "size": 44232,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/kilogrammy-v-tonny/index.html"
+        },
+        {
+            "path": "converters/unit-converter/kilometry-v-mili/index.html",
+            "size": 43953,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/kilometry-v-mili/index.html"
+        },
+        {
+            "path": "converters/unit-converter/metry-v-futy/index.html",
+            "size": 43741,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/metry-v-futy/index.html"
+        },
+        {
+            "path": "converters/unit-converter/mili-v-kilometry/index.html",
+            "size": 43916,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/mili-v-kilometry/index.html"
+        },
+        {
+            "path": "converters/unit-converter/milligrammy-v-funty/index.html",
+            "size": 44490,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/milligrammy-v-funty/index.html"
+        },
+        {
+            "path": "converters/unit-converter/milligrammy-v-grammy/index.html",
+            "size": 44189,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/milligrammy-v-grammy/index.html"
+        },
+        {
+            "path": "converters/unit-converter/milligrammy-v-kilogrammy/index.html",
+            "size": 44519,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/milligrammy-v-kilogrammy/index.html"
+        },
+        {
+            "path": "converters/unit-converter/milligrammy-v-tonny/index.html",
+            "size": 44206,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/milligrammy-v-tonny/index.html"
+        },
+        {
+            "path": "converters/unit-converter/milligrammy-v-uncii/index.html",
+            "size": 44517,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/milligrammy-v-uncii/index.html"
+        },
+        {
+            "path": "converters/unit-converter/santimetry-v-dyuymy/index.html",
+            "size": 44043,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/converters/unit-converter/santimetry-v-dyuymy/index.html"
+        },
+        {
+            "path": "games/2048/index.html",
+            "size": 74314,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/games/2048/index.html"
+        },
+        {
+            "path": "games/bubble/index.html",
+            "size": 79967,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/games/bubble/index.html"
+        },
+        {
+            "path": "games/index.html",
+            "size": 51047,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/games/index.html"
+        },
+        {
+            "path": "games/water/index.html",
+            "size": 63790,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/games/water/index.html"
+        },
+        {
+            "path": "generators/_template.html",
+            "size": 17670,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/_template.html"
+        },
+        {
+            "path": "generators/auto/index.html",
+            "size": 45836,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/auto/index.html"
+        },
+        {
+            "path": "generators/auto/raspiska/index.html",
+            "size": 78253,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/auto/raspiska/index.html"
+        },
+        {
+            "path": "generators/contract/index.html",
+            "size": 70337,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/contract/index.html"
+        },
+        {
+            "path": "generators/index.html",
+            "size": 56882,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/index.html"
+        },
+        {
+            "path": "generators/invoice/index.html",
+            "size": 64692,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/invoice/index.html"
+        },
+        {
+            "path": "generators/leave-request/index.html",
+            "size": 61217,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/leave-request/index.html"
+        },
+        {
+            "path": "generators/power-of-attorney/index.html",
+            "size": 62699,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/power-of-attorney/index.html"
+        },
+        {
+            "path": "generators/report/index.html",
+            "size": 59390,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/report/index.html"
+        },
+        {
+            "path": "generators/resume/index.html",
+            "size": 60071,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/generators/resume/index.html"
+        },
+        {
+            "path": "glossary/annuitetnyy-platezh.html",
+            "size": 33214,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/annuitetnyy-platezh.html"
+        },
+        {
+            "path": "glossary/differencirovannyy-platezh.html",
+            "size": 33110,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/differencirovannyy-platezh.html"
+        },
+        {
+            "path": "glossary/effektivnaya-stavka.html",
+            "size": 32953,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/effektivnaya-stavka.html"
+        },
+        {
+            "path": "glossary/index.html",
+            "size": 36907,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/index.html"
+        },
+        {
+            "path": "glossary/kapitalizaciya-procentov.html",
+            "size": 33414,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/kapitalizaciya-procentov.html"
+        },
+        {
+            "path": "glossary/klyuchevaya-stavka-cb.html",
+            "size": 33375,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/klyuchevaya-stavka-cb.html"
+        },
+        {
+            "path": "glossary/nalogovyy-vychet.html",
+            "size": 32579,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/nalogovyy-vychet.html"
+        },
+        {
+            "path": "glossary/ndfl.html",
+            "size": 32552,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/ndfl.html"
+        },
+        {
+            "path": "glossary/pervonachalnyy-vznos.html",
+            "size": 32833,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/pervonachalnyy-vznos.html"
+        },
+        {
+            "path": "glossary/psk-polnaya-stoimost-kredita.html",
+            "size": 33085,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/psk-polnaya-stoimost-kredita.html"
+        },
+        {
+            "path": "glossary/slozhnyy-procent.html",
+            "size": 33027,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/glossary/slozhnyy-procent.html"
+        },
+        {
+            "path": "popular/index.html",
+            "size": 37953,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/popular/index.html"
+        },
+        {
+            "path": "privacy/index.html",
+            "size": 37627,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/privacy/index.html"
+        },
+        {
+            "path": "reviews/index.html",
+            "size": 37059,
+            "op": "MOVE_TREE",
+            "target": "backups/static-2026-11-01/reviews/index.html"
+        },
+        {
+            "path": "calculators/auto/customs/index.html",
+            "size": 74332,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/auto/customs/index.html"
+        },
+        {
+            "path": "calculators/auto/fuel/index.html",
+            "size": 71592,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/auto/fuel/index.html"
+        },
+        {
+            "path": "calculators/auto/index.html",
+            "size": 50374,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/auto/index.html"
+        },
+        {
+            "path": "calculators/auto/osago/index.html",
+            "size": 71754,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/auto/osago/index.html"
+        },
+        {
+            "path": "calculators/auto/ownership/index.html",
+            "size": 71219,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/auto/ownership/index.html"
+        },
+        {
+            "path": "calculators/construction/brick/index.html",
+            "size": 56656,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/construction/brick/index.html"
+        },
+        {
+            "path": "calculators/construction/index.html",
+            "size": 59675,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/construction/index.html"
+        },
+        {
+            "path": "calculators/construction/laminate/index.html",
+            "size": 56792,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/construction/laminate/index.html"
+        },
+        {
+            "path": "calculators/construction/paint/index.html",
+            "size": 55467,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/construction/paint/index.html"
+        },
+        {
+            "path": "calculators/construction/plaster/index.html",
+            "size": 55309,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/construction/plaster/index.html"
+        },
+        {
+            "path": "calculators/construction/tile/index.html",
+            "size": 55768,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/construction/tile/index.html"
+        },
+        {
+            "path": "calculators/construction/wallpaper/index.html",
+            "size": 55710,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/construction/wallpaper/index.html"
+        },
+        {
+            "path": "calculators/engineering/gidrostrelka/index.html",
+            "size": 88148,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/engineering/gidrostrelka/index.html"
+        },
+        {
+            "path": "calculators/engineering/index.html",
+            "size": 56407,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/engineering/index.html"
+        },
+        {
+            "path": "calculators/engineering/otoplenie-obem/index.html",
+            "size": 78367,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/engineering/otoplenie-obem/index.html"
+        },
+        {
+            "path": "calculators/engineering/vulkan/index.html",
+            "size": 80493,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/engineering/vulkan/index.html"
+        },
+        {
+            "path": "calculators/finance/alimony/index.html",
+            "size": 61573,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/alimony/index.html"
+        },
+        {
+            "path": "calculators/finance/average-earnings/index.html",
+            "size": 61008,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/average-earnings/index.html"
+        },
+        {
+            "path": "calculators/finance/compound-interest/index.html",
+            "size": 60891,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/compound-interest/index.html"
+        },
+        {
+            "path": "calculators/finance/credit/index.html",
+            "size": 72034,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/credit/index.html"
+        },
+        {
+            "path": "calculators/finance/deposit/index.html",
+            "size": 65309,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/deposit/index.html"
+        },
+        {
+            "path": "calculators/finance/ip-insurance/index.html",
+            "size": 61565,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/ip-insurance/index.html"
+        },
+        {
+            "path": "calculators/finance/maternity/index.html",
+            "size": 63401,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/maternity/index.html"
+        },
+        {
+            "path": "calculators/finance/mortgage/index.html",
+            "size": 69963,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/mortgage/index.html"
+        },
+        {
+            "path": "calculators/finance/ndfl/index.html",
+            "size": 65708,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/ndfl/index.html"
+        },
+        {
+            "path": "calculators/finance/penalty/index.html",
+            "size": 62552,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/penalty/index.html"
+        },
+        {
+            "path": "calculators/finance/salary-delay/index.html",
+            "size": 62472,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/salary-delay/index.html"
+        },
+        {
+            "path": "calculators/finance/sick-leave/index.html",
+            "size": 65758,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/sick-leave/index.html"
+        },
+        {
+            "path": "calculators/finance/tax-freelancer/index.html",
+            "size": 66192,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/tax-freelancer/index.html"
+        },
+        {
+            "path": "calculators/finance/vacation-pay/index.html",
+            "size": 64793,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/vacation-pay/index.html"
+        },
+        {
+            "path": "calculators/finance/vat/index.html",
+            "size": 61910,
+            "op": "MOVE_CALC",
+            "target": "backups/static-2026-11-01/calculators/finance/vat/index.html"
+        },
+        {
+            "path": "calculators/index.html",
+            "size": 56748,
+            "op": "MOVE_FILE",
+            "target": "backups/static-2026-11-01/calculators/index.html"
+        },
+        {
+            "path": "calculators/finance/index.html",
+            "size": 60638,
+            "op": "MOVE_FILE",
+            "target": "backups/static-2026-11-01/calculators/finance/index.html"
+        },
+        {
+            "path": "calculators/finance/dosrochnoe/index.html",
+            "size": 58877,
+            "op": "MOVE_FILE",
+            "target": "backups/static-2026-11-01/calculators/finance/dosrochnoe/index.html"
+        }
+    ],
+    "stay": {
+        "dirs": [
+            "_sysudh2xsye",
+            "_sysudh2xsye/assets",
+            "_sysudh2xsye/inc",
+            "_sysudh2xsye/seo",
+            "api",
+            "api/data",
+            "backups",
+            "backups/files",
+            "cgi-bin",
+            "content",
+            "content/logs",
+            "content/security",
+            "content/seo",
+            "content/social",
+            "css",
+            "fonts",
+            "icons",
+            "images",
+            "img",
+            "js",
+            "libs",
+            "libs/fonts",
+            "libs/tesseract",
+            "libs/tesseract/core",
+            "libs/tesseract/lang",
+            "media",
+            "media/uploads"
+        ],
+        "files": [
+            {
+                "path": ".htpasswd",
+                "size": 41,
+                "verdict": "STAY_PROTECT"
+            },
+            {
+                "path": "404.html",
+                "size": 26805,
+                "verdict": "STAY"
+            },
+            {
+                "path": "626c0e04e4d89be55103d4e4cd3d19f0.txt",
+                "size": 32,
+                "verdict": "STAY"
+            },
+            {
+                "path": "_sysudh2xsye/.htaccess",
+                "size": 1386,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/AUTO_PUBLISH_OFF",
+                "size": 542,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/add-tool.php",
+                "size": 7123,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/ads.php",
+                "size": 40478,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/analytics.php",
+                "size": 30189,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/article-template.php",
+                "size": 12409,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/articles.php",
+                "size": 121636,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/assets/chart.umd.js",
+                "size": 205125,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/assets/panel.css",
+                "size": 22377,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/backlinks.php",
+                "size": 26685,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/backup.php",
+                "size": 16571,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/banners.php",
+                "size": 36795,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/catalog.php",
+                "size": 11288,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/content.php",
+                "size": 15533,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/dashboard.php",
+                "size": 35215,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/glossary.php",
+                "size": 15529,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/health.php",
+                "size": 18037,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/.htaccess",
+                "size": 137,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/add-tool-lib.php",
+                "size": 15413,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/ads.php",
+                "size": 48477,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/article-import.php",
+                "size": 15886,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/article-template.php",
+                "size": 48644,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/article-text.php",
+                "size": 7130,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/articles-queue.php",
+                "size": 10276,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/articles.php",
+                "size": 25297,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/auth.php",
+                "size": 22706,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/backlinks.php",
+                "size": 15989,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/backup.php",
+                "size": 17546,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/banners.php",
+                "size": 28859,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/cache-lib.php",
+                "size": 10269,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/catalog-lib.php",
+                "size": 15623,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/config.php",
+                "size": 13255,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/contact.php",
+                "size": 10596,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/content.php",
+                "size": 22316,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/deploy.php",
+                "size": 19549,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/glossary-lib.php",
+                "size": 60642,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/health.php",
+                "size": 6177,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/imap.php",
+                "size": 22022,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/links.php",
+                "size": 29962,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/log-lib.php",
+                "size": 4197,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/media-kit-lib.php",
+                "size": 6978,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/media.php",
+                "size": 25259,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/meta.php",
+                "size": 16189,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/metrika.php",
+                "size": 17096,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/outreach.php",
+                "size": 20122,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/pages.php",
+                "size": 5834,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/pgen.php",
+                "size": 82427,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/popular.php",
+                "size": 6879,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/publish.php",
+                "size": 31553,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/reminders-lib.php",
+                "size": 33509,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/reviews-site.php",
+                "size": 22444,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/reviews.php",
+                "size": 15633,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/security-lib.php",
+                "size": 55009,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/seo-batches.php",
+                "size": 23860,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/seo-gsc.php",
+                "size": 27482,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/seo-psi.php",
+                "size": 8633,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/seo-quickwins.php",
+                "size": 9725,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/seo-yandex.php",
+                "size": 13166,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/seo.php",
+                "size": 51335,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/settings.php",
+                "size": 27842,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/social-telegram.php",
+                "size": 7894,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/social-vk.php",
+                "size": 2382,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/social.php",
+                "size": 31562,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/stats.php",
+                "size": 12529,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/tg-bot.php",
+                "size": 36292,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/ui.php",
+                "size": 21016,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/inc/wordstat.php",
+                "size": 38791,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/links.php",
+                "size": 35849,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/log.php",
+                "size": 6550,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/login.php",
+                "size": 12721,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/mail.php",
+                "size": 12432,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/media-kit.php",
+                "size": 12286,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/media.php",
+                "size": 16653,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/meta-bulk.php",
+                "size": 11321,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/meta.php",
+                "size": 12630,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/outreach.php",
+                "size": 24392,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/pgen.php",
+                "size": 42118,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/popular.php",
+                "size": 4305,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/publish.php",
+                "size": 16921,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/reminders.php",
+                "size": 17312,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/reviews.php",
+                "size": 31579,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/security.php",
+                "size": 31051,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo-center.php",
+                "size": 45475,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/auto-publish.php",
+                "size": 5939,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/cron-gsc.php",
+                "size": 1044,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/cron-pgen.php",
+                "size": 1484,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/cron-psi.php",
+                "size": 711,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/cron-social-stats.php",
+                "size": 1842,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/cron-tg-bot.php",
+                "size": 2486,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/cron-yandex.php",
+                "size": 1336,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/index.php",
+                "size": 23126,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/setup-yandex.php",
+                "size": 5556,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/setup.php",
+                "size": 11848,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/speed-setup.php",
+                "size": 6877,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/speed.php",
+                "size": 7774,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/wordstat.php",
+                "size": 20115,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/seo/yandex-callback.php",
+                "size": 2476,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/settings.php",
+                "size": 37491,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/social.php",
+                "size": 38261,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/trash.php",
+                "size": 5869,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "_sysudh2xsye/users.php",
+                "size": 27100,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "ads.css",
+                "size": 2319,
+                "verdict": "STAY"
+            },
+            {
+                "path": "api/contact.php",
+                "size": 4119,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/.htaccess",
+                "size": 137,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-17.json",
+                "size": 197,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-18.json",
+                "size": 134,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-19.json",
+                "size": 1098,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-20.json",
+                "size": 543,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-21.json",
+                "size": 808,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-22.json",
+                "size": 752,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-23.json",
+                "size": 1186,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-24.json",
+                "size": 889,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-25.json",
+                "size": 515,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-26.json",
+                "size": 886,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-27.json",
+                "size": 834,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-28.json",
+                "size": 1208,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-29.json",
+                "size": 676,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-09-30.json",
+                "size": 1000,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-01.json",
+                "size": 358,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-02.json",
+                "size": 296,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-03.json",
+                "size": 504,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-04.json",
+                "size": 475,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-05.json",
+                "size": 347,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-06.json",
+                "size": 378,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-07.json",
+                "size": 308,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-08.json",
+                "size": 294,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-09.json",
+                "size": 282,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-10.json",
+                "size": 271,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-12.json",
+                "size": 325,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-13.json",
+                "size": 411,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-14.json",
+                "size": 319,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-15.json",
+                "size": 239,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-16.json",
+                "size": 263,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-17.json",
+                "size": 227,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-18.json",
+                "size": 432,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-19.json",
+                "size": 210,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-20.json",
+                "size": 949,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-21.json",
+                "size": 1023,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-22.json",
+                "size": 686,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-23.json",
+                "size": 470,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-26.json",
+                "size": 598,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-27.json",
+                "size": 494,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-28.json",
+                "size": 410,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-29.json",
+                "size": 263,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-10-30.json",
+                "size": 302,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/2026-11-01.json",
+                "size": 174,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/known.json",
+                "size": 6562,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/tools.json",
+                "size": 28,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/data/totals.json",
+                "size": 79,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/reviews.php",
+                "size": 4049,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/social.php",
+                "size": 4521,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "api/stats.php",
+                "size": 25152,
+                "verdict": "STAY_API"
+            },
+            {
+                "path": "apple-touch-icon.png",
+                "size": 7151,
+                "verdict": "STAY"
+            },
+            {
+                "path": "backups/.htaccess",
+                "size": 137,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-09-20_07-45-30.zip",
+                "size": 15435012,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-09-24_11-59-31.zip",
+                "size": 15892035,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-09-28_14-37-31.zip",
+                "size": 16950475,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-10-03_07-16-13.zip",
+                "size": 17082557,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-10-09_08-05-03.zip",
+                "size": 17097699,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-10-18_16-08-07.zip",
+                "size": 24322833,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-10-23_18-46-42.zip",
+                "size": 32173967,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-10-25_18-17-30.zip",
+                "size": 32176567,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-10-25_18-17-49.zip",
+                "size": 32176567,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-10-26_04-24-56.zip",
+                "size": 32177298,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/calc-doc.ru_2026-11-01_18-31-29.zip.8Io1dt",
+                "size": 50253824,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__about__index.html",
+                "size": 50394,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__avto-osago-kbm__index.html",
+                "size": 47403,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__avto-rashod-topliva__index.html",
+                "size": 45051,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__avto-vladenie__index.html",
+                "size": 48812,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__cirkulyacionnyy-nasos-podbor__index.html",
+                "size": 49626,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__diametr-trub-otopleniya-raschet__index.html",
+                "size": 49419,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__dosrochno-ili-na-vklad__index.html",
+                "size": 51890,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__gibridnaya-strategiya-dosrochnogo__index.html",
+                "size": 51679,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__gidrostrelka-raschet__index.html",
+                "size": 48657,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__index.html",
+                "size": 59119,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__kak-oformit-dosrochnoe-pogashenie__index.html",
+                "size": 53219,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__kak-sostavit-raspisku__index.html",
+                "size": 67013,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__kombinirovannoe-dosrochnoe-pogashenie__index.html",
+                "size": 52986,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__moshchnost-kotla-raschet__index.html",
+                "size": 49083,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__nalogovy-vychet-i-dosrochnoe__index.html",
+                "size": 52310,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__nalogovy-vychet-kvartira__index.html",
+                "size": 47002,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__neustoyka-alimenty__index.html",
+                "size": 61652,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__obem-sistemy-otopleniya-raschet__index.html",
+                "size": 48201,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__otpusknye__index.html",
+                "size": 55674,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__rasshiritelnyy-bak-podbor__index.html",
+                "size": 48133,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o__index.html",
+                "size": 59157,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__sokrashchenie-sroka-ili-platezh__index.html",
+                "size": 53233,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__teploventilyator-vulkan__index.html",
+                "size": 50324,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__blog__vznosy-ip-2026__index.html",
+                "size": 46850,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__auto__customs__index.html",
+                "size": 74492,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__auto__fuel__index.html",
+                "size": 71752,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__auto__index.html",
+                "size": 50534,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__auto__osago__index.html",
+                "size": 71914,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__auto__ownership__index.html",
+                "size": 71379,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__construction__brick__index.html",
+                "size": 56816,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__construction__index.html",
+                "size": 59835,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__construction__laminate__index.html",
+                "size": 56952,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__construction__paint__index.html",
+                "size": 55627,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__construction__plaster__index.html",
+                "size": 55469,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__construction__tile__index.html",
+                "size": 55928,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__construction__wallpaper__index.html",
+                "size": 55870,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__engineering__gidrostrelka__index.html",
+                "size": 88308,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__engineering__index.html",
+                "size": 56567,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__engineering__otoplenie-obem__index.html",
+                "size": 78527,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__engineering__vulkan__index.html",
+                "size": 80653,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__finance__vat__index.html",
+                "size": 62070,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__calculators__index.html",
+                "size": 56908,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__contact__index.html",
+                "size": 35892,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__csv-to-xlsx__index.html",
+                "size": 52896,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__dadata__index.html",
+                "size": 55966,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__image-converter__index.html",
+                "size": 52833,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__index.html",
+                "size": 51835,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__ocr__index.html",
+                "size": 59530,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__pdf-to-word__index.html",
+                "size": 53648,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__qr-generator__index.html",
+                "size": 55746,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__seo-translit__index.html",
+                "size": 59675,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__celsiy-v-farengeyt__index.html",
+                "size": 44973,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__dyuymy-v-santimetry__index.html",
+                "size": 39873,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__farengeyt-v-celsiy__index.html",
+                "size": 45153,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__funty-v-kilogrammy__index.html",
+                "size": 39811,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__futy-v-metry__index.html",
+                "size": 39629,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__grammy-v-funty__index.html",
+                "size": 40246,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__grammy-v-milligrammy__index.html",
+                "size": 40322,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__grammy-v-tonny__index.html",
+                "size": 40092,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__index.html",
+                "size": 48400,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__kilogrammy-v-funty__index.html",
+                "size": 39855,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__kilogrammy-v-milligrammy__index.html",
+                "size": 40554,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__kilogrammy-v-tonny__index.html",
+                "size": 40204,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-08-47__converters__unit-converter__kilometry-v-mili__index.html",
+                "size": 39925,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__annuitetnyy-platezh.html",
+                "size": 32715,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__differencirovannyy-platezh.html",
+                "size": 32623,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__effektivnaya-stavka.html",
+                "size": 32445,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__index.html",
+                "size": 36550,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__kapitalizaciya-procentov.html",
+                "size": 32930,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__klyuchevaya-stavka-cb.html",
+                "size": 32867,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__nalogovyy-vychet.html",
+                "size": 33601,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__ndfl.html",
+                "size": 34141,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__pervonachalnyy-vznos.html",
+                "size": 32312,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__psk-polnaya-stoimost-kredita.html",
+                "size": 32612,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__glossary__slozhnyy-procent.html",
+                "size": 32533,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-22_16-09-19__sitemap.xml",
+                "size": 19748,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-26_18-55-44__blog__index.html",
+                "size": 58949,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-26_18-55-44__blog__vznosy-ip-2026__index.html",
+                "size": 51226,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-26_18-55-44__rss.xml",
+                "size": 11395,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "backups/files/2026-10-26_18-55-44__sitemap.xml",
+                "size": 19748,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "bundle.css",
+                "size": 61036,
+                "verdict": "STAY"
+            },
+            {
+                "path": "content/.htaccess",
+                "size": 137,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/articles.json",
+                "size": 588621,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/banners.json",
+                "size": 1362,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/catalog.json",
+                "size": 25706,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/changes.json",
+                "size": 19,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/glossary.json",
+                "size": 34333,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/links.json",
+                "size": 1411557,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/logs/.htaccess",
+                "size": 137,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/logs/actions.json",
+                "size": 66582,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/logs/php-errors.log",
+                "size": 279703,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/logs/social-stats.log",
+                "size": 695,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/logs/tg-bot.log",
+                "size": 1307,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/media-kit.json",
+                "size": 3574,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/media.json",
+                "size": 3800,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/messages.json",
+                "size": 1648,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/meta.json",
+                "size": 53540,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/metrika-cache.json",
+                "size": 11467,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/pgen-clusters.json",
+                "size": 13176,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/pgen-items.json",
+                "size": 45153,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/pgen-parties.json",
+                "size": 1568,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/pgen-queue.json",
+                "size": 87,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/reminders.json",
+                "size": 22905,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/reviews.json",
+                "size": 3285,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/secrets.json",
+                "size": 317,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/security/.htaccess",
+                "size": 137,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/security/attempts.json",
+                "size": 2,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/security/last-backup-try.txt",
+                "size": 10,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/security/logins.json",
+                "size": 8969,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/seo.json",
+                "size": 1181683,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/seo/.htaccess",
+                "size": 137,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/seo/gsc-key-cf38daf7e6d11565c0443b68577d92a26e9c84b8.json",
+                "size": 2308,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/seo/gsc.sqlite",
+                "size": 249856,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/seo/tracker-backup-20260929-173543.json",
+                "size": 8377,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/seo/yandex-client-da5642e0f789d5a20b431f3a59cbbcf8a0c6f593.json",
+                "size": 99,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/settings.json",
+                "size": 595,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/social/.htaccess",
+                "size": 137,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/social/channels.json",
+                "size": 4502,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/social/telegram.json",
+                "size": 259,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/social/tg-allowlist.json",
+                "size": 285,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/social/tg-state.json",
+                "size": 173,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/users.json",
+                "size": 426,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "content/wordstat.sqlite",
+                "size": 40816640,
+                "verdict": "STAY_LEGACY"
+            },
+            {
+                "path": "counts.php",
+                "size": 2799,
+                "verdict": "STAY"
+            },
+            {
+                "path": "css/home-inline.css",
+                "size": 24600,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "favicon-16x16.png",
+                "size": 456,
+                "verdict": "STAY"
+            },
+            {
+                "path": "favicon-32x32.png",
+                "size": 841,
+                "verdict": "STAY"
+            },
+            {
+                "path": "favicon.ico",
+                "size": 3596,
+                "verdict": "STAY"
+            },
+            {
+                "path": "fonts/fonts.css",
+                "size": 2307,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/manrope-400-cyr.woff2",
+                "size": 11628,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/manrope-400-lat.woff2",
+                "size": 20380,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/manrope-400-rub.woff2",
+                "size": 1008,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/manrope-600-cyr.woff2",
+                "size": 11628,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/manrope-600-lat.woff2",
+                "size": 20332,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/manrope-600-rub.woff2",
+                "size": 1008,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/unbounded-600-cyr.woff2",
+                "size": 8272,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/unbounded-600-lat.woff2",
+                "size": 15356,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "fonts/unbounded-600-rub.woff2",
+                "size": 628,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "games.css",
+                "size": 4889,
+                "verdict": "STAY"
+            },
+            {
+                "path": "google4975606b16bf6ff1.html",
+                "size": 54,
+                "verdict": "STAY"
+            },
+            {
+                "path": "header.css",
+                "size": 22040,
+                "verdict": "STAY"
+            },
+            {
+                "path": "home.css",
+                "size": 39246,
+                "verdict": "STAY"
+            },
+            {
+                "path": "icons/apple-touch-icon.png",
+                "size": 7151,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "icons/icon-192.png",
+                "size": 8013,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "icons/icon-512.png",
+                "size": 58228,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "icons/icon-maskable-512.png",
+                "size": 63991,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "icons/icon.svg",
+                "size": 767,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "images/og-vznosy-ip.png",
+                "size": 714087,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "img/banner-2.jpg",
+                "size": 142855,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "img/banner.jpg",
+                "size": 156152,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/ads.js",
+                "size": 4170,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-alimony.js",
+                "size": 1507,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-alimony.min.js",
+                "size": 1093,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-average-earnings.js",
+                "size": 1706,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-average-earnings.min.js",
+                "size": 1301,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-brick.js",
+                "size": 2122,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-brick.min.js",
+                "size": 1378,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-compound-interest.js",
+                "size": 1727,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-compound-interest.min.js",
+                "size": 1140,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-credit.js",
+                "size": 3050,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-credit.min.js",
+                "size": 2241,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-customs.js",
+                "size": 22919,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-customs.min.js",
+                "size": 14469,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-deposit.js",
+                "size": 6429,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-deposit.min.js",
+                "size": 3888,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-dosrochnoe.js",
+                "size": 22579,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-dosrochnoe.min.js",
+                "size": 13223,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-fuel.js",
+                "size": 22342,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-fuel.min.js",
+                "size": 13727,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-ip-insurance.js",
+                "size": 1468,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-ip-insurance.min.js",
+                "size": 1088,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-laminate.js",
+                "size": 3821,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-laminate.min.js",
+                "size": 2688,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-maternity.js",
+                "size": 2955,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-maternity.min.js",
+                "size": 2215,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-mortgage.js",
+                "size": 2020,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-mortgage.min.js",
+                "size": 1410,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-ndfl.js",
+                "size": 1612,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-ndfl.min.js",
+                "size": 1172,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-osago.js",
+                "size": 28432,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-osago.min.js",
+                "size": 14605,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-ownership.js",
+                "size": 18407,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-ownership.min.js",
+                "size": 11354,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-paint.js",
+                "size": 2380,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-paint.min.js",
+                "size": 1718,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-penalty.js",
+                "size": 2094,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-penalty.min.js",
+                "size": 1381,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-plaster.js",
+                "size": 1949,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-plaster.min.js",
+                "size": 1338,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-salary-delay.js",
+                "size": 1502,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-salary-delay.min.js",
+                "size": 1165,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-sick-leave.js",
+                "size": 1944,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-sick-leave.min.js",
+                "size": 1435,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-tax-freelancer.js",
+                "size": 2280,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-tax-freelancer.min.js",
+                "size": 1363,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-tile.js",
+                "size": 2309,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-tile.min.js",
+                "size": 1626,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-vacation-pay.js",
+                "size": 2316,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-vacation-pay.min.js",
+                "size": 1401,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-vat.js",
+                "size": 1832,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-vat.min.js",
+                "size": 1126,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-wallpaper.js",
+                "size": 2246,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/calc-wallpaper.min.js",
+                "size": 1421,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/chunkload.js",
+                "size": 5948,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/contact.js",
+                "size": 1844,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/contact.min.js",
+                "size": 878,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-csv-xlsx.js",
+                "size": 2065,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-csv-xlsx.min.js",
+                "size": 1222,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-image.js",
+                "size": 6320,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-image.min.js",
+                "size": 4097,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-ocr.js",
+                "size": 15140,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-ocr.min.js",
+                "size": 8184,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-pdf-docx.js",
+                "size": 14395,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-pdf-docx.min.js",
+                "size": 7645,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-qr.js",
+                "size": 5285,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-qr.min.js",
+                "size": 3235,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-seo-translit.js",
+                "size": 9530,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/convert-seo-translit.min.js",
+                "size": 4339,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/dadata.js",
+                "size": 3807,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/dadata.min.js",
+                "size": 2592,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/game-extras.js",
+                "size": 7857,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/game-extras.min.js",
+                "size": 4982,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/game-water.js",
+                "size": 18568,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/game-water.min.js",
+                "size": 12306,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-contract.js",
+                "size": 2773,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-contract.min.js",
+                "size": 2182,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-invoice.js",
+                "size": 8148,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-invoice.min.js",
+                "size": 5604,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-leave-request.js",
+                "size": 1932,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-leave-request.min.js",
+                "size": 1426,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-power-of-attorney.js",
+                "size": 2631,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-power-of-attorney.min.js",
+                "size": 1978,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-raspiska.js",
+                "size": 8070,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-report.js",
+                "size": 3894,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-report.min.js",
+                "size": 3253,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-resume.js",
+                "size": 1913,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/gen-resume.min.js",
+                "size": 1115,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/generator-engine.js",
+                "size": 10067,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/generator-norms.js",
+                "size": 7477,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/home-bundle.js",
+                "size": 93565,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/home-bundle.min.js",
+                "size": 50078,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/home.js",
+                "size": 20297,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/metrica-goals.js",
+                "size": 3005,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/popular-page.js",
+                "size": 2622,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/popular-page.min.js",
+                "size": 1220,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/print-result.js",
+                "size": 8073,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/reviews.js",
+                "size": 1899,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/search-index.js",
+                "size": 26320,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/search-results.js",
+                "size": 2365,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/search-results.min.js",
+                "size": 1606,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/share-params.js",
+                "size": 6367,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/share-png.js",
+                "size": 12509,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/share.js",
+                "size": 6857,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/tool-of-day.js",
+                "size": 10577,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/ui-bundle.js",
+                "size": 62426,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/ui-bundle.min.js",
+                "size": 33064,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/ui.js",
+                "size": 20026,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/unit-converter.js",
+                "size": 5803,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "js/unit-converter.min.js",
+                "size": 3371,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/docx.mjs",
+                "size": 695468,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/fonts/pt-sans-regular.ttf",
+                "size": 442960,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/jspdf.umd.min.js",
+                "size": 420165,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/pdf.min.js",
+                "size": 320004,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/pdf.worker.min.js",
+                "size": 1087212,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/qrcode-generator.js",
+                "size": 57211,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/tesseract/core/tesseract-core-lstm.wasm.js",
+                "size": 3938277,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/tesseract/core/tesseract-core-simd-lstm.wasm.js",
+                "size": 3938657,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/tesseract/lang/eng.traineddata.gz",
+                "size": 1977247,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/tesseract/lang/rus.traineddata.gz",
+                "size": 1610265,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/tesseract/tesseract.min.js",
+                "size": 66695,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/tesseract/worker.min.js",
+                "size": 123724,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "libs/xlsx.full.min.js",
+                "size": 951904,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "manifest.webmanifest",
+                "size": 988,
+                "verdict": "STAY"
+            },
+            {
+                "path": "media/uploads/.htaccess",
+                "size": 533,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto1-calc-doc-a358-480.webp",
+                "size": 11264,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto1-calc-doc-a358-768.webp",
+                "size": 18768,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto1-calc-doc-a358.jpg",
+                "size": 58807,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto2-calc-doc-7106-480.webp",
+                "size": 12660,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto2-calc-doc-7106-768.webp",
+                "size": 22302,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto2-calc-doc-7106.jpg",
+                "size": 67560,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto3-calc-doc-1a6f-480.webp",
+                "size": 20026,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto3-calc-doc-1a6f-768.webp",
+                "size": 33676,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/avto3-calc-doc-1a6f.jpg",
+                "size": 96726,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/compressed-e7ae-480.webp",
+                "size": 26732,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/compressed-e7ae-768.webp",
+                "size": 53582,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/compressed-e7ae.jpg",
+                "size": 122276,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/vznosy-ip-9973-480.webp",
+                "size": 15418,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/vznosy-ip-9973-768.webp",
+                "size": 24440,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "media/uploads/vznosy-ip-9973.jpg",
+                "size": 86648,
+                "verdict": "STAY_ASSET"
+            },
+            {
+                "path": "offline.html",
+                "size": 17345,
+                "verdict": "STAY"
+            },
+            {
+                "path": "og-cover.png",
+                "size": 387747,
+                "verdict": "STAY"
+            },
+            {
+                "path": "og-glossary_calc_doc.webp",
+                "size": 26100,
+                "verdict": "STAY"
+            },
+            {
+                "path": "popular.json",
+                "size": 1055,
+                "verdict": "STAY"
+            },
+            {
+                "path": "print.css",
+                "size": 7495,
+                "verdict": "STAY"
+            },
+            {
+                "path": "robots.txt",
+                "size": 1585,
+                "verdict": "STAY"
+            },
+            {
+                "path": "rss.xml",
+                "size": 11395,
+                "verdict": "STAY"
+            },
+            {
+                "path": "search.html",
+                "size": 28355,
+                "verdict": "STAY"
+            },
+            {
+                "path": "seo-article.css",
+                "size": 4440,
+                "verdict": "STAY"
+            },
+            {
+                "path": "service-worker.js",
+                "size": 6883,
+                "verdict": "STAY"
+            },
+            {
+                "path": "sitemap-units.xml",
+                "size": 2487,
+                "verdict": "STAY"
+            },
+            {
+                "path": "sitemap.xml",
+                "size": 19748,
+                "verdict": "STAY"
+            },
+            {
+                "path": "styles.css",
+                "size": 30006,
+                "verdict": "STAY"
+            },
+            {
+                "path": "yandex_3b32a6793b16fb8b.html",
+                "size": 142,
+                "verdict": "STAY"
+            }
+        ]
+    },
+    "wp_core": {
+        "dirs": [
+            "wp-admin",
+            "wp-includes",
+            "wp-content"
+        ],
+        "root_files": [
+            "index.php",
+            "license.txt",
+            "readme.html",
+            "wp-activate.php",
+            "wp-blog-header.php",
+            "wp-comments-post.php",
+            "wp-config-sample.php",
+            "wp-config.php",
+            "wp-cron.php",
+            "wp-links-opml.php",
+            "wp-load.php",
+            "wp-login.php",
+            "wp-mail.php",
+            "wp-settings.php",
+            "wp-signup.php",
+            "wp-trackback.php",
+            "xmlrpc.php"
+        ]
+    },
+    "urls": [
+        {
+            "url": "/",
+            "http": 200,
+            "bytes": 145147,
+            "static_target": "index.html",
+            "exists": true,
+            "verdict": "MOVE_ROOT",
+            "note": "rename to index.static.html last"
+        },
+        {
+            "url": "/about/",
+            "http": 200,
+            "bytes": 54757,
+            "static_target": "about/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/",
+            "http": 200,
+            "bytes": 59343,
+            "static_target": "blog/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/avto-osago-kbm/",
+            "http": 200,
+            "bytes": 47743,
+            "static_target": "blog/avto-osago-kbm/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/avto-rashod-topliva/",
+            "http": 200,
+            "bytes": 45391,
+            "static_target": "blog/avto-rashod-topliva/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/avto-vladenie/",
+            "http": 200,
+            "bytes": 49152,
+            "static_target": "blog/avto-vladenie/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/cirkulyacionnyy-nasos-podbor/",
+            "http": 200,
+            "bytes": 49968,
+            "static_target": "blog/cirkulyacionnyy-nasos-podbor/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/diametr-trub-otopleniya-raschet/",
+            "http": 200,
+            "bytes": 49761,
+            "static_target": "blog/diametr-trub-otopleniya-raschet/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/dosrochno-ili-na-vklad/",
+            "http": 200,
+            "bytes": 52230,
+            "static_target": "blog/dosrochno-ili-na-vklad/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/gibridnaya-strategiya-dosrochnogo/",
+            "http": 200,
+            "bytes": 52019,
+            "static_target": "blog/gibridnaya-strategiya-dosrochnogo/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/gidrostrelka-raschet/",
+            "http": 200,
+            "bytes": 48999,
+            "static_target": "blog/gidrostrelka-raschet/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/kak-oformit-dosrochnoe-pogashenie/",
+            "http": 200,
+            "bytes": 53559,
+            "static_target": "blog/kak-oformit-dosrochnoe-pogashenie/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/kak-sostavit-raspisku/",
+            "http": 200,
+            "bytes": 67349,
+            "static_target": "blog/kak-sostavit-raspisku/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/kombinirovannoe-dosrochnoe-pogashenie/",
+            "http": 200,
+            "bytes": 53326,
+            "static_target": "blog/kombinirovannoe-dosrochnoe-pogashenie/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/moshchnost-kotla-raschet/",
+            "http": 200,
+            "bytes": 49425,
+            "static_target": "blog/moshchnost-kotla-raschet/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/nalogovy-vychet-i-dosrochnoe/",
+            "http": 200,
+            "bytes": 52660,
+            "static_target": "blog/nalogovy-vychet-i-dosrochnoe/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/nalogovy-vychet-kvartira/",
+            "http": 200,
+            "bytes": 47338,
+            "static_target": "blog/nalogovy-vychet-kvartira/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/neustoyka-alimenty/",
+            "http": 200,
+            "bytes": 61988,
+            "static_target": "blog/neustoyka-alimenty/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/obem-sistemy-otopleniya-raschet/",
+            "http": 200,
+            "bytes": 48543,
+            "static_target": "blog/obem-sistemy-otopleniya-raschet/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/otpusknye/",
+            "http": 200,
+            "bytes": 56020,
+            "static_target": "blog/otpusknye/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/rasshiritelnyy-bak-podbor/",
+            "http": 200,
+            "bytes": 48475,
+            "static_target": "blog/rasshiritelnyy-bak-podbor/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/",
+            "http": 200,
+            "bytes": 59495,
+            "static_target": "blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/sokrashchenie-sroka-ili-platezh/",
+            "http": 200,
+            "bytes": 53573,
+            "static_target": "blog/sokrashchenie-sroka-ili-platezh/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/teploventilyator-vulkan/",
+            "http": 200,
+            "bytes": 50666,
+            "static_target": "blog/teploventilyator-vulkan/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/blog/vznosy-ip-2026/",
+            "http": 200,
+            "bytes": 47196,
+            "static_target": "blog/vznosy-ip-2026/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/calculators/",
+            "http": 200,
+            "bytes": 57084,
+            "static_target": "calculators/index.html",
+            "exists": true,
+            "verdict": "MOVE_FILE",
+            "note": "directory remains (dosrochnoe.css); exact pre-WP RewriteRule required"
+        },
+        {
+            "url": "/calculators/auto/",
+            "http": 200,
+            "bytes": 50691,
+            "static_target": "calculators/auto/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/auto/customs/",
+            "http": 200,
+            "bytes": 74668,
+            "static_target": "calculators/auto/customs/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/auto/fuel/",
+            "http": 200,
+            "bytes": 71928,
+            "static_target": "calculators/auto/fuel/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/auto/osago/",
+            "http": 200,
+            "bytes": 72090,
+            "static_target": "calculators/auto/osago/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/auto/ownership/",
+            "http": 200,
+            "bytes": 71555,
+            "static_target": "calculators/auto/ownership/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/construction/",
+            "http": 200,
+            "bytes": 59992,
+            "static_target": "calculators/construction/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/construction/brick/",
+            "http": 200,
+            "bytes": 56992,
+            "static_target": "calculators/construction/brick/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/construction/laminate/",
+            "http": 200,
+            "bytes": 57126,
+            "static_target": "calculators/construction/laminate/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/construction/paint/",
+            "http": 200,
+            "bytes": 55801,
+            "static_target": "calculators/construction/paint/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/construction/plaster/",
+            "http": 200,
+            "bytes": 55643,
+            "static_target": "calculators/construction/plaster/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/construction/tile/",
+            "http": 200,
+            "bytes": 56102,
+            "static_target": "calculators/construction/tile/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/construction/wallpaper/",
+            "http": 200,
+            "bytes": 56046,
+            "static_target": "calculators/construction/wallpaper/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/engineering/",
+            "http": 200,
+            "bytes": 56724,
+            "static_target": "calculators/engineering/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/engineering/gidrostrelka/",
+            "http": 200,
+            "bytes": 88494,
+            "static_target": "calculators/engineering/gidrostrelka/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/engineering/otoplenie-obem/",
+            "http": 200,
+            "bytes": 78713,
+            "static_target": "calculators/engineering/otoplenie-obem/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/engineering/vulkan/",
+            "http": 200,
+            "bytes": 80839,
+            "static_target": "calculators/engineering/vulkan/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/",
+            "http": 200,
+            "bytes": 60955,
+            "static_target": "calculators/finance/index.html",
+            "exists": true,
+            "verdict": "MOVE_FILE",
+            "note": "directory remains (dosrochnoe.css); exact pre-WP RewriteRule required"
+        },
+        {
+            "url": "/calculators/finance/alimony/",
+            "http": 200,
+            "bytes": 61909,
+            "static_target": "calculators/finance/alimony/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/average-earnings/",
+            "http": 200,
+            "bytes": 61344,
+            "static_target": "calculators/finance/average-earnings/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/compound-interest/",
+            "http": 200,
+            "bytes": 61227,
+            "static_target": "calculators/finance/compound-interest/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/credit/",
+            "http": 200,
+            "bytes": 72370,
+            "static_target": "calculators/finance/credit/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/deposit/",
+            "http": 200,
+            "bytes": 65643,
+            "static_target": "calculators/finance/deposit/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/dosrochnoe/",
+            "http": 200,
+            "bytes": 59213,
+            "static_target": "calculators/finance/dosrochnoe/index.html",
+            "exists": true,
+            "verdict": "MOVE_FILE",
+            "note": "directory remains (dosrochnoe.css); exact pre-WP RewriteRule required"
+        },
+        {
+            "url": "/calculators/finance/ip-insurance/",
+            "http": 200,
+            "bytes": 61901,
+            "static_target": "calculators/finance/ip-insurance/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/maternity/",
+            "http": 200,
+            "bytes": 63737,
+            "static_target": "calculators/finance/maternity/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/mortgage/",
+            "http": 200,
+            "bytes": 70297,
+            "static_target": "calculators/finance/mortgage/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/ndfl/",
+            "http": 200,
+            "bytes": 66044,
+            "static_target": "calculators/finance/ndfl/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/penalty/",
+            "http": 200,
+            "bytes": 62888,
+            "static_target": "calculators/finance/penalty/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/salary-delay/",
+            "http": 200,
+            "bytes": 62808,
+            "static_target": "calculators/finance/salary-delay/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/sick-leave/",
+            "http": 200,
+            "bytes": 66094,
+            "static_target": "calculators/finance/sick-leave/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/tax-freelancer/",
+            "http": 200,
+            "bytes": 66526,
+            "static_target": "calculators/finance/tax-freelancer/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/vacation-pay/",
+            "http": 200,
+            "bytes": 65127,
+            "static_target": "calculators/finance/vacation-pay/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/calculators/finance/vat/",
+            "http": 200,
+            "bytes": 62246,
+            "static_target": "calculators/finance/vat/index.html",
+            "exists": true,
+            "verdict": "MOVE_CALC",
+            "note": "whole calculator sub-tree"
+        },
+        {
+            "url": "/contact/",
+            "http": 200,
+            "bytes": 40259,
+            "static_target": "contact/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/",
+            "http": 200,
+            "bytes": 56179,
+            "static_target": "converters/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/csv-to-xlsx/",
+            "http": 200,
+            "bytes": 53070,
+            "static_target": "converters/csv-to-xlsx/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/dadata/",
+            "http": 200,
+            "bytes": 56144,
+            "static_target": "converters/dadata/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/image-converter/",
+            "http": 200,
+            "bytes": 53007,
+            "static_target": "converters/image-converter/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/ocr/",
+            "http": 200,
+            "bytes": 63891,
+            "static_target": "converters/ocr/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/pdf-to-word/",
+            "http": 200,
+            "bytes": 53822,
+            "static_target": "converters/pdf-to-word/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/qr-generator/",
+            "http": 200,
+            "bytes": 55922,
+            "static_target": "converters/qr-generator/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/seo-translit/",
+            "http": 200,
+            "bytes": 59851,
+            "static_target": "converters/seo-translit/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/",
+            "http": 200,
+            "bytes": 48574,
+            "static_target": "converters/unit-converter/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/celsiy-v-farengeyt/",
+            "http": 200,
+            "bytes": 45149,
+            "static_target": "converters/unit-converter/celsiy-v-farengeyt/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/dyuymy-v-santimetry/",
+            "http": 200,
+            "bytes": 44237,
+            "static_target": "converters/unit-converter/dyuymy-v-santimetry/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/farengeyt-v-celsiy/",
+            "http": 200,
+            "bytes": 45329,
+            "static_target": "converters/unit-converter/farengeyt-v-celsiy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/funty-v-kilogrammy/",
+            "http": 200,
+            "bytes": 44175,
+            "static_target": "converters/unit-converter/funty-v-kilogrammy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/futy-v-metry/",
+            "http": 200,
+            "bytes": 43993,
+            "static_target": "converters/unit-converter/futy-v-metry/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/grammy-v-funty/",
+            "http": 200,
+            "bytes": 44620,
+            "static_target": "converters/unit-converter/grammy-v-funty/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/grammy-v-milligrammy/",
+            "http": 200,
+            "bytes": 44696,
+            "static_target": "converters/unit-converter/grammy-v-milligrammy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/grammy-v-tonny/",
+            "http": 200,
+            "bytes": 44466,
+            "static_target": "converters/unit-converter/grammy-v-tonny/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/kilogrammy-v-funty/",
+            "http": 200,
+            "bytes": 44219,
+            "static_target": "converters/unit-converter/kilogrammy-v-funty/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/kilogrammy-v-milligrammy/",
+            "http": 200,
+            "bytes": 44928,
+            "static_target": "converters/unit-converter/kilogrammy-v-milligrammy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/kilogrammy-v-tonny/",
+            "http": 200,
+            "bytes": 44578,
+            "static_target": "converters/unit-converter/kilogrammy-v-tonny/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/kilometry-v-mili/",
+            "http": 200,
+            "bytes": 44289,
+            "static_target": "converters/unit-converter/kilometry-v-mili/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/metry-v-futy/",
+            "http": 200,
+            "bytes": 44077,
+            "static_target": "converters/unit-converter/metry-v-futy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/mili-v-kilometry/",
+            "http": 200,
+            "bytes": 44252,
+            "static_target": "converters/unit-converter/mili-v-kilometry/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/milligrammy-v-funty/",
+            "http": 200,
+            "bytes": 44836,
+            "static_target": "converters/unit-converter/milligrammy-v-funty/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/milligrammy-v-grammy/",
+            "http": 200,
+            "bytes": 44535,
+            "static_target": "converters/unit-converter/milligrammy-v-grammy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/milligrammy-v-kilogrammy/",
+            "http": 200,
+            "bytes": 44865,
+            "static_target": "converters/unit-converter/milligrammy-v-kilogrammy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/milligrammy-v-tonny/",
+            "http": 200,
+            "bytes": 44552,
+            "static_target": "converters/unit-converter/milligrammy-v-tonny/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/milligrammy-v-uncii/",
+            "http": 200,
+            "bytes": 44863,
+            "static_target": "converters/unit-converter/milligrammy-v-uncii/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/converters/unit-converter/santimetry-v-dyuymy/",
+            "http": 200,
+            "bytes": 44379,
+            "static_target": "converters/unit-converter/santimetry-v-dyuymy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/games/",
+            "http": 200,
+            "bytes": 51383,
+            "static_target": "games/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/games/2048/",
+            "http": 200,
+            "bytes": 74650,
+            "static_target": "games/2048/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/games/bubble/",
+            "http": 200,
+            "bytes": 80303,
+            "static_target": "games/bubble/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/games/water/",
+            "http": 200,
+            "bytes": 64126,
+            "static_target": "games/water/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/",
+            "http": 200,
+            "bytes": 57199,
+            "static_target": "generators/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/auto/",
+            "http": 200,
+            "bytes": 46143,
+            "static_target": "generators/auto/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/auto/raspiska/",
+            "http": 200,
+            "bytes": 78593,
+            "static_target": "generators/auto/raspiska/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/contract/",
+            "http": 200,
+            "bytes": 70671,
+            "static_target": "generators/contract/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/invoice/",
+            "http": 200,
+            "bytes": 65030,
+            "static_target": "generators/invoice/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/leave-request/",
+            "http": 200,
+            "bytes": 61551,
+            "static_target": "generators/leave-request/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/power-of-attorney/",
+            "http": 200,
+            "bytes": 63033,
+            "static_target": "generators/power-of-attorney/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/report/",
+            "http": 200,
+            "bytes": 59728,
+            "static_target": "generators/report/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/generators/resume/",
+            "http": 200,
+            "bytes": 60405,
+            "static_target": "generators/resume/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/",
+            "http": 200,
+            "bytes": 37243,
+            "static_target": "glossary/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/annuitetnyy-platezh.html",
+            "http": 200,
+            "bytes": 33550,
+            "static_target": "glossary/annuitetnyy-platezh.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/differencirovannyy-platezh.html",
+            "http": 200,
+            "bytes": 33446,
+            "static_target": "glossary/differencirovannyy-platezh.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/effektivnaya-stavka.html",
+            "http": 200,
+            "bytes": 33289,
+            "static_target": "glossary/effektivnaya-stavka.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/kapitalizaciya-procentov.html",
+            "http": 200,
+            "bytes": 33750,
+            "static_target": "glossary/kapitalizaciya-procentov.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/klyuchevaya-stavka-cb.html",
+            "http": 200,
+            "bytes": 33711,
+            "static_target": "glossary/klyuchevaya-stavka-cb.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/nalogovyy-vychet.html",
+            "http": 200,
+            "bytes": 32915,
+            "static_target": "glossary/nalogovyy-vychet.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/ndfl.html",
+            "http": 200,
+            "bytes": 32888,
+            "static_target": "glossary/ndfl.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/pervonachalnyy-vznos.html",
+            "http": 200,
+            "bytes": 33169,
+            "static_target": "glossary/pervonachalnyy-vznos.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/psk-polnaya-stoimost-kredita.html",
+            "http": 200,
+            "bytes": 33421,
+            "static_target": "glossary/psk-polnaya-stoimost-kredita.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/glossary/slozhnyy-procent.html",
+            "http": 200,
+            "bytes": 33363,
+            "static_target": "glossary/slozhnyy-procent.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/popular/",
+            "http": 200,
+            "bytes": 38289,
+            "static_target": "popular/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/privacy/",
+            "http": 200,
+            "bytes": 37963,
+            "static_target": "privacy/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        },
+        {
+            "url": "/reviews/",
+            "http": 200,
+            "bytes": 37405,
+            "static_target": "reviews/index.html",
+            "exists": true,
+            "verdict": "MOVE_TREE",
+            "note": "whole top-level static tree"
+        }
+    ],
+    "wp_static_refs": [
+        {
+            "type": "home",
+            "url": "/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-600-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/home-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "blog archive",
+            "url": "/blog/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/compressed-e7ae-480.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/compressed-e7ae-768.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/compressed-e7ae.jpg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/vznosy-ip-9973-480.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/vznosy-ip-9973-768.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/vznosy-ip-9973.jpg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/rss.xml",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "blog article",
+            "url": "/blog/avto-osago-kbm/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "calculators archive",
+            "url": "/calculators/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "calculator page",
+            "url": "/calculators/finance/mortgage/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/calc-mortgage.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/print.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "converters archive",
+            "url": "/converters/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "converter page",
+            "url": "/converters/pdf-to-word/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/convert-pdf-docx.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "games archive",
+            "url": "/games/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "generator page",
+            "url": "/generators/contract/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/gen-contract.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/print.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "glossary archive",
+            "url": "/glossary/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/og-glossary_calc_doc.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "glossary term",
+            "url": "/glossary/ndfl.html",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "static page",
+            "url": "/about/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "reviews page",
+            "url": "/reviews/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "404 page",
+            "url": "/this-page-does-not-exist-xyz/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        }
+    ],
+    "wp_static_refs_union": {
+        "/apple-touch-icon.png": "STATIC",
+        "/bundle.css": "STATIC",
+        "/favicon-16x16.png": "STATIC",
+        "/favicon-32x32.png": "STATIC",
+        "/favicon.ico": "STATIC",
+        "/fonts/manrope-400-cyr.woff2": "STATIC",
+        "/fonts/manrope-400-lat.woff2": "STATIC",
+        "/fonts/manrope-600-cyr.woff2": "STATIC",
+        "/fonts/unbounded-600-cyr.woff2": "STATIC",
+        "/fonts/unbounded-600-lat.woff2": "STATIC",
+        "/icons/icon.svg": "STATIC",
+        "/js/calc-mortgage.min.js": "STATIC",
+        "/js/convert-pdf-docx.min.js": "STATIC",
+        "/js/gen-contract.min.js": "STATIC",
+        "/js/home-bundle.min.js": "STATIC",
+        "/js/reviews.js": "STATIC",
+        "/js/ui-bundle.min.js": "STATIC",
+        "/manifest.webmanifest": "STATIC",
+        "/media/uploads/compressed-e7ae-480.webp": "STATIC",
+        "/media/uploads/compressed-e7ae-768.webp": "STATIC",
+        "/media/uploads/compressed-e7ae.jpg": "STATIC",
+        "/media/uploads/vznosy-ip-9973-480.webp": "STATIC",
+        "/media/uploads/vznosy-ip-9973-768.webp": "STATIC",
+        "/media/uploads/vznosy-ip-9973.jpg": "STATIC",
+        "/og-glossary_calc_doc.webp": "STATIC",
+        "/print.css": "STATIC",
+        "/rss.xml": "STATIC",
+        "/wp-content/plugins/calcdoc-core/assets/social-widget.css": "WP",
+        "/wp-content/plugins/calcdoc-core/assets/social-widget.js": "WP"
+    },
+    "checks": {
+        "url_targets_missing": [],
+        "unknown_verdicts": [],
+        "wp_static_refs_missing": [],
+        "collision_urls": [
+            "/calculators/",
+            "/calculators/finance/",
+            "/calculators/finance/dosrochnoe/"
+        ]
+    }
+}

@@ -1,4 +1,4 @@
-# fix2g-banner-compact-v5.ps1 - Fix 2g v5: add padding:0 + justify-content:flex-start
+﻿# fix2g-banner-compact-v5.ps1 - Fix 2g v5: add padding:0 + justify-content:flex-start
 # to .cookie-banner .container (neutralize generic .container padding 0 20px from styles.css).
 # Uses [char]46 for dots to be immune to shell character mangling.
 $ErrorActionPreference = 'Stop'

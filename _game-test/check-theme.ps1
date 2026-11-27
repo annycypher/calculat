@@ -1,4 +1,4 @@
-# check-theme.ps1 — проверка темы сайта: светлая тема основная.
+﻿# check-theme.ps1 — проверка темы сайта: светлая тема основная.
 #
 # Запуск: powershell -NoProfile -ExecutionPolicy Bypass -File _game-test\check-theme.ps1
 # Сервер не нужен: тест читает файлы сайта. Отчёт — ..\shots\theme.txt. Файлы сайта не меняет.

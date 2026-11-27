@@ -1,4 +1,4 @@
-<#
+﻿<#
   upload-file.ps1 — залить на хостинг ОДИН (или несколько) файлов, не гоняя весь сайт.
   Нужен для точечных правок: полная заливка занимает минуты и срывается на
   троттлинге FTP (ошибка 553 "File name not allowed" — просто повторите запуск).
@@ -32,6 +32,17 @@ if ($ListFile) {
   foreach ($l in Get-Content $ListFile) { if ($l -and $l.Trim()) { $todo.Add($l.Trim()) } }
 }
 if ($todo.Count -eq 0) { throw 'Укажите, что заливать: -Path styles.css или -ListFile список.txt' }
+
+# Страховка от перепутанного списка: при запуске `powershell -File upload-file.ps1 путь1 путь2`
+# второй путь уходит не в -Path, а в -ListFile (аргументы разбираются по одному), и тогда
+# в «файлы к заливке» попадают строки HTML-страницы. Раньше это выглядело как 419 файлов
+# и падало где-то в середине; теперь останавливаемся сразу и говорим, что не так.
+foreach ($x in $todo) {
+  if ($x -match '[<>]' -or $x.Length -gt 200) {
+    $show = $x.Substring(0, [Math]::Min(60, $x.Length))
+    throw "В списке файлов не путь, а что-то другое: «$show…». Похоже, -ListFile получил не тот файл — вызывайте с -ListFile список.txt (см. шапку скрипта)."
+  }
+}
 $Path = $todo.ToArray()
 
 $envFile = Join-Path $PSScriptRoot 'deploy.env'

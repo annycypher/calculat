@@ -1,0 +1,17 @@
+﻿ 135:   $('schedBody').innerHTML='';
+ 136:   $('oldExtra').textContent='Авто-досрочка в «плати по-старому»: —';
+ 137:   $('verdict').textContent='Введите параметры кредита.';
+ 138: }
+ 139: function buildSchedule(x){
+ 140:   const tb=$('schedBody'); tb.innerHTML='';
+ 141:   if(!x||!x.sched)return;
+ 142:   x.sched.forEach(function(r,k){
+ 143:     const tr=document.createElement('tr'), dop=r.extra+r.auto;
+ 144:     tr.innerHTML='<td>'+lastDate(k)+'</td><td>'+fmt(r.minPay)+'</td><td>'+(dop>0?fmt(dop):'—')+
+ 145:       '</td><td>'+fmt(r.int)+'</td><td>'+fmt(r.principal)+'</td><td>'+fmt(r.bal)+'</td>';
+ 146:     tb.appendChild(tr);
+ 147:   });
+ 148: }
+ 149: function calc(){
+ 150:   const mode=sumMode();
+ 151:   const rate=parseFloat($('rate').value)||0, years=parseFloat($('years').value)||0;

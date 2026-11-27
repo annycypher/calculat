@@ -1,4 +1,4 @@
-# fix2g-banner-compact-v4.ps1 - Fix 2g v4: neutralize generic .container padding (0 20px)
+﻿# fix2g-banner-compact-v4.ps1 - Fix 2g v4: neutralize generic .container padding (0 20px)
 # from styles.css, which stole 40px from the banner and forced premature text ellipsis.
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

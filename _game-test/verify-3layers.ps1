@@ -1,4 +1,4 @@
-# verify-3layers.ps1 - sverka treh sloev dlya 7 stranits: lokal -> prod-disk(FTP) -> HTTP.
+﻿# verify-3layers.ps1 - sverka treh sloev dlya 7 stranits: lokal -> prod-disk(FTP) -> HTTP.
 # Vyvodit: versiya bAndla, nalichie sektsii, hash-prefiksy i DIFF/= mezhdu sloyami.
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Стенд: обложка статьи — локальный предпросмотр</title>
+<style>
+  :root{--bg:#0f1117;--line:#2a2f3d;--text:#e8eaf2;--muted:#9aa3b8;--acc:#6d5dfc}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,#171a23,#141722);border-bottom:1px solid var(--line);padding:14px 18px}
+  h1{margin:0 0 4px;font-size:17px}
+  .hint{margin:0 0 12px;color:var(--muted);font-size:13px;max-width:1100px}
+  .rows{display:flex;flex-wrap:wrap;gap:10px 22px}
+  .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .lbl{color:var(--muted);font-size:13px}
+  button{background:#20242f;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:6px 11px;font:13px inherit;cursor:pointer}
+  button:hover{border-color:#3d4457}
+  button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+  button:disabled{opacity:.45;cursor:default}
+  a.lnk{color:#9fd0ff;font-size:13px}
+  main{padding:16px 18px 40px;display:flex;justify-content:center}
+  .stage{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5);width:1280px;max-width:100%}
+  iframe{display:block;width:100%;height:820px;border:0;background:#fff}
+  .note{margin:10px auto 0;max-width:1000px;color:var(--muted);font-size:13px}
+  code{background:#20242f;border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Стенд: обложка статьи «Досрочное погашение ипотеки и налоговый вычет»</h1>
+  <p class="hint">Показывает, что даст заливка <code>bundle.css</code> + «Опубликовать правки…» в панели.
+  Сайт не тронут: страницы в окне — копии из <code>_game-test\</code>, картинка лежит в <code>media\uploads\</code>
+  (та же, что на проде: 1200×630, 122 276 Б). Переключатели работают без перезагрузки; «как сейчас» — кнопки
+  «выключены» и ссылки внизу.</p>
+  <div class="rows">
+    <div class="row"><span class="lbl">Что смотрим:</span>
+      <button id="tabArticle" aria-pressed="true">Статья: обложка-герой</button>
+      <button id="tabCard" aria-pressed="false">Список /blog/: карточка</button>
+    </div>
+    <div class="row"><span class="lbl">Вариант героя:</span>
+      <button id="vA" aria-pressed="true">A — на всю ширину</button>
+      <button id="vB" aria-pressed="false">B — 16:9 с обрезкой</button>
+    </div>
+    <div class="row"><span class="lbl">Тема:</span>
+      <button id="tLight" aria-pressed="true">светлая</button>
+      <button id="tDark" aria-pressed="false">тёмная</button>
+    </div>
+    <div class="row"><span class="lbl">Правила обложки:</span>
+      <button id="rOn" aria-pressed="true">включены (как будет)</button>
+      <button id="rOff" aria-pressed="false">выключены (как сейчас)</button>
+    </div>
+    <div class="row"><span class="lbl">Ширина окна:</span>
+      <button data-w="1280" aria-pressed="true">1280</button>
+      <button data-w="1024" aria-pressed="false">1024</button>
+      <button data-w="768" aria-pressed="false">768</button>
+      <button data-w="390" aria-pressed="false">390</button>
+    </div>
+    <div class="row">
+      <a class="lnk" href="cover-preview-live.html" target="_blank">макет статьи отдельно</a>
+      <a class="lnk" href="cover-preview-card.html" target="_blank">макет списка отдельно</a>
+      <a class="lnk" href="/blog/nalogovy-vychet-i-dosrochnoe/" target="_blank">как сейчас: статья</a>
+      <a class="lnk" href="/blog/" target="_blank">как сейчас: список</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div>
+    <div class="stage" id="stage"><iframe id="frame" title="Предпросмотр обложки" src="cover-preview-live.html"></iframe></div>
+    <p class="note" id="note"></p>
+  </div>
+</main>
+<script>
+(function () {
+  var frame = document.getElementById('frame');
+  var stage = document.getElementById('stage');
+  var note  = document.getElementById('note');
+  var state = { tab: 'article', b: false, dark: false, rules: true, w: 1280 };
+  if ((new URLSearchParams(location.search).get('tab') || '') === 'card') { state.tab = 'card'; }
+  var els = {};
+  ['tabArticle', 'tabCard', 'vA', 'vB', 'tLight', 'tDark', 'rOn', 'rOff'].forEach(function (id) {
+    els[id] = document.getElementById(id);
+  });
+  var wBtns = Array.prototype.slice.call(document.querySelectorAll('button[data-w]'));
+
+  function src() {
+    if (state.tab === 'card') { return 'cover-preview-card.html'; }
+    return 'cover-preview-live.html' + (state.b ? '?pv=b' : '');
+  }
+  function onOff(btn, on) { btn.setAttribute('aria-pressed', String(on)); }
+  function apply() {
+    stage.style.width = state.w + 'px';
+    frame.style.height = (state.w <= 480 ? 900 : 820) + 'px';
+    onOff(els.tabArticle, state.tab === 'article');
+    onOff(els.tabCard, state.tab === 'card');
+    onOff(els.vA, !state.b);
+    onOff(els.vB, state.b);
+    onOff(els.tLight, !state.dark);
+    onOff(els.tDark, state.dark);
+    onOff(els.rOn, state.rules && state.tab === 'article');
+    onOff(els.rOff, !state.rules && state.tab === 'article');
+    wBtns.forEach(function (b) { onOff(b, parseInt(b.getAttribute('data-w'), 10) === state.w); });
+    els.vA.disabled = els.vB.disabled = (state.tab !== 'article');
+    /* На вкладке списка правила .card-cover уже есть в локальном bundle.css,
+       поэтому переключатель гасим: «как сейчас» смотрим по ссылке на прод-страницу. */
+    els.rOn.disabled = els.rOff.disabled = (state.tab === 'card');
+    note.innerHTML = 'В окне: <code>' + src() + '</code>'
+      + (state.tab === 'article'
+          ? ', вариант <b>' + (state.b ? 'B — 16:9 с обрезкой' : 'A — на всю ширину') + '</b>'
+          : ', карточка статьи получила обложку вместо иконки (правила .card-cover тут берутся из локального bundle.css)')
+      + '. CSS обложки: <b>' + (state.rules ? 'включены' : 'ВЫКЛЮЧЕНЫ (видно, что ломалось без них)') + '</b>'
+      + ', тема: <b>' + (state.dark ? 'тёмная' : 'светлая') + '</b>.';
+  }
+  function applyToFrame() {
+    var d;
+    try { d = frame.contentDocument; } catch (e) { d = null; }
+    if (!d || !d.body) { return; }
+    d.documentElement.setAttribute('data-theme', state.dark ? 'dark' : 'light');
+    if (state.b) { d.body.classList.add('pv-variant-b'); } else { d.body.classList.remove('pv-variant-b'); }
+    var st = d.getElementById('pv-cover-rules');
+    if (st && st.sheet) { st.sheet.disabled = !state.rules; }
+  }
+  function reload() { frame.src = src(); }
+  frame.addEventListener('load', applyToFrame);
+  /* Тему и правила доустанавливаем и после загрузки: скрипты сайта в конце страницы
+     могут переписать их уже после нашего обработчика load. */
+  setInterval(applyToFrame, 250);
+
+  els.tabArticle.onclick = function () { state.tab = 'article'; apply(); reload(); };
+  els.tabCard.onclick    = function () { state.tab = 'card';    state.rules = true; els.rOn.setAttribute('aria-pressed', 'false'); apply(); reload(); };
+  els.vA.onclick         = function () { state.b = false; apply(); reload(); };
+  els.vB.onclick         = function () { state.b = true;  apply(); reload(); };
+  els.tLight.onclick     = function () { state.dark = false; apply(); applyToFrame(); };
+  els.tDark.onclick      = function () { state.dark = true;  apply(); applyToFrame(); };
+  els.rOn.onclick        = function () { state.rules = true;  apply(); applyToFrame(); };
+  els.rOff.onclick       = function () { state.rules = false; apply(); applyToFrame(); };
+  wBtns.forEach(function (b) { b.onclick = function () { state.w = parseInt(b.getAttribute('data-w'), 10); apply(); }; });
+
+  apply();
+  if (state.tab !== 'article') { reload(); }
+})();
+</script>
+</body>
+</html>

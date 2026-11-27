@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Стенд: конвертер изображений (UX)</title>
+<link rel="stylesheet" href="/bundle.css?v=65" />
+<style>
+  body { font-family: Manrope, system-ui, sans-serif; margin: 24px; }
+  main { max-width: 760px; margin: 0 auto; }
+  .ic-app { max-width: 760px; margin: 0px auto; }
+  .ic-hero { margin: 0 0 18px; }
+  .ic-compare { position: relative; border-radius: 18px; overflow: hidden; background: #1e1b2e; border: 1px solid #2c2740; aspect-ratio: 1200 / 630; --p: 50%; touch-action: pan-y; }
+  .ic-cmp-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ic-cmp-after { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--p)) 0 0); }
+  .ic-cmp-div { position: absolute; top: 0; bottom: 0; left: var(--p); width: 2px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .18); pointer-events: none; }
+  .ic-cmp-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background: #fff; color: #111827; display: grid; place-items: center; font-size: 16px; box-shadow: 0 2px 10px rgba(0, 0, 0, .28); }
+  .ic-cmp-badge { position: absolute; top: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(17, 24, 39, .72); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+  .ic-cmp-badge-l { left: 10px; }
+  .ic-cmp-badge-r { right: 10px; }
+  .ic-cmp-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; -webkit-appearance: none; appearance: none; background: transparent; z-index: 3; }
+  .ic-cmp-range:focus-visible { outline: 3px solid #7c3aed; outline-offset: -3px; }
+  .ic-cmp-note { margin: 10px 0 0; font-size: 13.5px; line-height: 1.55; color: #a9a4bb; }
+  .ic-drop { border: 2px dashed #2c2740; border-radius: 20px; padding: 44px 20px; text-align: center; cursor: pointer; background: #1e1b2e; }
+  .ic-drop.is-drag { border-color: #7c3aed; background: rgba(124, 58, 237, .12); }
+  .ic-drop-inner { display: grid; place-items: center; gap: 4px; }
+  .ic-drop-ic { font-size: 42px; line-height: 1; }
+  .ic-drop-title { font-size: 18px; font-weight: 800; margin: 6px 0 0; }
+  .ic-drop-sub { color: #a9a4bb; font-size: 14px; margin: 0 0 12px; }
+  .ic-limits { margin: 10px 0 0; font-size: 13px; color: #a9a4bb; text-align: center; }
+  .ic-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0 0; }
+  .ic-chip { font: 600 13.5px/1 inherit; padding: 9px 14px; border-radius: 999px; border: 1px solid #2c2740; background: #1b1830; color: #f1eef9; cursor: pointer; }
+  .ic-chip:hover { border-color: #7c3aed; }
+  .ic-chip.is-on { background: #7c3aed; border-color: #7c3aed; color: #fff; }
+  .ic-chip:focus-visible { outline: 3px solid rgba(124, 58, 237, .45); outline-offset: 2px; }
+  .ic-chips-hint { flex: 1 1 240px; font-size: 13px; color: #a9a4bb; }
+  .ic-resbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; padding: 12px 16px; border-radius: 14px; background: #7c3aed; color: #fff; }
+  .ic-resbar-txt { font-size: 14px; line-height: 1.35; }
+  .ic-resbar-txt strong { font-weight: 800; }
+  .ic-resbar-pct { color: #e9d5ff; font-weight: 700; }
+  .ic-resbar-btns { display: flex; gap: 8px; }
+  .ic-resbar-all { background: #fff; border-color: #fff; color: #1b1c2e; padding: 9px 16px; font-size: 13.5px; border-radius: 11px; }
+  .ic-resbar-all:hover { background: #f5edff; border-color: #f5edff; }
+  .ic-resbar-all:disabled { opacity: .6; cursor: default; }
+  .ic-resbar-clear { background: transparent; border-color: rgba(255, 255, 255, .55); color: #fff; padding: 9px 14px; font-size: 13.5px; border-radius: 11px; }
+  .ic-resbar-clear:hover { background: rgba(255, 255, 255, .16); border-color: #fff; }
+  .ic-list { margin-top: 10px; display: flex; flex-direction: column; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden auto; max-height: min(60vh, 576px); scrollbar-width: thin; scrollbar-color: #c7c9d9 #f1f2f7; }
+  .ic-list::-webkit-scrollbar { width: 8px; }
+  .ic-list::-webkit-scrollbar-thumb { background: #c7c9d9; border-radius: 999px; }
+  .ic-list::-webkit-scrollbar-track { background: #f1f2f7; }
+  .ic-card { display: flex; align-items: center; gap: 12px; min-height: 68px; padding: 10px 14px; background: #fff; color: #1b1c2e; border: 0; border-top: 1px solid #e5e7eb; border-radius: 0; min-width: 0; }
+  .ic-card:first-child { border-top: 0; }
+  .ic-card:hover { background: #f9fafb; }
+  .ic-card-thumb { flex: none; width: 48px; height: 48px; border-radius: 8px; overflow: hidden; background: #f1f2f7; display: grid; place-items: center; }
+  .ic-card-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ic-thumb-ph { font-size: 20px; opacity: .65; }
+  .ic-card-body { flex: 1 1 auto; min-width: 0; }
+  .ic-name { font-weight: 600; font-size: 14.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #1b1c2e; }
+  .ic-card-meta { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-top: 3px; font-size: 12.5px; color: #6b7280; }
+  .ic-fmt { font-size: 11px; font-weight: 700; letter-spacing: .04em; padding: 2px 8px; border-radius: 999px; color: #fff; background: #6b7280; }
+  .ic-fmt.is-png { background: #2563eb; }
+  .ic-fmt.is-jpg { background: #0d9488; }
+  .ic-fmt.is-webp { background: #7c3aed; }
+  .ic-fmt.is-other { background: #6b7280; }
+  .ic-card-res { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; min-width: 64px; }
+  .ic-save { font-size: 13.5px; font-weight: 800; color: #1b1c2e; }
+  .ic-final { font-size: 12.5px; color: #6b7280; }
+  .ic-card.is-wait .ic-card-res, .ic-card.is-busy .ic-card-res { display: none; }
+  .ic-card-act { flex: none; display: flex; align-items: center; gap: 8px; margin-left: 4px; }
+  .ic-dl { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 11px; border: 1px solid #bfdbfe; background: #dbeafe; color: #2563eb; font-size: 13px; font-weight: 700; white-space: nowrap; text-decoration: none; }
+  .ic-dl.is-jpg { background: #ccfbf1; border-color: #99f6e4; color: #0f766e; }
+  .ic-dl.is-webp { background: #ede9fe; border-color: #ddd6fe; color: #6d28d9; }
+  .ic-dl.is-other { background: #f3f4f6; border-color: #e5e7eb; color: #4b5563; }
+  .ic-dl:hover { filter: brightness(.96); }
+  .ic-dl:focus-visible { outline: 3px solid rgba(124, 58, 237, .45); outline-offset: 2px; }
+  .ic-dl-ic { font-size: 14px; line-height: 1; }
+  .ic-status { font-size: 12.5px; color: #6b7280; }
+  .ic-err { font-size: 12px; font-weight: 700; color: #991b1b; background: #fee2e2; border: 1px solid #fecaca; padding: 5px 9px; border-radius: 8px; }
+  .ic-spin { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #e5e7eb; border-top-color: #7c3aed; display: inline-block; animation: ic-spin .8s linear infinite; }
+  @keyframes ic-spin { to { transform: rotate(360deg); } }
+  .ic-card.is-error { background: #fff7f7; }
+  @media (max-width: 560px) {
+    .ic-resbar { padding: 10px 12px; }
+    .ic-resbar-txt { font-size: 13px; }
+    .ic-resbar-btns { width: 100%; }
+    .ic-resbar-btns .btn { flex: 1 1 auto; justify-content: center; }
+    .ic-card { gap: 10px; padding: 9px 11px; min-height: 64px; }
+    .ic-card-thumb { width: 40px; height: 40px; }
+    .ic-name { font-size: 13.5px; }
+    .ic-card-res { min-width: 54px; }
+    .ic-save { font-size: 12.5px; }
+    .ic-dl { padding: 7px 10px; font-size: 12px; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="ic-app">
+  <section class="ic-hero" aria-label="Пример сжатия">
+    <div class="ic-compare" id="icCompare">
+      <img class="ic-cmp-img" id="cmpBefore" src="/media/uploads/sample-compress-banner.jpg" alt="Фотография до сжатия" decoding="async" />
+      <div class="ic-cmp-after" id="cmpAfterWrap"><img class="ic-cmp-img" id="cmpAfter" alt="Фотография после сжатия" decoding="async" /></div>
+      <div class="ic-cmp-div"><span class="ic-cmp-handle" aria-hidden="true">⇄</span></div>
+      <span class="ic-cmp-badge ic-cmp-badge-l" id="cmpBadgeBefore">ДО · …</span>
+      <span class="ic-cmp-badge ic-cmp-badge-r" id="cmpBadgeAfter">ПОСЛЕ · …</span>
+      <input class="ic-cmp-range" id="cmpRange" type="range" min="0" max="100" step="0.5" value="50" aria-label="Сравнить вес до и после сжатия" />
+    </div>
+    <p class="ic-cmp-note">Подвиньте ползунок — разницы не видно, а вес меньше в разы. «После» считается прямо здесь, в вашем браузере, тем же способом, которым будет сжимать конвертер.</p>
+  </section>
+
+  <div class="ic-drop" id="drop" role="button" tabindex="0" aria-label="Загрузить изображения">
+    <input type="file" id="file" multiple accept="image/*" hidden />
+    <div class="ic-drop-inner">
+      <div class="ic-drop-ic" aria-hidden="true">🖼️</div>
+      <p class="ic-drop-title">Перетащите изображения сюда</p>
+      <p class="ic-drop-sub">или нажмите, чтобы выбрать · можно вставить из буфера — Ctrl+V</p>
+      <button class="btn btn-primary" id="pickBtn" type="button">Выбрать файлы</button>
+    </div>
+  </div>
+  <p class="ic-limits">до 30 файлов за раз · без загрузки на сервер</p>
+
+  <div class="ic-chips" id="fmtChips" role="radiogroup" aria-label="Формат результата">
+    <button type="button" class="ic-chip is-on" role="radio" aria-checked="true" tabindex="0" data-fmt="keep">Не менять</button>
+    <button type="button" class="ic-chip" role="radio" aria-checked="false" tabindex="-1" data-fmt="jpg">JPG</button>
+    <button type="button" class="ic-chip" role="radio" aria-checked="false" tabindex="-1" data-fmt="png">PNG</button>
+    <button type="button" class="ic-chip" role="radio" aria-checked="false" tabindex="-1" data-fmt="webp">WEBP</button>
+    <span class="ic-chips-hint">По умолчанию формат сохраняется. JPG теряет прозрачность, WEBP — самый лёгкий.</span>
+  </div>
+
+  <div class="ic-resbar" id="panel" hidden aria-live="polite">
+    <span class="ic-resbar-txt">Готово: <strong id="panCount">0</strong> файлов · сэкономлено <strong id="panSaved">0 КБ</strong> <span class="ic-resbar-pct" id="panPct"></span></span>
+    <div class="ic-resbar-btns">
+      <button class="btn ic-resbar-all" id="saveAll" type="button" aria-label="Скачать все файлы">Скачать все</button>
+      <button class="btn ic-resbar-clear" id="clearBtn" type="button">Очистить</button>
+    </div>
+  </div>
+
+  <div class="ic-list" id="list"></div>
+</div>
+
+<script type="module">
+  import '/js/convert-image.js';
+</script>
+</body>
+</html>

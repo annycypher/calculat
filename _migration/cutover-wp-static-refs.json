@@ -1,0 +1,1106 @@
+{
+    "generated_at": "2026-11-01T16:56:46+00:00",
+    "base": "http://calcdocwp.local",
+    "pages": [
+        {
+            "type": "home",
+            "url": "/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-600-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/home-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "blog archive",
+            "url": "/blog/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/compressed-e7ae-480.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/compressed-e7ae-768.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/compressed-e7ae.jpg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/vznosy-ip-9973-480.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/vznosy-ip-9973-768.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/media/uploads/vznosy-ip-9973.jpg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/rss.xml",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "blog article",
+            "url": "/blog/avto-osago-kbm/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "calculators archive",
+            "url": "/calculators/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "calculator page",
+            "url": "/calculators/finance/mortgage/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/calc-mortgage.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/print.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "converters archive",
+            "url": "/converters/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "converter page",
+            "url": "/converters/pdf-to-word/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/convert-pdf-docx.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "games archive",
+            "url": "/games/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "generator page",
+            "url": "/generators/contract/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/gen-contract.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/print.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "glossary archive",
+            "url": "/glossary/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/og-glossary_calc_doc.webp",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "glossary term",
+            "url": "/glossary/ndfl.html",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "static page",
+            "url": "/about/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/reviews.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "reviews page",
+            "url": "/reviews/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        },
+        {
+            "type": "404 page",
+            "url": "/this-page-does-not-exist-xyz/",
+            "status": "OK",
+            "assets": [
+                {
+                    "path": "/apple-touch-icon.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/bundle.css",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-16x16.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon-32x32.png",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/favicon.ico",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/manrope-400-cyr.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/fonts/unbounded-600-lat.woff2",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/icons/icon.svg",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/js/ui-bundle.min.js",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/manifest.webmanifest",
+                    "exists": true,
+                    "kind": "STATIC"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.css",
+                    "exists": true,
+                    "kind": "WP"
+                },
+                {
+                    "path": "/wp-content/plugins/calcdoc-core/assets/social-widget.js",
+                    "exists": true,
+                    "kind": "WP"
+                }
+            ]
+        }
+    ],
+    "union": {
+        "/apple-touch-icon.png": "STATIC",
+        "/bundle.css": "STATIC",
+        "/favicon-16x16.png": "STATIC",
+        "/favicon-32x32.png": "STATIC",
+        "/favicon.ico": "STATIC",
+        "/fonts/manrope-400-cyr.woff2": "STATIC",
+        "/fonts/manrope-400-lat.woff2": "STATIC",
+        "/fonts/manrope-600-cyr.woff2": "STATIC",
+        "/fonts/unbounded-600-cyr.woff2": "STATIC",
+        "/fonts/unbounded-600-lat.woff2": "STATIC",
+        "/icons/icon.svg": "STATIC",
+        "/js/calc-mortgage.min.js": "STATIC",
+        "/js/convert-pdf-docx.min.js": "STATIC",
+        "/js/gen-contract.min.js": "STATIC",
+        "/js/home-bundle.min.js": "STATIC",
+        "/js/reviews.js": "STATIC",
+        "/js/ui-bundle.min.js": "STATIC",
+        "/manifest.webmanifest": "STATIC",
+        "/media/uploads/compressed-e7ae-480.webp": "STATIC",
+        "/media/uploads/compressed-e7ae-768.webp": "STATIC",
+        "/media/uploads/compressed-e7ae.jpg": "STATIC",
+        "/media/uploads/vznosy-ip-9973-480.webp": "STATIC",
+        "/media/uploads/vznosy-ip-9973-768.webp": "STATIC",
+        "/media/uploads/vznosy-ip-9973.jpg": "STATIC",
+        "/og-glossary_calc_doc.webp": "STATIC",
+        "/print.css": "STATIC",
+        "/rss.xml": "STATIC",
+        "/wp-content/plugins/calcdoc-core/assets/social-widget.css": "WP",
+        "/wp-content/plugins/calcdoc-core/assets/social-widget.js": "WP"
+    },
+    "missing": []
+}

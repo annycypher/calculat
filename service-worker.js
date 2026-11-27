@@ -11,7 +11,7 @@
 // Версия: меняем строку VERSION при выпуске — старый кэш удаляется сам в activate.
 // 23.09.2026: исправлен порядок clone() в assetStrategy (кэш статики не заполнялся), версия поднята.
 
-const VERSION = 'calcdoc-2026-09-27-5';
+const VERSION = 'calcdoc-2026-11-26-1';
 const OFFLINE = '/offline.html';
 
 /* Оболочка: то, без чего сайт не открыть. Версии (?v=) не указываем — реальные запросы
@@ -28,8 +28,9 @@ const SHELL = [
   '/js/search-index.js', '/js/search-results.min.js'
 ];
 
-/* Куда не лезем вообще: панель, api и служебные папки. */
-const SKIP = ['/admin-panel', '/api/', '/content/', '/backups/', '/sweb-migration/'];
+/* Куда не лезем вообще: панель, api и служебные папки.
+   /admin-panel — локальное имя панели, /_sysudh2xsye — её имя на проде (26.11.2026, пул 2 ТЗ v1.1). */
+const SKIP = ['/admin-panel', '/_sysudh2xsye', '/api/', '/content/', '/backups/', '/sweb-migration/'];
 
 /* Что подхватываем по ходу дела (кэш-первый с тихим обновлением).
    Папок /css/ и /styles/ на сайте нет (стили лежат в корне) — убраны 22.09.2026 как мёртвые. */

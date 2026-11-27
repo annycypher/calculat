@@ -1,4 +1,4 @@
-# cdp-alpha-test.ps1 — прогнать alpha-test.js на живых страницах сайта через DevTools Protocol.
+﻿# cdp-alpha-test.ps1 — прогнать alpha-test.js на живых страницах сайта через DevTools Protocol.
 #
 # Зачем: headless Chrome с --dump-dom отдаёт DOM сразу после загрузки страницы, а --virtual-time-budget
 # прокручивает таймеры мгновенно — асинхронная обработка файла (canvas → toBlob → decode) в такую

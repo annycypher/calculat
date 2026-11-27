@@ -1,0 +1,147 @@
+КЛАССИФИКАЦИЯ URL 2026-10-27 02:03:27
+Уникальных URL: локально 116, прод 116
+Только локально: 0 | Только на проде: 0
+
+== 01 главная (1) ==
+  /
+== 02 список блога (1) ==
+  /blog/
+== 03 статья блога (22) ==
+  /blog/otpusknye/
+  /blog/avto-rashod-topliva/
+  /blog/avto-vladenie/
+  /blog/avto-osago-kbm/
+  /blog/nalogovy-vychet-kvartira/
+  /blog/kak-sostavit-raspisku/
+  /blog/obem-sistemy-otopleniya-raschet/
+  /blog/gidrostrelka-raschet/
+  /blog/teploventilyator-vulkan/
+  /blog/moshchnost-kotla-raschet/
+  /blog/diametr-trub-otopleniya-raschet/
+  /blog/rasshiritelnyy-bak-podbor/
+  /blog/cirkulyacionnyy-nasos-podbor/
+  /blog/neustoyka-alimenty/
+  /blog/sokrashchenie-sroka-ili-platezh/
+  /blog/gibridnaya-strategiya-dosrochnogo/
+  /blog/dosrochno-ili-na-vklad/
+  /blog/kak-oformit-dosrochnoe-pogashenie/
+  /blog/kombinirovannoe-dosrochnoe-pogashenie/
+  /blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/
+  /blog/vznosy-ip-2026/
+  /blog/nalogovy-vychet-i-dosrochnoe/
+== 04 каталог калькуляторов (1) ==
+  /calculators/
+== 05 категория калькуляторов (4) ==
+  /calculators/construction/
+  /calculators/finance/
+  /calculators/auto/
+  /calculators/engineering/
+== 06 калькулятор (29) ==
+  /calculators/finance/tax-freelancer/
+  /calculators/finance/vacation-pay/
+  /calculators/finance/mortgage/
+  /calculators/finance/deposit/
+  /calculators/finance/penalty/
+  /calculators/finance/vat/
+  /calculators/construction/brick/
+  /calculators/finance/alimony/
+  /calculators/construction/wallpaper/
+  /calculators/construction/tile/
+  /calculators/construction/laminate/
+  /calculators/construction/plaster/
+  /calculators/construction/paint/
+  /calculators/finance/credit/
+  /calculators/finance/sick-leave/
+  /calculators/finance/maternity/
+  /calculators/finance/ndfl/
+  /calculators/finance/ip-insurance/
+  /calculators/finance/salary-delay/
+  /calculators/finance/compound-interest/
+  /calculators/finance/average-earnings/
+  /calculators/engineering/otoplenie-obem/
+  /calculators/engineering/gidrostrelka/
+  /calculators/engineering/vulkan/
+  /calculators/auto/fuel/
+  /calculators/auto/ownership/
+  /calculators/auto/osago/
+  /calculators/auto/customs/
+  /calculators/finance/dosrochnoe/
+== 07 каталог конвертеров (1) ==
+  /converters/
+== 08 конвертер единиц (1) ==
+  /converters/unit-converter/
+== 09 pSEO-пара единиц (20) ==
+  /converters/unit-converter/kilogrammy-v-funty/
+  /converters/unit-converter/funty-v-kilogrammy/
+  /converters/unit-converter/kilometry-v-mili/
+  /converters/unit-converter/mili-v-kilometry/
+  /converters/unit-converter/santimetry-v-dyuymy/
+  /converters/unit-converter/dyuymy-v-santimetry/
+  /converters/unit-converter/metry-v-futy/
+  /converters/unit-converter/futy-v-metry/
+  /converters/unit-converter/celsiy-v-farengeyt/
+  /converters/unit-converter/farengeyt-v-celsiy/
+  /converters/unit-converter/milligrammy-v-grammy/
+  /converters/unit-converter/milligrammy-v-kilogrammy/
+  /converters/unit-converter/milligrammy-v-tonny/
+  /converters/unit-converter/milligrammy-v-uncii/
+  /converters/unit-converter/milligrammy-v-funty/
+  /converters/unit-converter/grammy-v-milligrammy/
+  /converters/unit-converter/grammy-v-tonny/
+  /converters/unit-converter/grammy-v-funty/
+  /converters/unit-converter/kilogrammy-v-milligrammy/
+  /converters/unit-converter/kilogrammy-v-tonny/
+== 10 конвертер (7) ==
+  /converters/image-converter/
+  /converters/csv-to-xlsx/
+  /converters/pdf-to-word/
+  /converters/ocr/
+  /converters/dadata/
+  /converters/qr-generator/
+  /converters/seo-translit/
+== 11 каталог генераторов (1) ==
+  /generators/
+== 12 генератор (7) ==
+  /generators/power-of-attorney/
+  /generators/contract/
+  /generators/leave-request/
+  /generators/resume/
+  /generators/invoice/
+  /generators/report/
+  /generators/auto/
+== 13 каталог игр (1) ==
+  /games/
+== 14 игра (3) ==
+  /games/2048/
+  /games/bubble/
+  /games/water/
+== 15 каталог глоссария (1) ==
+  /glossary/
+== 16 термин глоссария (10) ==
+  /glossary/effektivnaya-stavka.html
+  /glossary/slozhnyy-procent.html
+  /glossary/pervonachalnyy-vznos.html
+  /glossary/psk-polnaya-stoimost-kredita.html
+  /glossary/nalogovyy-vychet.html
+  /glossary/ndfl.html
+  /glossary/klyuchevaya-stavka-cb.html
+  /glossary/kapitalizaciya-procentov.html
+  /glossary/differencirovannyy-platezh.html
+  /glossary/annuitetnyy-platezh.html
+== 17 инфо-страница (6) ==
+  /contact/
+  /reviews/
+  /privacy/
+  /generators/auto/raspiska/
+  /about/
+  /popular/
+
+ДИФ sitemap.xml: строк локально 640, на проде 640
+  строка 59
+    локал: <lastmod>2026-10-21</lastmod>
+    прод : <lastmod>2026-10-22</lastmod>
+  расходящихся строк всего: 1
+
+Порядок URL в sitemap.xml локально vs прод (первые расхождения по составу):
+  есть локально, нет на проде: нет
+  есть на проде, нет локально: нет

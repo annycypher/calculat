@@ -9,18 +9,22 @@
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!--EDIT:title--><title>Глоссарий CalcDoc — денежные термины простыми словами</title><!--/EDIT:title-->
-  <!--EDIT:description--><meta name="description" content="Глоссарий CalcDoc: аннуитетный и дифференцированный платёж, капитализация процентов, эффективная ставка, ПСК, первоначальный взнос, налоговый вычет, НДФЛ и другие термины — простыми словами, с примерами и ссылками на калькуляторы." /><!--/EDIT:description-->
+    <!--EDIT:title--><title>Глоссарий — финансовые термины простыми словами | CalcDoc</title><!--/EDIT:title-->
+  <!--EDIT:description--><meta name="description" content="Аннуитет и дифференцированный платёж, капитализация, эффективная ставка, ПСК, НДФЛ, вычеты — простыми словами, с примерами и ссылками на калькуляторы." /><!--/EDIT:description-->
   <link rel="canonical" href="https://calc-doc.ru/glossary/" />
   <meta name="robots" content="index, follow" />
   <!--EDIT:og-->
-  <meta property="og:title" content="Глоссарий CalcDoc — денежные термины простыми словами" />
-  <meta property="og:description" content="Глоссарий CalcDoc: аннуитетный и дифференцированный платёж, капитализация процентов, эффективная ставка, ПСК, первоначальный взнос, налоговый вычет, НДФЛ и другие термины — простыми словами, с примерами и ссылками на калькуляторы." />
+  <meta property="og:title" content="Глоссарий — финансовые термины простыми словами | CalcDoc" />
+  <meta property="og:description" content="Аннуитет и дифференцированный платёж, капитализация, эффективная ставка, ПСК, НДФЛ, вычеты — простыми словами, с примерами и ссылками на калькуляторы." />
+  <meta property="og:image" content="https://calc-doc.ru/og-glossary_calc_doc.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Глоссарий CalcDoc — финансовые термины простыми словами" />
 <!--/EDIT:og-->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CalcDoc" />
   <meta property="og:url" content="https://calc-doc.ru/glossary/" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
 <link rel="manifest" href="/manifest.webmanifest" />
     <style>
       /* @font-face инлайном — вместо внешнего файла шрифтов: убирает цепочку HTML → CSS → woff2 (Lighthouse: 937 мс). Начертаний девять — все сохранены. */
@@ -53,12 +57,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .section { padding: 48px 0px; }
 .section-title { font-size: clamp(22px, 3vw, 32px); margin: 0px 0px 24px; letter-spacing: -0.02em; }
 html.calcdoc-consent .cookie-banner{display:none!important}
-.cookie-banner { position: fixed; left: 0px; right: 0px; bottom: 0px; z-index: 1000; background: var(--card-bg); color: var(--text); border-top: 1px solid var(--border); box-shadow: rgba(0, 0, 0, 0.08) 0px -6px 24px; padding: 10px 14px !important; }
-.cookie-banner .container { display: flex; align-items: center; gap: 12px !important; flex-wrap: nowrap !important; justify-content: flex-start !important; padding: 0 !important; }
-.cookie-banner .cookie-text { margin: 0px; font-size: 13px; color: var(--text-muted); line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1 1 auto; }
+.cookie-banner { position: fixed; left: 0px; right: 0px; bottom: 0px; z-index: 1000; background: var(--card-bg); color: var(--text); border-top: 1px solid var(--border); box-shadow: rgba(0, 0, 0, 0.08) 0px -6px 24px; padding: 14px 20px; }
+.cookie-banner .container { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+.cookie-banner p { margin: 0px; font-size: 14px; color: var(--text-muted); max-width: 720px; }
 .cookie-banner a { color: var(--primary); text-decoration: underline; }
-.cookie-actions { display: flex; gap: 10px; flex-wrap: nowrap; flex-shrink: 0; }
-.cookie-actions .btn { padding: 8px 14px !important; font-size: 13px !important; white-space: nowrap; flex-shrink: 0; }
+.cookie-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.cookie-actions .btn { padding: 9px 16px; font-size: 14px; }
 .tool-hero { padding: 40px 0px 8px; }
 .tool-hero h1 { margin: 0px 0px 12px; letter-spacing: -0.02em; }
 .breadcrumbs { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
@@ -70,7 +74,7 @@ html.calcdoc-consent .cookie-banner{display:none!important}
 .act-btn svg { width: 20px; height: 20px; }
 @media (max-width: 640px){.action-bar { flex-direction: row; right: 12px; bottom: 12px; }}
 header.app-header { --htxt: #f1eef9; --hmut: #9a92b0; --hvio: #a78bfa; --hline: rgba(255, 255, 255, .11); --hline-2: rgba(255, 255, 255, .22); --hglass: rgba(255, 255, 255, .05); --hglass-2: rgba(255, 255, 255, .08); position: sticky; top: 0px; z-index: 50; background: rgba(11, 9, 19, 0.72); backdrop-filter: blur(16px); border-bottom: 1px solid var(--hline); color: var(--htxt); transition: background 0.3s, border-color 0.3s; }
-header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1180px; margin: 0px auto; padding: 0px 24px; height: 76px; }
+header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1120px; margin: 0px auto; padding: 0px 24px; height: 76px; }
 header.app-header .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--htxt); }
 header.app-header .logo-mark { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(139, 92, 246, 0.16); border: 1px solid rgba(167, 139, 250, 0.35); color: var(--hvio); }
 header.app-header .logo-mark svg { display: block; width: 20px; height: 20px; }
@@ -96,7 +100,7 @@ header.app-header .search-input { width: 150px; padding: 7px 12px 7px 30px; bord
 header.app-header .head-cta #installBtn svg, header.app-header .header-actions #installBtn svg { display: block; width: 20px; height: 20px; }
 :root[data-theme="light"] header.app-header .head-cta #installBtn, :root[data-theme="light"] header.app-header .header-actions #installBtn { background: var(--hglass); border-color: var(--hline); color: var(--hvio); }
 </style>
-<link rel="stylesheet" href="/bundle.css?v=62" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=62" /></noscript>
+<link rel="stylesheet" href="/bundle.css?v=65" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=65" /></noscript>
   <meta name="theme-color" content="#6d5dfc" />
     <!-- Yandex.Metrika counter -->
   <script type="text/javascript">
@@ -111,9 +115,20 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/112558731" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
+<!--SETTINGS:metrika-->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+ym(112558731, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112558731" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!--/SETTINGS:metrika-->
 </head>
 <body>
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><p>Мы используем cookie и обезличенные технологии для работы сайта (тема, настройки) и, при включении, для аналитики и рекламы. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="/privacy/" target="_blank" rel="noopener">политикой конфиденциальности</a>.</p><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button><a class="btn btn-ghost" href="/privacy/">Подробнее</a></div></div></div>
   <header class="site-header app-header">
     <div class="container header-inner">
       <a class="logo" href="/" aria-label="CalcDoc — на главную">
@@ -138,8 +153,8 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-link" href="/generators/">Генераторы</a>
-          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Генераторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
           <div class="nav-panel" id="navFiles">
             <a href="/generators/auto/">Автомобильные</a>
             <a href="/generators/auto/raspiska/">Расписка</a>
@@ -149,7 +164,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
             <a href="/generators/power-of-attorney/">Доверенность</a>
             <a href="/generators/report/">Отчёт</a>
             <a href="/generators/resume/">Резюме</a>
-            <a class="nav-all" href="/generators/">Все генераторы</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
           </div>
         </div>
         <div class="nav-item">
@@ -188,12 +203,15 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </header>
     <main>
-<style>.glossary-abc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.glossary-chip{display:inline-block;min-width:34px;text-align:center;padding:6px 10px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none}.glossary-letter{margin:18px 0 6px;font-size:20px}.glossary-list{margin:0 0 14px;padding-left:20px}.glossary-list li{margin:4px 0}.glossary-note{color:var(--text-muted);font-size:14px}</style>
+<style>.glossary-abc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.glossary-chip{display:inline-block;min-width:34px;text-align:center;padding:6px 10px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none}.glossary-letter{margin:18px 0 6px;font-size:20px}.glossary-list{margin:0 0 14px;padding-left:20px}.glossary-list li{margin:4px 0}.glossary-note{color:var(--text-muted);font-size:14px}.glossary-banner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:var(--shadow)}</style>
 <div class="container tool-hero">
   <nav class="breadcrumbs"><a href="/">Главная</a> / Глоссарий</nav>
   <h1>Глоссарий CalcDoc</h1>
   <p class="tool-meta">Денежные термины простыми словами: что значит, откуда берётся, как влияет на расчёт. У каждого термина — пример на числах и ссылка на калькулятор, где это видно на своём случае.</p>
-  <!--EDIT:updated--><p class="tool-meta" style="margin-top:6px">Обновлено: 24 сентября 2026</p><!--/EDIT:updated-->
+  <!--EDIT:updated--><p class="tool-meta" style="margin-top:6px">Обновлено: 27 октября 2026</p><!--/EDIT:updated-->
+</div>
+<div class="container section" style="padding-top:8px">
+  <img class="glossary-banner" src="/og-glossary_calc_doc.webp" alt="Глоссарий CalcDoc — финансовые термины простыми словами" width="1200" height="630" loading="lazy" />
 </div>
 <!--SLOT:banner-top-->
 <!--/SLOT:banner-top-->
@@ -227,15 +245,11 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
 <ul class="glossary-list">
   <li><a href="/glossary/slozhnyy-procent.html">Сложный процент</a> — Начисление процентов не только на исходную сумму, но и на уже накопленные проценты — деньги растут быстрее.</li>
 </ul>
-  <h3 class="glossary-letter" id="letter-Т">Т</h3>
-<ul class="glossary-list">
-  <li><a href="/glossary/test-termin.html">Тестовый термин</a> — Короткое определение для теста.</li>
-</ul>
   <h3 class="glossary-letter" id="letter-Э">Э</h3>
 <ul class="glossary-list">
   <li><a href="/glossary/effektivnaya-stavka.html">Эффективная ставка</a> — Настоящая доходность вклада в процентах годовых — с учётом капитализации и всех условий.</li>
 </ul>
-  <p class="glossary-note">Всего терминов: 11. Глоссарий пополняется: если нужного слова нет, напишите через <a href="/contact/">страницу контактов</a>.</p>
+  <p class="glossary-note">Всего терминов: 10. Глоссарий пополняется: если нужного слова нет, напишите через <a href="/contact/">страницу контактов</a>.</p>
 </div>
 <!--SLOT:banner-footer-->
 <!--/SLOT:banner-footer-->
@@ -246,7 +260,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <div class="container footer-inner">
       <nav class="footer-nav" aria-label="Разделы сайта">
         <a href="/calculators/">Калькуляторы</a>
-        <a href="/generators/">Генераторы</a>
+        <a href="/generators/">Документы</a>
         <a href="/converters/">Конвертеры</a>
         <a href="/blog/">Статьи и инструкции</a>
         <a href="/reviews/">Отзывы</a>
@@ -262,12 +276,10 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </footer>
 
-  <script defer src="/js/ui-bundle.min.js?v=55"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTermSet","name":"Глоссарий CalcDoc","url":"https://calc-doc.ru/glossary/","hasDefinedTerm":[{"@type":"DefinedTerm","name":"Аннуитетный платёж","description":"Равные платежи по кредиту: каждый месяц одна и та же сумма, внутри которой проценты и возврат долга.","url":"https://calc-doc.ru/glossary/annuitetnyy-platezh.html"},{"@type":"DefinedTerm","name":"Дифференцированный платёж","description":"Способ погашения, при котором долг гасится равными частями, поэтому платёж с каждым месяцем уменьшается.","url":"https://calc-doc.ru/glossary/differencirovannyy-platezh.html"},{"@type":"DefinedTerm","name":"Капитализация процентов","description":"Прибавление процентов к вкладу, после чего они тоже начинают приносить доход — «процент на процент».","url":"https://calc-doc.ru/glossary/kapitalizaciya-procentov.html"},{"@type":"DefinedTerm","name":"Ключевая ставка ЦБ","description":"Процент, под который Центральный банк даёт деньги банкам — от него зависят ставки по вкладам и кредитам.","url":"https://calc-doc.ru/glossary/klyuchevaya-stavka-cb.html"},{"@type":"DefinedTerm","name":"НДФЛ","description":"Налог на доходы физических лиц: обычно 13% с зарплаты, а с высоких доходов — по повышенной ставке.","url":"https://calc-doc.ru/glossary/ndfl.html"},{"@type":"DefinedTerm","name":"Налоговый вычет","description":"Возврат части уплаченного НДФЛ: за покупку жилья — до 260 000 ₽, за проценты по ипотеке — до 390 000 ₽.","url":"https://calc-doc.ru/glossary/nalogovyy-vychet.html"},{"@type":"DefinedTerm","name":"ПСК — полная стоимость кредита","description":"Все расходы по кредиту, пересчитанные в проценты годовых: ставка плюс страховки, комиссии и сборы.","url":"https://calc-doc.ru/glossary/psk-polnaya-stoimost-kredita.html"},{"@type":"DefinedTerm","name":"Первоначальный взнос","description":"Часть стоимости жилья, которую покупатель платит своими деньгами — от неё зависит сумма кредита и часто ставка.","url":"https://calc-doc.ru/glossary/pervonachalnyy-vznos.html"},{"@type":"DefinedTerm","name":"Сложный процент","description":"Начисление процентов не только на исходную сумму, но и на уже накопленные проценты — деньги растут быстрее.","url":"https://calc-doc.ru/glossary/slozhnyy-procent.html"},{"@type":"DefinedTerm","name":"Тестовый термин","description":"Короткое определение для теста.","url":"https://calc-doc.ru/glossary/test-termin.html"},{"@type":"DefinedTerm","name":"Эффективная ставка","description":"Настоящая доходность вклада в процентах годовых — с учётом капитализации и всех условий.","url":"https://calc-doc.ru/glossary/effektivnaya-stavka.html"}]}</script>
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTermSet","name":"Глоссарий CalcDoc","url":"https://calc-doc.ru/glossary/","hasDefinedTerm":[{"@type":"DefinedTerm","name":"Аннуитетный платёж","description":"Равные платежи по кредиту: каждый месяц одна и та же сумма, внутри которой проценты и возврат долга.","url":"https://calc-doc.ru/glossary/annuitetnyy-platezh.html"},{"@type":"DefinedTerm","name":"Дифференцированный платёж","description":"Способ погашения, при котором долг гасится равными частями, поэтому платёж с каждым месяцем уменьшается.","url":"https://calc-doc.ru/glossary/differencirovannyy-platezh.html"},{"@type":"DefinedTerm","name":"Капитализация процентов","description":"Прибавление процентов к вкладу, после чего они тоже начинают приносить доход — «процент на процент».","url":"https://calc-doc.ru/glossary/kapitalizaciya-procentov.html"},{"@type":"DefinedTerm","name":"Ключевая ставка ЦБ","description":"Процент, под который Центральный банк даёт деньги банкам — от него зависят ставки по вкладам и кредитам.","url":"https://calc-doc.ru/glossary/klyuchevaya-stavka-cb.html"},{"@type":"DefinedTerm","name":"НДФЛ","description":"Налог на доходы физических лиц: обычно 13% с зарплаты, а с высоких доходов — по повышенной ставке.","url":"https://calc-doc.ru/glossary/ndfl.html"},{"@type":"DefinedTerm","name":"Налоговый вычет","description":"Возврат части уплаченного НДФЛ: за покупку жилья — до 260 000 ₽, за проценты по ипотеке — до 390 000 ₽.","url":"https://calc-doc.ru/glossary/nalogovyy-vychet.html"},{"@type":"DefinedTerm","name":"ПСК — полная стоимость кредита","description":"Все расходы по кредиту, пересчитанные в проценты годовых: ставка плюс страховки, комиссии и сборы.","url":"https://calc-doc.ru/glossary/psk-polnaya-stoimost-kredita.html"},{"@type":"DefinedTerm","name":"Первоначальный взнос","description":"Часть стоимости жилья, которую покупатель платит своими деньгами — от неё зависит сумма кредита и часто ставка.","url":"https://calc-doc.ru/glossary/pervonachalnyy-vznos.html"},{"@type":"DefinedTerm","name":"Сложный процент","description":"Начисление процентов не только на исходную сумму, но и на уже накопленные проценты — деньги растут быстрее.","url":"https://calc-doc.ru/glossary/slozhnyy-procent.html"},{"@type":"DefinedTerm","name":"Эффективная ставка","description":"Настоящая доходность вклада в процентах годовых — с учётом капитализации и всех условий.","url":"https://calc-doc.ru/glossary/effektivnaya-stavka.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-doc.ru/"},{"@type":"ListItem","position":2,"name":"Глоссарий","item":"https://calc-doc.ru/glossary/"}]}</script>
   </body>
 </html>
-
-
 
 

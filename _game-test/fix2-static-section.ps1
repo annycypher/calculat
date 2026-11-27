@@ -1,4 +1,4 @@
-# fix2-static-section.ps1 - vstavit staticheskuyu sektsiyu «Drugie instrumenty» pered futerom
+﻿# fix2-static-section.ps1 - vstavit staticheskuyu sektsiyu «Drugie instrumenty» pered futerom
 # vo vse 96 stranits (per-page minus svoy chip = ispravlen bug samovklyucheniya).
 # Chistyi ASCII (kirillitsa/emoji iz kodov i dannyh ui.js) - chtoby PS 5.1 ne iskazil.
 $ErrorActionPreference = 'Stop'

@@ -1,4 +1,4 @@
-# fix2g-banner-compact-v3.ps1 - Fix 2g v3: text fills available width (no premature ellipsis).
+﻿# fix2g-banner-compact-v3.ps1 - Fix 2g v3: text fills available width (no premature ellipsis).
 # v2 (space-between + min-width:0) shrank .cookie-text too much: at 360px clientW=185
 # though 221px free -> "Подробнее" got clipped. v3: drop space-between, text flex:1 1 auto.
 $ErrorActionPreference = 'Stop'

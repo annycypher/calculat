@@ -9,13 +9,13 @@
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!--EDIT:title--><title>Счёт на оплату — выставить онлайн с QR | CalcDoc</title><!--/EDIT:title-->
-  <!--EDIT:description--><meta name="description" content="Счёт на оплату онлайн: реквизиты, позиции с авторасчётом суммы, НДС и QR-код для оплаты. Заполните форму и скачайте счёт в PDF — бесплатно и без регистрации." /><!--/EDIT:description-->
+  <!--EDIT:title--><title>Счёт на оплату онлайн — образец 2026, PDF с QR-кодом</title><!--/EDIT:title-->
+  <!--EDIT:description--><meta name="description" content="Счёт на оплату: заполните реквизиты и позиции — сумма и НДС посчитаются сами. Скачайте PDF с QR-кодом для оплаты. Бесплатно, без регистрации." /><!--/EDIT:description-->
   <link rel="canonical" href="https://calc-doc.ru/generators/invoice/" />
   <meta name="robots" content="index, follow" />
   <!--EDIT:og-->
-  <meta property="og:title" content="Генератор счёта на оплату — CalcDoc" />
-  <meta property="og:description" content="Соберите счёт с реквизитами, позициями и QR-кодом для оплаты." />
+  <meta property="og:title" content="Счёт на оплату онлайн — образец 2026, PDF с QR-кодом" />
+  <meta property="og:description" content="Счёт на оплату: заполните реквизиты и позиции — сумма и НДС посчитаются сами. Скачайте PDF с QR-кодом для оплаты. Бесплатно, без регистрации." />
 <!--/EDIT:og-->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CalcDoc" />
@@ -83,7 +83,7 @@ html.calcdoc-consent .cookie-banner{display:none!important}
 .act-btn svg { width: 20px; height: 20px; }
 @media (max-width: 640px){.action-bar { flex-direction: row; right: 12px; bottom: 12px; }}
 header.app-header { --htxt: #f1eef9; --hmut: #9a92b0; --hvio: #a78bfa; --hline: rgba(255, 255, 255, .11); --hline-2: rgba(255, 255, 255, .22); --hglass: rgba(255, 255, 255, .05); --hglass-2: rgba(255, 255, 255, .08); position: sticky; top: 0px; z-index: 50; background: rgba(11, 9, 19, 0.72); backdrop-filter: blur(16px); border-bottom: 1px solid var(--hline); color: var(--htxt); transition: background 0.3s, border-color 0.3s; }
-header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1180px; margin: 0px auto; padding: 0px 24px; height: 76px; }
+header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1120px; margin: 0px auto; padding: 0px 24px; height: 76px; }
 header.app-header .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--htxt); }
 header.app-header .logo-mark { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(139, 92, 246, 0.16); border: 1px solid rgba(167, 139, 250, 0.35); color: var(--hvio); }
 header.app-header .logo-mark svg { display: block; width: 20px; height: 20px; }
@@ -110,7 +110,7 @@ header.app-header .search-input { width: 150px; padding: 7px 12px 7px 30px; bord
 header.app-header .head-cta #installBtn svg, header.app-header .header-actions #installBtn svg { display: block; width: 20px; height: 20px; }
 :root[data-theme="light"] header.app-header .head-cta #installBtn, :root[data-theme="light"] header.app-header .header-actions #installBtn { background: var(--hglass); border-color: var(--hline); color: var(--hvio); }
 </style>
-<link rel="stylesheet" href="/bundle.css?v=62" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=62" /></noscript>
+<link rel="stylesheet" href="/bundle.css?v=66" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=66" /></noscript>
   <meta name="theme-color" content="#6d5dfc" />
   <script type="application/ld+json">
   {
@@ -119,6 +119,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     "name": "Генератор счёта на оплату",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
+    "dateModified": "2026-10-27",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" }
   }
   </script>
@@ -143,7 +144,9 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
       { "@type": "Question", "name": "Какие реквизиты нужны, чтобы счёт приняли к оплате?", "acceptedAnswer": { "@type": "Answer", "text": "Получателю — наименование или ФИО, ИНН, КПП для организаций, название банка, БИК, расчётный и корреспондентский счёт. Плательщику — название или ФИО, ИНН и адрес. Без корректного БИК и номера счёта платёж либо не уйдёт, либо вернётся с уточнением." } },
       { "@type": "Question", "name": "Обязателен ли счёт, если есть договор?", "acceptedAnswer": { "@type": "Answer", "text": "Нет, оплата может идти по договору: счёт — это удобная «инструкция по оплате», а не обязательный первичный документ. Но на практике счёт упрощает работу бухгалтерии: в нём собраны реквизиты, суммы и основание платежа, поэтому его чаще просят вместе с договором." } },
       { "@type": "Question", "name": "Можно ли принять НДС к вычету по счёту на оплату?", "acceptedAnswer": { "@type": "Answer", "text": "Нет. Для вычета нужен счёт-фактура или УПД с выделенной суммой налога и корректными реквизитами, а также подтверждение принятия товаров или услуг. Счёт на оплату для вычета не подходит: он фиксирует намерение заплатить, а не факт сделки." } },
-      { "@type": "Question", "name": "Как исправить ошибку в уже отправленном счёте?", "acceptedAnswer": { "@type": "Answer", "text": "Выставьте счёт заново с тем же номером и пометкой «взамен ранее направленного» либо присвойте новый номер и укажите, что предыдущий аннулируется. Если оплата уже прошла, напишите письмо контрагенту с просьбой уточнить платёж — так бухгалтерии проще сверить поступления." } }
+      { "@type": "Question", "name": "Как исправить ошибку в уже отправленном счёте?", "acceptedAnswer": { "@type": "Answer", "text": "Выставьте счёт заново с тем же номером и пометкой «взамен ранее направленного» либо присвойте новый номер и укажите, что предыдущий аннулируется. Если оплата уже прошла, напишите письмо контрагенту с просьбой уточнить платёж — так бухгалтерии проще сверить поступления." } },
+      { "@type": "Question", "name": "счёт от самозанятого без ндс", "acceptedAnswer": { "@type": "Answer", "text": "Счёт от самозанятого без НДС — платёжный документ, в котором налог не выделяется, потому что самозанятые не платят НДС. В счёте указывают реквизиты исполнителя, заказчика, услуги и сумму, а чек из приложения «Мой налог» формируется отдельно после оплаты. Сделать это по вашим данным можно через генератор счёта." } },
+      { "@type": "Question", "name": "Как выставить счёт с QR-кодом онлайн?", "acceptedAnswer": { "@type": "Answer", "text": "Счёт на оплату собирается из реквизитов исполнителя и заказчика, перечня позиций и итоговой суммы с НДС. QR-код в счёте шифрует платёжные реквизиты, чтобы банк подставил их в платёжку автоматически, без ручного ввода номера и суммы. Заполните форму ниже — генератор соберёт документ и скачает готовый PDF с QR-кодом." } }
     ]
   }
   </script>
@@ -188,8 +191,8 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-link" href="/generators/">Генераторы</a>
-          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Генераторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
           <div class="nav-panel" id="navFiles">
             <a href="/generators/auto/">Автомобильные</a>
             <a href="/generators/auto/raspiska/">Расписка</a>
@@ -199,7 +202,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
             <a href="/generators/power-of-attorney/">Доверенность</a>
             <a href="/generators/report/">Отчёт</a>
             <a href="/generators/resume/">Резюме</a>
-            <a class="nav-all" href="/generators/">Все генераторы</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
           </div>
         </div>
         <div class="nav-item">
@@ -240,11 +243,15 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
 
   <main>
     <div class="container tool-hero">
-      <nav class="breadcrumbs"><a href="/">Главная</a> / <a href="/generators/">Генераторы</a> / Счёт на оплату</nav>
+      <nav class="breadcrumbs"><a href="/">Главная</a> / <a href="/generators/">Документы</a> / Счёт на оплату</nav>
       <h1>Генератор счёта на оплату</h1>
-      <p class="tool-meta">Заполните реквизиты и позиции — получите готовый счёт с QR-кодом, который можно скачать в PDF.</p>
+      <p class="tool-meta">Генератор счёта: заполните реквизиты и позиции — получите готовый счёт с QR-кодом, который можно скачать в PDF.</p>
     </div>
-    <!--SLOT:banner-top-->
+    <div class="container section" id="korotko-otvet">
+  <h2 class="section-title">Коротко: ответ</h2>
+  <p>Счёт на оплату собирается из реквизитов исполнителя и заказчика, перечня позиций и итоговой суммы с НДС. QR-код в счёте шифрует платёжные реквизиты, чтобы банк подставил их в платёжку автоматически, без ручного ввода номера и суммы. Заполните форму ниже — генератор соберёт документ и скачает готовый PDF с QR-кодом.</p>
+</div>
+<!--SLOT:banner-top-->
     <!--/SLOT:banner-top-->
     <!--SLOT:ads-top-->
     <!--/SLOT:ads-top-->
@@ -352,7 +359,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
         <!--EDIT:seo-->
         <span class="eyebrow">Счёт</span>
         <h2>Генератор счёта на оплату: реквизиты, позиции и QR-код</h2>
-        <!--EDIT:updated--><p class="tool-meta">Обновлено: 16 сентября 2026</p><!--/EDIT:updated-->
+        <!--EDIT:updated--><p class="tool-meta">Обновлено: 27 октября 2026</p><!--/EDIT:updated-->
         <p>Генератор формирует <strong>счёт на оплату</strong> со всеми реквизитами, таблицей позиций и QR-кодом для банковского приложения. Заполняете данные исполнителя и заказчика, добавляете строки товаров или услуг — счёт собирается рядом с формой, а кнопка «Скачать в PDF» сохраняет его через печать.</p>
         <p>QR-код рисуется локальной библиотекой прямо в браузере: реквизиты и суммы не уходят на сторонние сервисы. Это удобно для бухгалтерии, фрилансеров и небольших компаний, которые выставляют счёта вручную.</p>
 
@@ -391,6 +398,35 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           <li><strong>QR-код</strong> — ускоряет оплату: банковское приложение считывает реквизиты и сумму и подставляет их в платёж. Сумму всё равно проверяйте на экране перед подтверждением.</li>
           <li><strong>Ошибки в реквизитах</strong> — самая частая причина возвратов: сверьте ИНН, БИК и номер расчётного счёта с документами банка, а не с прошлогодним файлом.</li>
         </ul>
+        <span class="eyebrow">Основы</span>
+        <h2>Что такое счёт на оплату и когда он нужен</h2>
+        <p>Счёт на оплату — документ, по которому покупатель перечисляет деньги продавцу. Он не заменяет первичные документы (накладную, акт, УПД), но фиксирует реквизиты, сумму и основание платежа.</p>
+        <p>Счёт нужен при оплате по безналу: в нём указывают продавца и покупателя, банковские реквизиты, состав услуги или товара, сумму и НДС. QR-код в счёте ускоряет оплату из приложения банка — достаточно отсканировать его телефоном.</p>
+        <p>Генератор собирает счёт с вашими реквизитами и автоматическим QR-кодом; готовый документ скачивается в PDF.</p>
+
+        <span class="eyebrow">Виды</span>
+        <h2>Виды счетов</h2>
+        <table class="seo-table">
+          <thead><tr><th>Вид</th><th>Когда применяется</th><th>Особенности</th></tr></thead>
+          <tbody>
+            <tr><td>Счёт на оплату (обычный)</td><td>Продавец выставляет покупателю</td><td>Реквизиты, сумма, НДС; QR-код для оплаты</td></tr>
+            <tr><td>Счёт с НДС</td><td>Продавец на общей системе (ОСНО)</td><td>НДС выделен строкой; для вычета покупателю нужен УПД или акт</td></tr>
+            <tr><td>Счёт без НДС</td><td>Продавец на УСН или самозанятый</td><td>Пометка «НДС не облагается» и основание</td></tr>
+            <tr><td>Счёт на предоплату</td><td>Авансовый платёж по договору</td><td>Указывают сумму аванса и ссылку на договор</td></tr>
+          </tbody>
+        </table>
+        <p class="hint">Генератор на этой странице собирает счёт на оплату с реквизитами сторон, позициями и QR-кодом. Сумму налога удобно посчитать заранее — ссылка на калькулятор НДС ниже.</p>
+
+        <span class="eyebrow">Ошибки</span>
+        <h2>Частые ошибки</h2>
+        <ul>
+          <li><strong>Нет номера и даты.</strong> Счёт без номера и даты тяжело связать с оплатой и договором — заполняйте оба поля.</li>
+          <li><strong>Ошибки в реквизитах.</strong> Неверный ИНН, КПП или расчётный счёт приведёт к возврату платежа — сверяйте данные с документами.</li>
+          <li><strong>НДС не выделен.</strong> Плательщику НДС нужен корректно выделенный налог, иначе возможны споры с вычетом.</li>
+          <li><strong>Счёт без основания.</strong> При работе по договору указывайте его номер и дату — это упрощает сверку и оплату.</li>
+        </ul>
+        <p>Счёт — не единственный документ сделки: после оплаты нужны закрывающие документы (акт, УПД, накладная), которые подтверждают, что услуга оказана или товар отгружен. Храните счёт вместе с договором и платёжным поручением — так проще пройти сверку и обосновать расходы. Если сумма или позиции изменились, выставляйте новый счёт, а прежний помечайте как недействительный.</p>
+        <p>Смежные инструменты: <a href="/generators/contract/">договор оказания услуг</a>, <a href="/calculators/finance/vat/">калькулятор НДС</a> и <a href="/generators/report/">генератор PDF-отчёта</a> — чтобы закрыть сделку документами.</p>
     <!--SLOT:banner-mid-->
     <!--/SLOT:banner-mid-->
     <!--SLOT:ads-mid-->
@@ -429,6 +465,14 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           <summary>Как исправить ошибку в уже отправленном счёте?</summary>
           <div class="seo-faq-b"><p>Выставьте счёт заново с тем же номером и пометкой «взамен ранее направленного» либо присвойте новый номер и укажите, что предыдущий аннулируется. Если оплата уже прошла, напишите письмо контрагенту с просьбой уточнить платёж — так бухгалтерии проще сверить поступления.</p></div>
         </details>
+<details class="seo-faq">
+<summary>счёт от самозанятого без ндс</summary>
+<div class="seo-faq-b"><p>Счёт от самозанятого без НДС — платёжный документ, в котором налог не выделяется, потому что самозанятые не платят НДС. В счёте указывают реквизиты исполнителя, заказчика, услуги и сумму, а чек из приложения «Мой налог» формируется отдельно после оплаты. Сделать это по вашим данным можно через <a href="#invoiceForm">генератор счёта</a>.</p></div>
+</details>
+<details class="seo-faq">
+<summary>Как выставить счёт с QR-кодом онлайн?</summary>
+<div class="seo-faq-b"><p>Счёт на оплату собирается из реквизитов исполнителя и заказчика, перечня позиций и итоговой суммы с НДС. QR-код в счёте шифрует платёжные реквизиты, чтобы банк подставил их в платёжку автоматически, без ручного ввода номера и суммы. Заполните форму ниже — генератор соберёт документ и скачает готовый PDF с QR-кодом.</p></div>
+</details>
 <!--/EDIT:faq-->
 
         <p class="calc-note">Счёт формируется локально в браузере: реквизиты не отправляются на сервер. Требования к оформлению и налогам уточняйте по НК РФ, договору и правилам вашей бухгалтерии. Данные не покидают ваше устройство.</p>
@@ -445,7 +489,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <!--/SLOT:banner-footer-->
           <!--SLOT:reviews-->
           <!--/SLOT:reviews-->
-      <section class="reviews" id="reviews-form" data-page="/generators/invoice/" style="max-width:760px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
+      <section class="reviews" id="reviews-form" data-page="/generators/invoice/" style="max-width:1120px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
         <h2 style="margin:0 0 6px;font-size:20px">Оставить отзыв</h2>
         <p style="margin:0 0 14px;font-size:14px;color:#a9a4bb">Почту не спрашиваем: нужны только имя, текст и, если хотите, оценка. Отзыв появляется на сайте после проверки.</p>
         <form method="post" action="/api/reviews.php" data-reviews-form>
@@ -483,7 +527,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <div class="container footer-inner">
       <nav class="footer-nav" aria-label="Разделы сайта">
         <a href="/calculators/">Калькуляторы</a>
-        <a href="/generators/">Генераторы</a>
+        <a href="/generators/">Документы</a>
         <a href="/converters/">Конвертеры</a>
         <a href="/blog/">Статьи и инструкции</a>
         <a href="/reviews/">Отзывы</a>
@@ -499,7 +543,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </footer>
   <!-- Скрипты: общий ui.js (тема, меню, «Другие инструменты») и логика генератора счёта -->
-  <script defer src="/js/ui-bundle.min.js?v=55"></script>
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
   <script type="module" src="/js/gen-invoice.min.js?v=44"></script>
 </body>
 </html>

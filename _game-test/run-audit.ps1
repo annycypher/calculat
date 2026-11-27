@@ -1,4 +1,4 @@
-# run-audit.ps1 — прогон страницы через аудит тем и печать текстового отчёта.
+﻿# run-audit.ps1 — прогон страницы через аудит тем и печать текстового отчёта.
 # Пример: powershell -NoProfile -File _game-test\run-audit.ps1 -Page /index.html -Theme dark -Grep "❌|шапка"
 param(
   [string]$Page = '/index.html',

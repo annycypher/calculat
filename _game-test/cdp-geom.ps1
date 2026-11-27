@@ -1,4 +1,4 @@
-# cdp-geom.ps1 — замер геометрии страницы на заданных ширинах через DevTools Protocol.
+﻿# cdp-geom.ps1 — замер геометрии страницы на заданных ширинах через DevTools Protocol.
 # Зачем: cdp-check.ps1 работает на десктопной ширине по умолчанию; для шапки на телефоне
 # нужен настоящий мобильный вьюпорт. Отсюда Emulation.setDeviceMetricsOverride.
 #
@@ -11,6 +11,8 @@ param(
   [int[]]$Widths = @(360),
   [int]$Height = 820,
   [switch]$Mobile,
+  # prefers-reduced-motion: reduce — для проверки страховок доступности (Emulation.setEmulatedMedia)
+  [switch]$ReduceMotion,
   [int]$Port = 9337,
   [int]$WaitMs = 4000,
   [string]$Shot = ''
@@ -67,6 +69,13 @@ try {
       if ($obj.id -eq $id) { return $obj }
     }
   }
+
+  # Медиа-условие задаём ЯВНО в обе стороны: на этой машине в Windows включено
+  # «уменьшение движения», поэтому без явного no-preference Chrome сам отдаёт reduce
+  # и проба «обычный режим» молча мерила бы reduce.
+  $rmValue = if ($ReduceMotion) { 'reduce' } else { 'no-preference' }
+  Send-Cdp 'Emulation.setEmulatedMedia' @{ features = @(@{ name = 'prefers-reduced-motion'; value = $rmValue }) } | Out-Null
+  Write-Output ('=== prefers-reduced-motion: ' + $rmValue + ' ===')
 
   foreach ($w in $Widths) {
     Send-Cdp 'Emulation.setDeviceMetricsOverride' @{ width = $w; height = $Height; deviceScaleFactor = 1; mobile = [bool]$Mobile } | Out-Null

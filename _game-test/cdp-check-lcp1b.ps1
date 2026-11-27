@@ -1,4 +1,4 @@
-# cdp-check-lcp1b.ps1 — функциональная проверка страницы + сбор ошибок загрузки через CDP.
+﻿# cdp-check-lcp1b.ps1 — функциональная проверка страницы + сбор ошибок загрузки через CDP.
 # Отличие от cdp-check.ps1: перед навигацией ставим Page.addScriptToEvaluateOnNewDocument
 # с коллектором window.__errs (error + unhandledrejection), после — печатаем собранные ошибки.
 param(

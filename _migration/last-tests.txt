@@ -1,0 +1,174 @@
+=== editor-visual-2026-11-25/test-upload.php ===
+PASS функции загрузки и блока загружены
+PASS папка картинок доступна для записи
+PASS на вкладке карточка есть — 127460 Б
+PASS на вкладке две multipart-формы — найдено 2
+PASS на вкладке два поля загрузки — найдено 2
+PASS на вкладке нет привязки к внешним формам
+PASS на вкладке есть превью файла
+PASS на вкладке есть блок «Создать баннер»
+PASS в мета-боксе нет своих форм — найдено 0
+PASS в мета-боксе поля привязаны к форме — найдено 172
+PASS в мета-боксе одно поле загрузки
+PASS в мета-боксе нет дубля «Создать баннер»
+PASS формы для мета-бокса поставлены в подвал
+PASS мета-бокс записи без вложенных форм — найдено 0
+PASS мета-бокс записи даёт загрузку
+PASS мета-бокс записи ведёт в быстрый баннер
+PASS мета-бокс записи даёт ссылку на все баннеры
+PASS слишком большой файл отклонён — Файл не загрузился (код 1). Выберите картинку или загрузите новую.
+PASS без картинки не сохраняет
+PASS не картинка отклонена
+PASS после отказов баннеров не прибавилось — 4 → 4
+PASS тихий отказ без файла
+PASS обработчик передаёт $_FILES в сохранение
+PASS картинки в media/uploads найдены — 159 файлов
+PASS баннер без загрузки сохраняется
+PASS картинка записана в мету
+PASS охват — только эта страница
+PASS баннер включён
+PASS тестовый баннер удалён
+
+checks=29 fails=0
+
+
+=== banners-2026-11-17/test-banners.php ===
+PASS функции загружены
+PASS четыре баннерных места
+PASS контекст инструмента — /calculators/finance/dosrochnoe/
+PASS контекст главной
+PASS без охвата не показывается
+PASS старый список адресов работает
+PASS чужой адрес не подходит
+PASS «все страницы»
+PASS тип «инструменты» подходит
+PASS тип «инструменты» не для главной
+PASS тип «главная»
+PASS выбранная запись
+PASS другая запись
+PASS активный баннер подходит
+PASS выключенный не показывается
+PASS черновик не показывается
+PASS истёкший период
+PASS будущий период
+PASS слот рекламы не занят баннером
+PASS имя файла → media/uploads
+PASS путь не дублируется
+PASS внешний адрес не меняется
+PASS в разметке есть картинка
+PASS размеры в разметке
+PASS верхний без ленивой загрузки
+PASS класс контейнера
+PASS средний с ленивой загрузкой
+PASS внутренняя ссылка без target
+PASS внешняя ссылка в новой вкладке
+PASS метка рекламы
+PASS пустая пара заполнена
+PASS маркеры остались
+PASS стили один раз
+PASS повторный прогон ничего не дублирует
+PASS второй баннер без повторных стилей
+PASS чужая страница не тронута
+PASS ручная вставка не перезаписана
+PASS слот рекламы не заполняется
+PASS одиночный маркер не ломается
+PASS фильтр не трогает несуществующую запись
+PASS фильтр идёт тем же путём, что fill
+PASS подбор вернул баннер
+PASS другой слот пуст
+PASS тестовый баннер удалён
+PASS старый баннер читается
+PASS старый баннер без охвата не показывается
+PASS текст «где показывается»
+
+checks=47 fails=0
+
+
+=== editor-visual-2026-11-25/test-visual.php ===
+PASS post 51 body
+PASS split/rebuild byte-exact
+PASS seo region items > 20
+PASS hero parts = 2
+PASS seo parts > 5
+PASS faq parts > 4
+PASS visual available
+PASS ids unique
+PASS date block found
+PASS h2 block found
+PASS table block reads as code
+PASS faq question block found
+PASS offsets match inner
+PASS date parse
+PASS date text
+PASS date bad text
+PASS kses keeps strong
+PASS kses drops script
+PASS kses drops js href
+PASS temp target
+PASS apply wrong hash
+PASS apply nothing changed
+PASS apply empty heading
+PASS paragraph found
+PASS splice inserts text
+PASS splice keeps markers
+PASS splice passes validate
+PASS p-add ok
+PASS p-add grew body
+PASS p-add keeps slots
+PASS p-add block visible
+PASS p-del ok
+PASS add+del byte-exact
+PASS faq-add ok
+PASS faq-add grew
+PASS faq-add block visible
+PASS faq-del ok
+PASS faq add+del byte-exact
+PASS section-add ok
+PASS section-add adds h2
+PASS section-add passes validate
+PASS apply saves paragraph
+PASS apply wrote text
+PASS apply kept neighbors
+PASS apply date ok
+PASS date text written
+PASS date meta written
+PASS history has snapshots
+PASS snapshot of original text found
+PASS restore ok
+PASS restore byte-exact
+PASS article without markers
+PASS temp post deleted
+PASS live page untouched
+PASS history dir removed
+
+OK: 55, FAIL: 0
+
+
+=== editor-visual-2026-11-25/test-screens.php ===
+PASS visual screen has blocks
+PASS visual screen has TinyMCE
+PASS visual screen posts cd_part
+PASS visual screen has hash
+PASS visual screen saves via action=visual
+PASS visual screen has code toggle
+PASS visual screen has add buttons
+PASS visual screen has date input
+PASS visual screen has table as code
+PASS visual screen no php errors
+PASS visual tab is active
+PASS banner tab has quick card
+PASS quick card has image grid
+PASS quick card has four slots
+PASS banner tab keeps table of places
+PASS banner tab no php errors
+PASS meta box has buttons
+PASS meta box explains empty editor
+PASS meta box has banner box
+PASS meta box no php errors
+PASS page without markers: warning
+PASS page without markers: tab disabled
+PASS page without markers: no fatal
+PASS list screen renders
+
+OK: 24, FAIL: 0
+

@@ -1,4 +1,4 @@
-# cdp-banner-height.ps1 — точный замер высоты cookie-баннера на заданном вьюпорте
+﻿# cdp-banner-height.ps1 — точный замер высоты cookie-баннера на заданном вьюпорте
 # через Emulation.setDeviceMetricsOverride (обход мин. ширины окна Chrome ~500px).
 param(
   [Parameter(Mandatory = $true)][string]$Url,

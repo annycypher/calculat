@@ -1,4 +1,4 @@
-# fix2g-banner-compact.ps1 - Fix 2g: compact cookie-banner (one line ~54-72px).
+﻿# fix2g-banner-compact.ps1 - Fix 2g: compact cookie-banner (one line ~54-72px).
 # 1) markup: mass .Replace old static banner -> compact on 94 pages + _template.html (95 total);
 # 2) inline critical CSS: compact .cookie-banner rules (padding 10px 14px, font 13px,
 #    one-line flex, text without <p> -> <span class="cookie-text">). Height-driving rules get

@@ -1,4 +1,4 @@
-# check-log.ps1 — тест журнала действий (шаг 11.1).
+﻿# check-log.ps1 — тест журнала действий (шаг 11.1).
 #
 # Сервер не нужен: тест работает с файлом журнала и страницей log.php напрямую.
 # Запуск: powershell -NoProfile -ExecutionPolicy Bypass -File _game-test\check-log.ps1

@@ -1,0 +1,58 @@
+JSON В КОДЕ ПАНЕЛИ: 46 имён
+файл                       есть? где лежит
+2026-09-18.json                НЕТ   
+YYYY-MM-DD.json                НЕТ   
+actions.json                   да     content/logs
+add-tool.json                  НЕТ   
+ads.json                       НЕТ   
+articles.json                  да     content
+attempts.json                  НЕТ   
+backlinks.json                 НЕТ   
+banners.json                   НЕТ   
+catalog.json                   да     content
+changes.json                   да     content
+channels.json                  да     content/social
+glossary.json                  да     content
+imap-cache.json                НЕТ   
+known.json                     НЕТ   
+links.json                     да     content
+logins.json                    НЕТ   
+mail-unread.json               НЕТ   
+manifest.json                  НЕТ   
+media-kit.json                 НЕТ   
+media.json                     да     content
+messages.json                  да     content
+meta-bulk-log.json             НЕТ   
+metrika-cache.json             да     content
+outreach.json                  НЕТ   
+pgen-clusters.json             да     content
+pgen-items.json                да     content
+pgen-parties.json              да     content
+pgen-queue.json                НЕТ   
+popular.json                   НЕТ   
+posts-log.json                 да     content/social
+r.json                         НЕТ   
+reminders.json                 да     content
+rename-plan.json               НЕТ   
+reviews.json                   да     content
+secrets.json                   да     content
+seo.json                       да     content
+settings.json                  да     content
+stats-history.json             да     content/social
+telegram.json                  да     content/social
+tg-allowlist.json              да     content/social
+tg-reminders.json              НЕТ   
+tg-state.json                  да     content/social
+tools.json                     НЕТ   
+users.json                     НЕТ   
+vk.json                        НЕТ   
+
+Нет ни в одной из папок данных: 23
+
+Содержимое content/ по типам:
+  bak-20260928: 1
+  dir:logs: 5
+  dir:security: 3
+  dir:seo: 2
+  dir:social: 6
+  json: 17

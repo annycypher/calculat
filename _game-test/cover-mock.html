@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Обложки статей — макеты на выбор (calc-doc.ru)</title>
+<style>
+  :root{--primary:#6d5dfc;--primary-dark:#5646e0;--primary-soft:#eeebff;--accent:#f4a340;
+        --text:#1b1c2e;--text-muted:#5a5c72;--border:#e4e6f0;--bg:#fff;--bg-soft:#f5f6fb;--radius:16px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg-soft)}
+  .wrap{max-width:1240px;margin:0 auto;padding:32px 20px 80px}
+  header.top{background:var(--bg);border-bottom:1px solid var(--border);padding:22px 0}
+  header.top .wrap{padding:0 20px}
+  h1{font-size:30px;letter-spacing:-.02em;margin-bottom:6px}
+  .lead{color:var(--text-muted);font-size:16px;max-width:900px}
+  section{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-top:22px}
+  h2{font-size:21px;letter-spacing:-.01em;margin-bottom:4px}
+  .sub{color:var(--text-muted);font-size:14.5px;margin-bottom:18px}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:22px}
+  .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .shot{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--bg-soft)}
+  .shot img{display:block;width:100%;height:auto}
+  .cap{font-size:13.5px;color:var(--text-muted);padding:10px 12px;border-top:1px solid var(--border);background:var(--bg)}
+  .cap b{color:var(--text);font-weight:600}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+  th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted)}
+  td:first-child{white-space:nowrap;font-weight:600}
+  ul{margin:8px 0 0 20px}
+  li{margin:4px 0}
+  code{background:var(--bg-soft);border:1px solid var(--border);border-radius:6px;padding:1px 5px;font-size:13.5px}
+  .note{background:var(--primary-soft);border-left:4px solid var(--primary);border-radius:10px;padding:14px 16px;margin-top:16px;font-size:14.5px}
+  .warn{background:#fff6ea;border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px;margin-top:16px;font-size:14.5px}
+  .hint{font-size:13px;color:var(--text-muted);margin-top:8px}
+  a{color:var(--primary)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>Обложки статей — два варианта на выбор</h1>
+  <p class="lead">Одна и та же обложка работает в двух местах: сверху статьи (герой) и в сетке
+     <a href="https://calc-doc.ru/blog/">/blog/</a> вместо иконки. Ниже — по две статьи × два варианта,
+     плюс скриншоты «как это выглядит на живой странице». Ничего на сайте пока не менялось.</p>
+</div></header>
+
+<div class="wrap">
+
+<section>
+  <h2>Вариант A — светлый: иконка раздела + заголовок</h2>
+  <p class="sub">Белый фон с лёгким лиловым градиентом, плитка с той же SVG-иконкой, что и в карточке,
+     рубрика над заголовком, подвал «calc-doc.ru». Ближе всего к текущему виду сайта.</p>
+  <div class="grid2">
+    <div class="shot"><img src="../shots/cover-mock-otpusknye-A.jpg" alt="Вариант A, отпускные" />
+      <div class="cap"><b>A · «Как рассчитать отпускные»</b> — 1200×630, JPG 46 КБ</div></div>
+    <div class="shot"><img src="../shots/cover-mock-moshchnost-kotla-raschet-A.jpg" alt="Вариант A, мощность котла" />
+      <div class="cap"><b>A · «Расчёт мощности котла отопления»</b> — 1200×630, JPG 41 КБ</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Вариант B — тёмный: заголовок крупным планом</h2>
+  <p class="sub">Градиент основного цвета, белый заголовок, иконка раздела — крупным «водяным знаком»
+     в правом нижнем углу. Заметнее в лентах и соцсетях, сильнее отличается от соседних сайтов.</p>
+  <div class="grid2">
+    <div class="shot"><img src="../shots/cover-mock-otpusknye-B.jpg" alt="Вариант B, отпускные" />
+      <div class="cap"><b>B · «Как рассчитать отпускные»</b> — 1200×630, JPG 46 КБ</div></div>
+    <div class="shot"><img src="../shots/cover-mock-moshchnost-kotla-raschet-B.jpg" alt="Вариант B, мощность котла" />
+      <div class="cap"><b>B · «Расчёт мощности котла отопления»</b> — 1200×630, JPG 38 КБ</div></div>
+  </div>
+  <div class="note">Оба варианта собраны одним шаблоном: меняется только класс на <code>&lt;body&gt;</code>.
+     Значит, партия из 20 обложек делается скриптом, а не руками, и стиль не разъедется.</div>
+</section>
+
+<section>
+  <h2>Версия «без текста» — для сетки /blog/</h2>
+  <p class="sub">В карточке под обложкой стоит <code>&lt;h3&gt;</code> с тем же заголовком,
+     а ширина карточки — около 230 px: текст с картинки дублируется и превращается в шум.
+     Поэтому для сетки рендерится второй файл — только иконка и бренд.</p>
+  <div class="grid4">
+    <div class="shot"><img src="../shots/cover-mock-otpusknye-A-card.jpg" alt="A, сетка" />
+      <div class="cap"><b>A · для сетки</b> — 23 КБ</div></div>
+    <div class="shot"><img src="../shots/cover-mock-otpusknye-B-card.jpg" alt="B, сетка" />
+      <div class="cap"><b>B · для сетки</b> — 23 КБ</div></div>
+    <div class="shot"><img src="../shots/cover-mock-moshchnost-kotla-raschet-A-card.jpg" alt="A, сетка, котёл" />
+      <div class="cap"><b>A · для сетки</b> — 23 КБ</div></div>
+    <div class="shot"><img src="../shots/cover-mock-moshchnost-kotla-raschet-B-card.jpg" alt="B, сетка, котёл" />
+      <div class="cap"><b>B · для сетки</b> — 22 КБ</div></div>
+  </div>
+  <div class="warn">У карточек, которые получили обложку раньше («Взносы ИП за себя» и «Досрочное
+     погашение ипотеки»), заголовок запечён внутрь картинки. В сетке это выглядит как два заголовка
+     подряд, причём мелкий нечитаем. Если делаем массово — менять надо и их.</div>
+</section>
+
+<section>
+  <h2>Как обложка садится на живую страницу</h2>
+  <p class="sub">Скриншоты сняты с настоящих страниц calc-doc.ru: живая вёрстка и живой CSS, обложка
+     вставлена под <code>&lt;h1&gt;</code> — ровно туда, где её будет ставить механизм вставки.</p>
+  <div class="grid2">
+    <div class="shot"><img src="../shots/cover-ctx-otpusknye-A.png" alt="Статья с обложкой A" />
+      <div class="cap"><b>Статья + вариант A</b> · /blog/otpusknye/</div></div>
+    <div class="shot"><img src="../shots/cover-ctx-moshchnost-kotla-raschet-B.png" alt="Статья с обложкой B" />
+      <div class="cap"><b>Статья + вариант B</b> · /blog/moshchnost-kotla-raschet/</div></div>
+  </div>
+  <p class="hint">Полный набор: <code>shots\cover-ctx-otpusknye-A.png</code>,
+     <code>cover-ctx-otpusknye-B.png</code>, <code>cover-ctx-moshchnost-kotla-raschet-A.png</code>,
+     <code>cover-ctx-moshchnost-kotla-raschet-B.png</code>.</p>
+</section>
+
+<section>
+  <h2>Как обложка выглядит в сетке /blog/</h2>
+  <p class="sub">Живая копия хаба, в карточке иконка заменена на обложку. Ниже по странице — карточка статьи.</p>
+  <div class="grid2">
+    <div class="shot"><img src="../shots/cover-ctx-hub-otpusknye-A.png" alt="Хаб с обложкой A" />
+      <div class="cap"><b>Сетка + вариант A</b> · карточка «Как рассчитать отпускные»</div></div>
+    <div class="shot"><img src="../shots/cover-ctx-hub-moshchnost-kotla-raschet-B.png" alt="Хаб с обложкой B" />
+      <div class="cap"><b>Сетка + вариант B</b> · карточка «Расчёт мощности котла»</div></div>
+  </div>
+  <p class="hint">Полный набор: <code>shots\cover-ctx-hub-otpusknye-A.png</code>,
+     <code>cover-ctx-hub-otpusknye-B.png</code>, <code>cover-ctx-hub-moshchnost-kotla-raschet-A.png</code>,
+     <code>cover-ctx-hub-moshchnost-kotla-raschet-B.png</code>.</p>
+</section>
+
+<section>
+  <h2>A или B — что учесть</h2>
+  <table>
+    <tr><th>Критерий</th><th>A (светлый)</th><th>B (тёмный)</th></tr>
+    <tr><td>Похожесть на сайт</td><td>высокая: тот же белый фон и те же иконки</td><td>средняя: акцентный блок выделяется</td></tr>
+    <tr><td>Читаемость</td><td>высокая при 1–3 строках заголовка</td><td>высокая, но длинные заголовки теснят водяной знак</td></tr>
+    <tr><td>В сетке /blog/</td><td>мягко сливается с белыми карточками</td><td>цветное пятно, карточка «выпрыгивает»</td></tr>
+    <tr><td>Соцсети, превью ссылки</td><td>аккуратно, но неброско</td><td>заметно в ленте</td></tr>
+    <tr><td>Партия из 20 статей</td><td>одинаково хорошо</td><td>одинаково хорошо</td></tr>
+    <tr><td>Вес файла</td><td>41–46 КБ</td><td>38–46 КБ</td></tr>
+  </table>
+  <div class="note">По умолчанию предлагаю <b>A для тела статьи</b> и <b>версию без текста</b> в сетке:
+     такой вариант не спорит с вёрсткой и не выглядит рекламой. B — если нужно, чтобы статьи
+     выделялись в лентах и соцсетях.</div>
+</section>
+
+<section>
+  <h2>Что нужно от вас</h2>
+  <ul>
+    <li><b>Вариант:</b> A, B или «A в статье + B в сетке».</li>
+    <li><b>Массовость:</b> делать обложки всем статьям без обложки или только новым?</li>
+    <li><b>Сетка:</b> менять иконки на обложки во всех карточках /blog/ или оставить иконки?</li>
+  </ul>
+  <p class="hint">После ответа: выбранные обложки выкладываю в <code>/media/uploads/</code>
+     как <code>&lt;slug&gt;-calc-doc-&lt;hash4&gt;.jpg</code> с <code>-480.webp</code> и
+     <code>-768.webp</code>, вставляю <code>&lt;figure class="post-cover"&gt;</code> в тело статей
+     и правлю мету <code>_cd_body_html</code> у карточек (с бэкапом). Дальше — автоматика
+     для новых статей в <code>calcdoc-core/inc/cover.php</code>.</p>
+</section>
+
+</div>
+</body>
+</html>
+

@@ -1,0 +1,127 @@
+ПУБЛИЧНАЯ ЧАСТЬ — сводка 2026-10-27 01:57:08
+sitemap локально: {"sitemap.xml":106,"sitemap-units.xml":20}
+sitemap прод:     {"sitemap.xml":106,"sitemap-units.xml":20}
+
+ГРУППЫ (URL / есть файл / КБ):
+  main             1 /   1 /     116
+  blog-list        1 /   1 /      58
+  blog-article    22 /  22 /    1111
+  static          31 /  31 /    1359
+  glossary-term   10 /  10 /     321
+  glossary-index   1 /   1 /      36
+  calc-tool       29 /  29 /    1856
+  gen-tool         7 /   7 /     391
+  conv-tool        8 /   8 /     428
+  calc-category    3 /   3 /     163
+  calc-index       1 /   1 /      56
+  gen-index        1 /   1 /      56
+  conv-index       1 /   1 /      51
+
+JS (страниц, версии):
+  ui-bundle.min.js             115  v=55
+  reviews.js                   103  v=39,42
+  game-extras.min.js             3  v=43
+  home-bundle.min.js             1  v=58
+  contact.min.js                 1  v=43
+  calc-tax-freelancer.min.js     1  v=43
+  calc-vacation-pay.min.js       1  v=43
+  calc-mortgage.min.js           1  v=43
+  calc-deposit.min.js            1  v=43
+  gen-power-of-attorney.min.js   1  v=43
+  gen-contract.min.js            1  v=43
+  gen-leave-request.min.js       1  v=43
+  convert-image.min.js           1  v=43
+  convert-csv-xlsx.min.js        1  v=43
+  convert-pdf-docx.min.js        1  v=43
+  convert-ocr.min.js             1  v=1
+  gen-resume.min.js              1  v=43
+  calc-penalty.min.js            1  v=43
+  calc-vat.min.js                1  v=43
+  calc-brick.min.js              1  v=43
+  calc-alimony.min.js            1  v=43
+  calc-wallpaper.min.js          1  v=43
+  gen-invoice.min.js             1  v=44
+  gen-report.min.js              1  v=44
+  dadata.min.js                  1  v=43
+  calc-tile.min.js               1  v=43
+  calc-laminate.min.js           1  v=43
+  calc-plaster.min.js            1  v=43
+  calc-paint.min.js              1  v=43
+  calc-credit.min.js             1  v=43
+  calc-sick-leave.min.js         1  v=43
+  calc-maternity.min.js          1  v=43
+  calc-ndfl.min.js               1  v=43
+  calc-ip-insurance.min.js       1  v=43
+  calc-salary-delay.min.js       1  v=43
+  calc-compound-interest.min.js   1  v=43
+  calc-average-earnings.min.js   1  v=43
+  game-water.min.js              1  v=43
+  convert-qr.min.js              1  v=43
+  convert-seo-translit.min.js    1  v=43
+  unit-converter.min.js          1  v=2
+  calc-fuel.min.js               1  v=43
+  calc-ownership.min.js          1  v=43
+  calc-osago.min.js              1  v=43
+  calc-customs.min.js            1  v=43
+  popular-page.min.js            1  v=43
+  calc-dosrochnoe.min.js         1  v=47
+
+CSS: {"bundle.css":232,"home-inline.css":2,"print.css":36,"games.css":3,"dosrochnoe.css":1}
+Слоты РСЯ: всего 872 на 116 страницах
+Метрика ID: {"112558731":96}
+Флаги (страниц из 116): {"dark":116,"action_bar":116,"share":3,"search":0,"pwa":116,"ads":0,"metrika":96}
+
+ПАПКИ (файлов / МБ / html):
+  7. Семантика      354 /    9.9 /     0
+  _archive                     4 /    0.2 /     4
+  about                        1 /    0.0 /     1
+  admin-guide                  1 /    0.1 /     0
+  admin-panel-x7k2           102 /    2.2 /     0
+  api                         17 /    0.0 /     0
+  blog                        23 /    1.1 /    23
+  calculators                 35 /    2.1 /    34
+  contact                      1 /    0.0 /     1
+  content                     39 /   43.7 /     0
+  converters                  29 /    1.2 /    29
+  css                          1 /    0.0 /     0
+  fonts                       10 /    0.1 /     0
+  games                        4 /    0.2 /     4
+  generators                  10 /    0.5 /    10
+  glossary                    11 /    0.3 /    11
+  icons                        5 /    0.1 /     0
+  images                       1 /    0.1 /     0
+  img                          2 /    0.3 /     0
+  js                         110 /    0.8 /     0
+  libs                        13 /   14.9 /     0
+  media                        7 /    0.2 /     0
+  popular                      1 /    0.0 /     1
+  privacy                      1 /    0.0 /     1
+  reviews                      1 /    0.0 /     1
+  shots                      299 /   65.9 /     2
+  sweb-migration              30 /    0.2 /     0
+  tools                       96 /   45.9 /     0
+  widget-demo-desktop-tab      8 /    0.5 /     1
+  Досрочное погашение    26 /    0.2 /    14
+  Инженерные         6 /    0.2 /     3
+  статьи 2026            7 /    0.2 /     0
+
+CONTENT JSON:
+  articles.json                   588619 Б  valid=yes
+  catalog.json                     26721 Б  valid=yes
+  changes.json                       986 Б  valid=yes
+  glossary.json                    34449 Б  valid=yes
+  links.json                      125576 Б  valid=yes
+  media.json                        1514 Б  valid=yes
+  messages.json                      608 Б  valid=yes
+  meta.json                        53540 Б  valid=yes
+  metrika-cache.json               10081 Б  valid=yes
+  pgen-clusters.json                1371 Б  valid=yes
+  pgen-items.json                  36109 Б  valid=yes
+  pgen-parties.json                 1029 Б  valid=yes
+  reminders.json                   22228 Б  valid=yes
+  reviews.json                      1150 Б  valid=yes
+  secrets.json                       317 Б  valid=yes
+  seo.json                       1185564 Б  valid=yes
+  settings.json                      392 Б  valid=yes
+
+Отсутствующие файлы по sitemap: 0

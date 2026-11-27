@@ -1,4 +1,4 @@
-# fix2d-banner-pos.ps1 - Fix 2d: staticheskiy cookie-banner perenositsya iz 'pered </body>'
+﻿# fix2d-banner-pos.ps1 - Fix 2d: staticheskiy cookie-banner perenositsya iz 'pered </body>'
 # v 'srazu posle otkryvayushchego <body>'. Pravka tolko pozitsii v HTML razmetke
 # (vizualno identichno - banner position:fixed bottom:0). SW VERSION -> calcdoc-2026-09-27-4.
 # Bundly i ?v= NE trogayutsya. Kopii pravimyh failov: _backup/<data>-fix2d-banner-pos/<put>.

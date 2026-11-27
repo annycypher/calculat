@@ -1,0 +1,208 @@
+ДАННЫЕ content/ 2026-10-27 01:59:02
+
+### articles.json (588619 Б)
+объект, ключи: version, articles
+   [version] integer = 1
+   [articles] список: 30 | поля: id, status, created, modified, url, published_at, article_no, publish_at, keys, links, cover, fields
+      статусы: {"scheduled":9,"published":19,"draft-hold":2}
+
+### catalog.json (26721 Б)
+объект, ключи: version, imported_at, groups
+   [version] integer = 1
+   [imported_at] string = 2026-09-24 11:32:37
+   [groups] список: 5 | поля: key, category, title, cards
+
+### changes.json (986 Б)
+объект, ключи: files
+   [files] объект: converters/unit-converter/kilogrammy-v-tonny/index.html, converters/unit-converter/milligrammy-v-grammy/index.html, converters/unit-converter/milligrammy-v-kilogrammy/index.html, converters/unit-converter/milligrammy-v-tonny/index.html, converters/unit-converter/milligrammy-v-uncii/index.html, converters/unit-converter/milligrammy-v-funty/index.html, converters/unit-converter/grammy-v-milligrammy/index.html, converters/unit-converter/grammy-v-tonny/index.html, converters/unit-converter/grammy-v-funty/index.html, converters/unit-converter/kilogrammy-v-milligrammy/index.html, sitemap-units.xml
+
+### glossary.json (34449 Б)
+объект, ключи: version, terms
+   [version] integer = 1
+   [terms] список: 10 | поля: slug, term, letter, short, text, example, tool_url, tool_title, updated, description
+
+### links.json (125576 Б)
+объект, ключи: version, scan
+   [version] integer = 1
+   [scan] объект: version, at, summary, pages, edges, broken, ext
+
+### media.json (1514 Б)
+объект, ключи: compressed-e7ae.jpg, 0021-calc-doc-4526.webp
+   [compressed-e7ae.jpg] объект: orig_bytes, bytes, w, h, copies, mtime, webp
+   [0021-calc-doc-4526.webp] объект: orig_bytes, bytes, w, h, copies, mtime, webp
+
+### messages.json (608 Б)
+список, записей: 2
+   поля записи: id, name, email, text, page, at, mailed, ip_hash
+
+### meta.json (53540 Б)
+объект, ключи: /, /404.html, /about/, /blog/, /blog/avto-osago-kbm/, /blog/avto-rashod-topliva/, /blog/avto-vladenie/, /blog/cirkulyacionnyy-nasos-podbor/, /blog/diametr-trub-otopleniya-raschet/, /blog/dosrochno-ili-na-vklad/, /blog/gibridnaya-strategiya-dosrochnogo/, /blog/gidrostrelka-raschet/, /blog/kak-oformit-dosrochnoe-pogashenie/, /blog/kak-sostavit-raspisku/, /blog/kombinirovannoe-dosrochnoe-pogashenie/, /blog/moshchnost-kotla-raschet/, /blog/nalogovy-vychet-i-dosrochnoe/, /blog/nalogovy-vychet-kvartira/, /blog/neustoyka-alimenty/, /blog/obem-sistemy-otopleniya-raschet/, /blog/otpusknye/, /blog/rasshiritelnyy-bak-podbor/, /blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/, /blog/sokrashchenie-sroka-ili-platezh/, /blog/teploventilyator-vulkan/, /calculators/, /calculators/auto/, /calculators/auto/customs/, /calculators/auto/fuel/, /calculators/auto/osago/, /calculators/auto/ownership/, /calculators/construction/, /calculators/construction/brick/, /calculators/construction/laminate/, /calculators/construction/paint/, /calculators/construction/plaster/, /calculators/construction/tile/, /calculators/construction/wallpaper/, /calculators/engineering/, /calculators/engineering/gidrostrelka/
+   [/] объект: title, description
+   [/404.html] объект: title, description
+   [/about/] объект: title, description
+   [/blog/] объект: title, description
+   [/blog/avto-osago-kbm/] объект: title, description
+   [/blog/avto-rashod-topliva/] объект: title, description
+   [/blog/avto-vladenie/] объект: title, description
+   [/blog/cirkulyacionnyy-nasos-podbor/] объект: title, description
+   [/blog/diametr-trub-otopleniya-raschet/] объект: title, description
+   [/blog/dosrochno-ili-na-vklad/] объект: title, description
+   [/blog/gibridnaya-strategiya-dosrochnogo/] объект: title, description
+   [/blog/gidrostrelka-raschet/] объект: title, description
+   [/blog/kak-oformit-dosrochnoe-pogashenie/] объект: title, description
+   [/blog/kak-sostavit-raspisku/] объект: title, description
+   [/blog/kombinirovannoe-dosrochnoe-pogashenie/] объект: title, description
+   [/blog/moshchnost-kotla-raschet/] объект: title, description
+   [/blog/nalogovy-vychet-i-dosrochnoe/] объект: title, description
+   [/blog/nalogovy-vychet-kvartira/] объект: title, description
+   [/blog/neustoyka-alimenty/] объект: title, description
+   [/blog/obem-sistemy-otopleniya-raschet/] объект: title, description
+   [/blog/otpusknye/] объект: title, description
+   [/blog/rasshiritelnyy-bak-podbor/] объект: title, description
+   [/blog/skolko-nezamerzayki-nuzhno-dlya-sistemy-otopleniya-raschet-o/] объект: title, description
+   [/blog/sokrashchenie-sroka-ili-platezh/] объект: title, description
+   [/blog/teploventilyator-vulkan/] объект: title, description
+   [/calculators/] объект: title, description
+   [/calculators/auto/] объект: title, description
+   [/calculators/auto/customs/] объект: title, description
+   [/calculators/auto/fuel/] объект: title, description
+   [/calculators/auto/osago/] объект: title, description
+   [/calculators/auto/ownership/] объект: title, description
+   [/calculators/construction/] объект: title, description
+   [/calculators/construction/brick/] объект: title, description
+   [/calculators/construction/laminate/] объект: title, description
+   [/calculators/construction/paint/] объект: title, description
+   [/calculators/construction/plaster/] объект: title, description
+   [/calculators/construction/tile/] объект: title, description
+   [/calculators/construction/wallpaper/] объект: title, description
+   [/calculators/engineering/] объект: title, description
+   [/calculators/engineering/gidrostrelka/] объект: title, description
+   [/calculators/engineering/otoplenie-obem/] объект: title, description
+   [/calculators/engineering/vulkan/] объект: title, description
+   [/calculators/finance/] объект: title, description
+   [/calculators/finance/alimony/] объект: title, description
+   [/calculators/finance/average-earnings/] объект: title, description
+   [/calculators/finance/compound-interest/] объект: title, description
+   [/calculators/finance/credit/] объект: title, description
+   [/calculators/finance/deposit/] объект: title, description
+   [/calculators/finance/dosrochnoe/] объект: title, description
+   [/calculators/finance/ip-insurance/] объект: title, description
+   [/calculators/finance/maternity/] объект: title, description
+   [/calculators/finance/mortgage/] объект: title, description
+   [/calculators/finance/ndfl/] объект: title, description
+   [/calculators/finance/penalty/] объект: title, description
+   [/calculators/finance/salary-delay/] объект: title, description
+   [/calculators/finance/sick-leave/] объект: title, description
+   [/calculators/finance/tax-freelancer/] объект: title, description
+   [/calculators/finance/vacation-pay/] объект: title, description
+   [/calculators/finance/vat/] объект: title, description
+   [/contact/] объект: title, description
+   [/converters/] объект: title, description
+   [/converters/csv-to-xlsx/] объект: title, description
+   [/converters/dadata/] объект: title, description
+   [/converters/image-converter/] объект: title, description
+   [/converters/ocr/] объект: title, description
+   [/converters/pdf-to-word/] объект: title, description
+   [/converters/qr-generator/] объект: title, description
+   [/converters/seo-translit/] объект: title, description
+   [/converters/unit-converter/] объект: title, description
+   [/converters/unit-converter/celsiy-v-farengeyt/] объект: title, description
+   [/converters/unit-converter/dyuymy-v-santimetry/] объект: title, description
+   [/converters/unit-converter/farengeyt-v-celsiy/] объект: title, description
+   [/converters/unit-converter/funty-v-kilogrammy/] объект: title, description
+   [/converters/unit-converter/futy-v-metry/] объект: title, description
+   [/converters/unit-converter/grammy-v-funty/] объект: title, description
+   [/converters/unit-converter/grammy-v-milligrammy/] объект: title, description
+   [/converters/unit-converter/grammy-v-tonny/] объект: title, description
+   [/converters/unit-converter/kilogrammy-v-funty/] объект: title, description
+   [/converters/unit-converter/kilogrammy-v-milligrammy/] объект: title, description
+   [/converters/unit-converter/kilogrammy-v-tonny/] объект: title, description
+   [/converters/unit-converter/kilometry-v-mili/] объект: title, description
+   [/converters/unit-converter/metry-v-futy/] объект: title, description
+   [/converters/unit-converter/mili-v-kilometry/] объект: title, description
+   [/converters/unit-converter/milligrammy-v-funty/] объект: title, description
+   [/converters/unit-converter/milligrammy-v-grammy/] объект: title, description
+   [/converters/unit-converter/milligrammy-v-kilogrammy/] объект: title, description
+   [/converters/unit-converter/milligrammy-v-tonny/] объект: title, description
+   [/converters/unit-converter/milligrammy-v-uncii/] объект: title, description
+   [/converters/unit-converter/santimetry-v-dyuymy/] объект: title, description
+   [/games/] объект: title, description
+   [/games/2048/] объект: title, description
+   [/games/bubble/] объект: title, description
+   [/games/water/] объект: title, description
+   [/generators/] объект: title, description
+   [/generators/_template.html] объект: title, description
+   [/generators/auto/] объект: title, description
+   [/generators/auto/raspiska/] объект: title, description
+   [/generators/contract/] объект: title, description
+   [/generators/invoice/] объект: title, description
+   [/generators/leave-request/] объект: title, description
+   [/generators/power-of-attorney/] объект: title, description
+   [/generators/report/] объект: title, description
+   [/generators/resume/] объект: title, description
+   [/glossary/] объект: title, description
+   [/glossary/annuitetnyy-platezh.html] объект: title, description
+   [/glossary/differencirovannyy-platezh.html] объект: title, description
+   [/glossary/effektivnaya-stavka.html] объект: title, description
+   [/glossary/kapitalizaciya-procentov.html] объект: title, description
+   [/glossary/klyuchevaya-stavka-cb.html] объект: title, description
+   [/glossary/nalogovyy-vychet.html] объект: title, description
+   [/glossary/ndfl.html] объект: title, description
+   [/glossary/pervonachalnyy-vznos.html] объект: title, description
+   [/glossary/psk-polnaya-stoimost-kredita.html] объект: title, description
+   [/glossary/slozhnyy-procent.html] объект: title, description
+   [/offline.html] объект: title, description
+   [/popular/] объект: title, description
+   [/privacy/] объект: title, description
+   [/reviews/] объект: title, description
+   [/search.html] объект: title, description
+
+### metrika-cache.json (10081 Б)
+объект, ключи: items, at, all_time
+   [items] объект: p7-0-112558731, p1-0-112558731, p30-0-112558731, p7-7-112558731, p90-0-112558731
+   [at] string = 2026-10-21 10:40:59
+   [all_time] объект: ok, error, at, cached, users, from, to
+
+### pgen-clusters.json (1371 Б)
+объект, ключи: units
+   [units] объект: name, last_published_at, index_check, index_history
+
+### pgen-items.json (36109 Б)
+список, записей: 40
+   поля записи: id, cluster, key, slug, title, url, data_json, status, qa_score, qa_words, qa_problems, created_at, party_id, published_at
+
+### pgen-parties.json (1029 Б)
+список, записей: 2
+   поля записи: id, cluster, created_at, scheduled_at, published_at, status, items
+
+### reminders.json (22228 Б)
+объект, ключи: version, items, seeded
+   [version] integer = 1
+   [items] список: 26 | поля: id, title, desc, howto, category, period, month, own, hidden, last_done, postponed_to, created
+   [seeded] объект: site_copy
+
+### reviews.json (1150 Б)
+объект, ключи: version, items
+   [version] integer = 1
+   [items] список: 3 | поля: id, name, text, rating, page, at, status, ip_hash, moderated
+      статусы: {"pending":3}
+
+### seo.json (1185564 Б)
+объект, ключи: version, keywords, scan
+   [version] integer = 1
+   [keywords] объект: /privacy/
+   [scan] объект: version, at, summary, pages
+
+### settings.json (392 Б)
+объект, ключи: brand, email, metrika, tg, ads_enabled, socials, blacklist, maintenance, login_hours, metrika_at, notice_at
+   [brand] string = CalcDoc
+   [email] string = info@calc-doc.ru
+   [metrika] string = 
+   [tg] string = 
+   [ads_enabled] boolean = 
+   [socials] объект: 
+   [blacklist] список: 1 | поля: string
+   [maintenance] объект: on, text
+   [login_hours] объект: from, to
+   [metrika_at] string = 
+   [notice_at] string = 

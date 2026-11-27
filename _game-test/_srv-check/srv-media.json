@@ -1,0 +1,28 @@
+{
+    "compressed-e7ae.jpg": {
+        "orig_bytes": 122276,
+        "bytes": 122276,
+        "w": 1200,
+        "h": 630,
+        "copies": {
+            "480": {
+                "name": "compressed-e7ae-480.webp",
+                "url": "/media/uploads/compressed-e7ae-480.webp",
+                "bytes": 26732,
+                "w": 480,
+                "h": 252,
+                "format": "webp"
+            },
+            "768": {
+                "name": "compressed-e7ae-768.webp",
+                "url": "/media/uploads/compressed-e7ae-768.webp",
+                "bytes": 53582,
+                "w": 768,
+                "h": 403,
+                "format": "webp"
+            }
+        },
+        "mtime": 1790442985,
+        "webp": true
+    }
+}
