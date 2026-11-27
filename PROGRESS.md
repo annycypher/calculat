@@ -1876,3 +1876,21 @@ js/generator-norms.js v2: все девять норм заполнены (пу�
 
 Токены: чтений файлов — 3, правок — 9
 
+- 27.11.2026 (отчёт 107): **счётчик инструментов и карты в поисковики (P0+P1).** После удаления
+  105 маркеров `counts.php` обнулился (считал папки с `index.html`), а плагин отдавал 43 вместо 44.
+  `counts.php` переведён на `sitemap.xml` (фолбэки: WordPress → папки), `calcdoc_stats_tools_count()`
+  в `inc/stats.php` — на `wp_count_posts('tool')`; кэш опции `CALCDOC_STATS_TOOLS_OPTION` сброшен.
+  Проверки: `calcdoc_counts()` = 29/8/7/3, `tools=44`, `total=47`; `/api/stats.php` → 44; главная 200;
+  `/counts.php` → 404. Бэкапы: `counts.php.bak-2026-11-27-counts`, `inc/stats.php.bak-2026-11-27-tools`.
+  **Карты:** `sitemap.xml` 111, `sitemap-units.xml` 50, обе 200. Попытка отправки: GSC API → **403
+  insufficient authentication scopes** (сервисный аккаунт и OAuth-токен только на чтение; чтение и URL
+  Inspection работают), Яндекс `POST /sitemaps/{id}` → 400 «Ambiguous URI path separator» (клиент
+  разворачивает двойное кодирование), при этом карты в Вебмастере уже зарегистрированы и перечитываются
+  сами. Инструмент `_game-test/seo-submit-maps.php` (`--dry`, чтение статусов). Владельцу: переотправить
+  `sitemap.xml` и добавить `sitemap-units.xml` в GSC (сейчас 20 URL от 29.09), при желании «Переобойти»
+  в Вебмастере. `robots.txt`: устаревший комментарий (104 адреса) заменён на 111/50, бэкап
+  `robots.txt.bak-2026-11-27`. Отчёт: `_reports/seo-maps-submit-2026-11-27.md`.
+
+Токены: чтений файлов — 2, правок — 4
+
+
