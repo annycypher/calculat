@@ -9,13 +9,13 @@
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!--EDIT:title--><title>Досрочное погашение и налоговый вычет — CalcDoc</title><!--/EDIT:title-->
+  <!--EDIT:title--><title>Досрочное погашение ипотеки и налоговый вычет</title><!--/EDIT:title-->
   <!--EDIT:description--><meta name="description" content="Досрочка 500 000 ₽ на ипотеке под 18% срезает проценты с 8 111 843 ₽ до 2 703 028 ₽: вычет по процентам падает на 38 606 ₽. Что важнее и как заявлять вычеты." /><!--/EDIT:description-->
   <link rel="canonical" href="https://calc-doc.ru/blog/nalogovy-vychet-i-dosrochnoe/" />
   <meta name="robots" content="index, follow" />
   <!--EDIT:og-->
-  <meta property="og:title" content="Досрочное погашение ипотеки и налоговый вычет — CalcDoc" />
-  <meta property="og:description" content="Влияние досрочного погашения на вычеты: 260 000 ₽ за тело кредита сохраняются, возврат по процентам уменьшается вместе с уплаченными процентами." />
+  <meta property="og:title" content="Досрочное погашение ипотеки и налоговый вычет" />
+  <meta property="og:description" content="Досрочка 500 000 ₽ на ипотеке под 18% срезает проценты с 8 111 843 ₽ до 2 703 028 ₽: вычет по процентам падает на 38 606 ₽. Что важнее и как заявлять вычеты." />
 <!--/EDIT:og-->
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="CalcDoc" />
@@ -63,13 +63,19 @@ html.calcdoc-consent .cookie-banner{display:none!important}
 .cookie-banner a { color: var(--primary); text-decoration: underline; }
 .cookie-actions { display: flex; gap: 10px; flex-wrap: nowrap; flex-shrink: 0; }
 .cookie-actions .btn { padding: 8px 14px !important; font-size: 13px !important; white-space: nowrap; flex-shrink: 0; }
-.prose { max-width: 760px; }
+.prose { max-width: 1120px; }
 .prose p, .prose li { color: var(--text-muted); }
 .tool-hero { padding: 40px 0px 8px; }
 .tool-hero h1 { margin: 0px 0px 12px; letter-spacing: -0.02em; }
 .breadcrumbs { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
 .breadcrumbs a { color: var(--primary); }
 .tool-meta { color: var(--text-muted); font-size: 15px; }
+/* Обложка-герой статьи: figure.post-cover стоит сразу под заголовком
+   (разметку собирает inc/article-template.php, CSS едет в новые статьи из этой страницы-образца). */
+.post-cover { margin: 18px 0 0; border-radius: var(--radius); overflow: hidden; }
+.post-cover img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) { .post-cover { border-radius: 12px; } }
+
 :root[data-theme="light"] { --bg: #ffffff; --bg-soft: #f5f6fb; --text: #1b1c2e; --text-muted: #5a5c72; --border: #e4e6f0; --primary: #6d5dfc; --primary-dark: #5646e0; --primary-soft: #eeebff; --icon-cyan: #2f9fc4; --accent: #f4a340; --card-bg: #ffffff; --shadow: 0 8px 30px rgba(28, 25, 60, .08); }
 .action-bar { position: fixed; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 80; }
 .act-btn { width: 46px; height: 46px; border-radius: 14px; border: 1px solid var(--border); background: var(--card-bg); color: var(--primary); box-shadow: var(--shadow); display: grid; place-items: center; cursor: pointer; font-size: 0px; transition: transform 0.12s, border-color 0.12s, color 0.12s; }
@@ -77,7 +83,7 @@ html.calcdoc-consent .cookie-banner{display:none!important}
 @media (max-width: 640px){.action-bar { flex-direction: row; right: 12px; bottom: 12px; }}
 .seo-formula { margin: 14px 0px; padding: 16px 20px; border-radius: var(--radius-sm); text-align: center; background: var(--primary-soft); border: 1px dashed color-mix(in srgb, var(--primary) 45%, var(--border)); font-weight: 700; color: var(--primary); letter-spacing: 0.01em; }
 header.app-header { --htxt: #f1eef9; --hmut: #9a92b0; --hvio: #a78bfa; --hline: rgba(255, 255, 255, .11); --hline-2: rgba(255, 255, 255, .22); --hglass: rgba(255, 255, 255, .05); --hglass-2: rgba(255, 255, 255, .08); position: sticky; top: 0px; z-index: 50; background: rgba(11, 9, 19, 0.72); backdrop-filter: blur(16px); border-bottom: 1px solid var(--hline); color: var(--htxt); transition: background 0.3s, border-color 0.3s; }
-header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1180px; margin: 0px auto; padding: 0px 24px; height: 76px; }
+header.app-header .head-in, header.app-header .header-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0px; width: 100%; max-width: 1120px; margin: 0px auto; padding: 0px 24px; height: 76px; }
 header.app-header .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--htxt); }
 header.app-header .logo-mark { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(139, 92, 246, 0.16); border: 1px solid rgba(167, 139, 250, 0.35); color: var(--hvio); }
 header.app-header .logo-mark svg { display: block; width: 20px; height: 20px; }
@@ -104,10 +110,10 @@ header.app-header .search-input { width: 150px; padding: 7px 12px 7px 30px; bord
 header.app-header .head-cta #installBtn svg, header.app-header .header-actions #installBtn svg { display: block; width: 20px; height: 20px; }
 :root[data-theme="light"] header.app-header .head-cta #installBtn, :root[data-theme="light"] header.app-header .header-actions #installBtn { background: var(--hglass); border-color: var(--hline); color: var(--hvio); }
 </style>
-<link rel="stylesheet" href="/bundle.css?v=62" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=62" /></noscript>
+<link rel="stylesheet" href="/bundle.css?v=65" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="/bundle.css?v=65" /></noscript>
   <meta name="theme-color" content="#6d5dfc" />
     <script type="application/ld+json">
-  { "@context":"https://schema.org", "@type":"Article", "headline":"Досрочное погашение ипотеки и налоговый вычет", "description":"Как досрочное погашение влияет на налоговый вычет по ипотеке: вычет за тело кредита сохраняется, вычет по процентам уменьшается вместе с суммой уплаченных процентов. Расчёт выгодности и схема направления возврата НДФЛ в досрочку.", "datePublished":"2026-09-22", "dateModified":"2026-09-22", "author":{ "@type":"Organization", "name":"CalcDoc" }, "publisher":{ "@type":"Organization", "name":"CalcDoc", "logo":{ "@type":"ImageObject", "url":"https://calc-doc.ru/icons/icon-512.png" } }, "mainEntityOfPage":{ "@type":"WebPage", "@id":"https://calc-doc.ru/blog/nalogovy-vychet-i-dosrochnoe/" } }
+  { "@context":"https://schema.org", "@type":"Article", "headline":"Досрочное погашение ипотеки и налоговый вычет", "description":"Как досрочное погашение влияет на налоговый вычет по ипотеке: вычет за тело кредита сохраняется, вычет по процентам уменьшается вместе с суммой уплаченных процентов. Расчёт выгодности и схема направления возврата НДФЛ в досрочку.", "datePublished":"2026-09-22", "dateModified":"2026-09-28", "author":{ "@type":"Organization", "name":"CalcDoc" }, "publisher":{ "@type":"Organization", "name":"CalcDoc", "logo":{ "@type":"ImageObject", "url":"https://calc-doc.ru/icons/icon-512.png" } }, "mainEntityOfPage":{ "@type":"WebPage", "@id":"https://calc-doc.ru/blog/nalogovy-vychet-i-dosrochnoe/" } }
   </script>
   <script type="application/ld+json">
   { "@context":"https://schema.org", "@type":"BreadcrumbList", "itemListElement":[ { "@type":"ListItem","position":1,"name":"Главная","item":"https://calc-doc.ru/" }, { "@type":"ListItem","position":2,"name":"Статьи","item":"https://calc-doc.ru/blog/" }, { "@type":"ListItem","position":3,"name":"Досрочное погашение и налоговый вычет","item":"https://calc-doc.ru/blog/nalogovy-vychet-i-dosrochnoe/" } ] }
@@ -138,6 +144,17 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/112558731" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
+<!--SETTINGS:metrika-->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+ym(112558731, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112558731" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!--/SETTINGS:metrika-->
 </head>
 <body>
   <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление о файлах cookie"><div class="container"><span class="cookie-text">Мы используем cookie. <a href="/privacy/">Подробнее</a></span><div class="cookie-actions"><button type="button" class="btn btn-primary" id="cookieAccept">Принять</button></div></div></div>
@@ -165,8 +182,8 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-link" href="/generators/">Генераторы</a>
-          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Генераторы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <a class="nav-link" href="/generators/">Документы</a>
+          <button class="nav-caret" type="button" aria-expanded="false" aria-controls="navFiles" aria-label="Развернуть «Документы»"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
           <div class="nav-panel" id="navFiles">
             <a href="/generators/auto/">Автомобильные</a>
             <a href="/generators/auto/raspiska/">Расписка</a>
@@ -176,7 +193,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
             <a href="/generators/power-of-attorney/">Доверенность</a>
             <a href="/generators/report/">Отчёт</a>
             <a href="/generators/resume/">Резюме</a>
-            <a class="nav-all" href="/generators/">Все генераторы</a>
+            <a class="nav-all" href="/generators/">Все документы</a>
           </div>
         </div>
         <div class="nav-item">
@@ -219,7 +236,10 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <div class="container tool-hero">
       <nav class="breadcrumbs"><a href="/">Главная</a> / <a href="/blog/">Статьи</a> / Досрочное погашение и налоговый вычет</nav>
       <h1>Досрочное погашение ипотеки и налоговый вычет</h1>
-      <!--EDIT:updated--><p class="tool-meta">Обновлено: 22 сентября 2026</p><!--/EDIT:updated-->
+      <!--EDIT:updated--><p class="tool-meta">Обновлено: 28 сентября 2026</p><!--/EDIT:updated-->
+      <figure class="post-cover">
+        <img src="/media/uploads/compressed-e7ae.jpg" srcset="/media/uploads/compressed-e7ae-480.webp 480w, /media/uploads/compressed-e7ae-768.webp 768w" sizes="(max-width: 900px) 100vw, 800px" width="1200" height="630" loading="lazy" alt="Досрочное погашение ипотеки и налоговый вычет" />
+      </figure>
     </div>
 
     <!--SLOT:banner-top-->
@@ -324,8 +344,45 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
 <!--SLOT:banner-footer-->
     <!--/SLOT:banner-footer-->
           <!--SLOT:reviews-->
+          <section class="reviews-block" id="reviews" data-count="4" data-total="5" data-average="4.8" data-rated="5" style="max-width:1120px;margin:28px auto 10px;padding:18px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)">
+            <h2 style="margin:0 0 6px;font-size:20px">Отзывы пользователей</h2>
+            <p class="reviews-avg" style="margin:0 0 14px;font-size:14px;color:var(--text-muted)">Средняя оценка <strong style="color:var(--text)">4,8 из 5</strong> — по 5 отзывам. Считаем только отзывы с оценкой.</p>
+            <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+              <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+                <strong style="font-size:15px;color:var(--text)">Надежда</strong>
+                <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+                <span class="review-date" style="margin-left:auto">28 сентября 2026</span>
+              </p>
+              <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Очень удобно с расчётами, понравилось!</p>
+            </article>
+            <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+              <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+                <strong style="font-size:15px;color:var(--text)">Мария</strong>
+                <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+                <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+              </p>
+              <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Приятный внешний вид, удобный и понятный функционал. Мне понравилось</p>
+            </article>
+            <article class="review" data-rating="5" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+              <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+                <strong style="font-size:15px;color:var(--text)">Анна</strong>
+                <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 5 из 5">★★★★★</span>
+                <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+              </p>
+              <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">Супер! Отличный инструмент. Буду пользоваться</p>
+            </article>
+            <article class="review" data-rating="4" style="margin:0 0 14px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)">
+              <p class="review-head" style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;font-size:14px;color:var(--text-muted)">
+                <strong style="font-size:15px;color:var(--text)">samson</strong>
+                <span class="review-stars" style="color:var(--accent);letter-spacing:1px" aria-label="Оценка: 4 из 5">★★★★☆</span>
+                <span class="review-date" style="margin-left:auto">23 сентября 2026</span>
+              </p>
+              <p class="review-text" style="margin:0;font-size:15px;line-height:1.55;color:var(--text)">норм, еще надо калкалятор по облигациям!</p>
+            </article>
+            <p class="reviews-more" style="margin:12px 0 0;font-size:14px">Показаны 4 свежих из 5 — <a href="/reviews/">читайте все отзывы</a> · <a href="#reviews-form">оставить отзыв</a></p>
+          </section>
           <!--/SLOT:reviews-->
-      <section class="reviews" id="reviews-form" data-page="/blog/nalogovy-vychet-i-dosrochnoe/" style="max-width:760px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
+      <section class="reviews" id="reviews-form" data-page="/blog/nalogovy-vychet-i-dosrochnoe/" style="max-width:1120px;margin:28px auto 10px;padding:18px;border:1px solid rgba(255,255,255,.10);border-radius:16px;background:rgba(255,255,255,.03)">
         <h2 style="margin:0 0 6px;font-size:20px">Оставить отзыв</h2>
         <p style="margin:0 0 14px;font-size:14px;color:#a9a4bb">Почту не спрашиваем: нужны только имя, текст и, если хотите, оценка. Отзыв появляется на сайте после проверки.</p>
         <form method="post" action="/api/reviews.php" data-reviews-form>
@@ -363,7 +420,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     <div class="container footer-inner">
       <nav class="footer-nav" aria-label="Разделы сайта">
         <a href="/calculators/">Калькуляторы</a>
-        <a href="/generators/">Генераторы</a>
+        <a href="/generators/">Документы</a>
         <a href="/converters/">Конвертеры</a>
         <a href="/blog/">Статьи и инструкции</a>
         <a href="/reviews/">Отзывы</a>
@@ -379,7 +436,7 @@ header.app-header .head-cta #installBtn svg, header.app-header .header-actions #
     </div>
   </footer>
 
-  <script defer src="/js/ui-bundle.min.js?v=55"></script>
+  <script defer src="/js/ui-bundle.min.js?v=56"></script>
 </body>
 </html>
 
