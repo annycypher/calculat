@@ -126,3 +126,25 @@
 3. Легаси-PHP в корне прода — **готово 27.11.2026**: `set-notice.php`/`check-notice.php` → `~/archive/legacy-root-php/`,
    `counts.php` закрыт 404-гардом, `/api/stats.php` работает.
 4. Открытых пунктов по ТЗ «единый источник = WP» нет: Э0–Э7 закрыты, все прод-изменения с бэкапами.
+
+## 9. Репозиторий и секреты (27.11.2026, вечер)
+
+**Коммиты:**
+
+| Коммит | Что вошло |
+|---|---|
+| `786b049` | Э0–Э7: плагин/скрипты/отчёты/правила; панель убрана из репо (90 удалений) |
+| `aa35fe3` | `.gitignore`: копии прода, `secrets.json`, `.htpasswd`, GSC-ключи |
+| `10e637b` | локальные копии страниц (21 конвертер + 6 статей), OCR-ассеты `libs/tesseract/*`, `js/convert-ocr*`, `js/social-widget.js`, `api/social.php`, `counts.php` |
+| `7673557` | catch-up прошлых сессий: журналы, `_game-test` (331), `_migration` (313), `_pipeline` (83), локальные копии страниц — 12,4 МБ, 907 файлов |
+
+Рабочее дерево после коммитов — **чистое** (0 изменённых файлов).
+
+**Найдено и закрыто игнором (в git не попало):**
+
+1. 🔴 `content/social/telegram.json`, строка 4 — **токен Telegram-бота** (живой формат). В git не попал, из веба недоступен (`/content/social/telegram.json` → 403), но файл лежит на диске. **Рекомендация владельцу: перевыпустить токен через @BotFather** (`/revoke`) и прописать новый в панели/WP.
+2. Пароли БД в локальных копиях: `_migration/hardening-2026-11-16/backup/wp-config-pre-*.php`, `_migration/CUTOVER.md`, `sweb-migration/panel-db-create.ps1`, `panel-db-rotate.ps1` — добавлены в `.gitignore`.
+3. Копии прода с секретами: `_migration/backup/**` (в т.ч. `content/secrets.json`, `.htpasswd`, GSC-ключ) — игнор.
+4. Тяжёлые локальные артефакты выведены из-под git: `_migration/{backup,cutover*,deploy,covers-*,links-*,party-*,repair-*,cookie-consent-*,editor-*,ux-converter-*}/`, `shots/`, `tools/semantics/`, `7. Семантика/`, `widget-demo-desktop-tab/`, `_build/site/`.
+
+**Проверки:** в индексе всех коммитов 0 файлов с `secrets.json`/`id_sweb`/токенами/`wp-config`; `git check-ignore` подтверждает правила; `/content/secrets.json` и `/content/social/` на проде → 403; OCR-страница и `libs/tesseract` → 200.
