@@ -8,8 +8,8 @@
 
 declare(strict_types=1);
 
-require __DIR__ . '/../admin-panel-x7k2/inc/config.php';
-require __DIR__ . '/../admin-panel-x7k2/inc/pgen.php';
+require __DIR__ . '/../_archive/panel-x7k2/inc/config.php';
+require __DIR__ . '/../_archive/panel-x7k2/inc/pgen.php';
 
 function line(string $s = ''): void { echo $s . "\n"; }
 

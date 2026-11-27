@@ -98,3 +98,16 @@ shots/_server-secrets*.json
 shots/seo-cron-*.png
 shots/seo-cron-*.txt
 
+# Доступ к панели sweb для cutover (пароль не коммитим)
+sweb-migration/panel.env
+sweb-migration/panel.env.*
+
+
+# пароли/секреты hardening (16.11.2026): в репозиторий не попадают
+_migration/secrets/
+
+# Сборка сайта из WordPress (Э5): генерируется скриптом, в git не нужна;
+# README и инструкция держатся в репозитории
+_build/site/
+_build/_test/
+
