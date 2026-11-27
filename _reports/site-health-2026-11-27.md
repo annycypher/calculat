@@ -31,3 +31,9 @@
     php _game-test/site-health.php --limit=10 # быстрый прогон
 
 Годится как регулярный контроль: после каждой публикации/правки контента.
+## Дополнение (27.11, 11:27)
+
+`description` статьи 479 сокращён с 174 до **131 знака** (мета `_cd_seo_description` + `_cd_head_html`:
+meta/og/twitter/JSON-LD). Бэкап: `~/backups/post479-desc-2026-11-27.json`.
+Повторный прогон `site-health`: `desc > 170: 0`, остальные показатели без изменений (153/153 → 200, 0 битых,
+0 проблем H1/JSON-LD/canonical/title, 0 картинок без alt).
