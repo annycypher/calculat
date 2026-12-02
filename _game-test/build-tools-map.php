@@ -27,8 +27,13 @@ declare(strict_types=1);
 
 $tmRoot = dirname(__DIR__);
 require_once $tmRoot . '/counts.php';                          /* calcdoc_counts() — те же правила обхода */
-require_once $tmRoot . '/admin-panel-x7k2/inc/config.php';     /* json_read(), json_write(), CONTENT_DIR */
-require_once $tmRoot . '/admin-panel-x7k2/inc/catalog-lib.php';/* catalog_key(), catalog_default_icon() */
+
+/* Панель в архиве (Э6А 27.11.2026): библиотека осталась в _archive/panel-x7k2/inc. */
+$tmPanelInc = is_dir($tmRoot . '/admin-panel-x7k2/inc')
+    ? $tmRoot . '/admin-panel-x7k2/inc'
+    : $tmRoot . '/_archive/panel-x7k2/inc';
+require_once $tmPanelInc . '/config.php';                      /* json_read(), json_write(), CONTENT_DIR */
+require_once $tmPanelInc . '/catalog-lib.php';                 /* catalog_key(), catalog_default_icon() */
 
 /* Для сборки ошибки должны быть видны: config.php их прячет (он для веба). */
 ini_set('display_errors', '1');
@@ -136,7 +141,9 @@ foreach ($tmSections as $tmSec => $tmDepth) {
     }
 }
 
-/* pgen-юниты: только опубликованные, файл обязан существовать. */
+/* pgen-юниты: только опубликованные. Источник правды — WP (сюда попадает экспортом
+   _tools/wp/dump-pgen-items.php), поэтому локальный статический файл не обязателен:
+   при его отсутствии запись собирается из полей JSON. */
 $tmPgenMissing = array();
 $tmPgen = json_read(CONTENT_DIR . '/pgen-items.json', array());
 foreach ((array)$tmPgen as $tmRow) {
@@ -144,10 +151,28 @@ foreach ((array)$tmPgen as $tmRow) {
     $tmSlug = (string)($tmRow['slug'] ?? '');
     if ($tmSlug === '') { continue; }
     $tmRel = 'converters/unit-converter/' . $tmSlug . '/index.html';
-    if (!is_file($tmRoot . '/' . $tmRel)) { $tmPgenMissing[] = $tmRel; continue; }
     $tmExtra = array('pgen_id' => (string)($tmRow['id'] ?? ''));
     if (!empty($tmRow['published_at'])) { $tmExtra['published_at'] = (string)$tmRow['published_at']; }
-    $tmItems[] = tm_item($tmRoot, $tmRel, 'converters/unit-converter', $tmSlug, 'pgen', $tmExtra);
+
+    if (is_file($tmRoot . '/' . $tmRel)) {
+        $tmItems[] = tm_item($tmRoot, $tmRel, 'converters/unit-converter', $tmSlug, 'pgen', $tmExtra);
+        continue;
+    }
+
+    $tmPgenMissing[] = $tmSlug;
+    $tmUrl = (string)($tmRow['url'] ?? '');
+    if ($tmUrl === '') { $tmUrl = '/converters/unit-converter/' . $tmSlug . '/'; }
+    $tmTitle = (string)($tmRow['title'] ?? '');
+    $tmItems[] = array_merge(array(
+        'group'  => 'converters/unit-converter',
+        'slug'   => $tmSlug,
+        'url'    => $tmUrl,
+        'file'   => '',
+        'h1'     => $tmTitle,
+        'title'  => $tmTitle,
+        'mtime'  => '',
+        'source' => 'pgen',
+    ), $tmExtra);
 }
 
 /* Порядок записей детерминированный: статика по URL, затем pgen по URL. */
@@ -196,7 +221,7 @@ if ($tmStatic !== (int)$tmCounts['total']) {
     echo "ВНИМАНИЕ: статических записей " . $tmStatic . ', а counts.php видит ' . $tmCounts['total'] . "\n";
 }
 if ($tmPgenMissing) {
-    echo "ВНИМАНИЕ: нет файлов pgen-страниц: " . implode(', ', $tmPgenMissing) . "\n";
+    echo 'pgen без локального файла (записи собраны из JSON): ' . count($tmPgenMissing) . "\n";
 }
 
 if ($tmDry) {

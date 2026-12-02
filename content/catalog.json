@@ -1,5 +1,5 @@
 {
-    "_note": "генерируется _game-test/build-tools-map.php --rebuild-catalog; руками не править",
+    "_note": "генерируется _game-test/build-tools-map.php --rebuild-catalog; руками не править. LEGACY (ТЗ v2.1 §0.2): слой мёртвой панели, живой состав главной — термины tool_cat + записи tool; --rebuild-catalog запускать только по решению владельца",
     "version": 1,
     "imported_at": "2026-09-24 11:32:37",
     "groups": [
