@@ -1,9 +1,9 @@
-# ОТЧЁТ-107 — установка навыка design-taste-frontend (Taste Skill) в Cline
+# ОТЧЁТ-108 — установка навыка design-taste-frontend (Taste Skill) в Cline
 
 **Дата:** 03.12.2026 · **Задача:** ТЗ-М2 · **Классификация:** микрозадача окружения (не пул; мораторий на пулы не задет)
 **Затронуто:** только среда Cline. Сайт, WordPress, CSS/JS, прод — не тронуты. Деплоя нет (правило 13).
 
-**Нумерация:** номер ТЗ-М2 (103) устарел, применено правило max+1 → 107 (на диске max = 106, `_reports\ОТЧЁТ-106-pool3b.md`; `ОТЧЁТ-103-pool2.md` уже занят). Расхождение фиксируется здесь, а не молча.
+**Нумерация:** номер ТЗ-М2 (103) устарел, применено правило max+1. На момент проверки max = 106 (`_reports\ОТЧЁТ-106-pool3b.md`), `ОТЧЁТ-103-pool2.md` уже был занят; пока шла работа, параллельная сессия заняла 107 (`_reports\ОТЧЁТ-107-tz-v2.3.md`, коммит `e350ec2`), поэтому итоговый номер этого отчёта — **108**. Расхождения фиксируются здесь, а не молча.
 
 ---
 
@@ -88,7 +88,7 @@ npx --yes skills@1.10.0 add https://github.com/Leonxlnx/taste-skill `
 | `library/` | 2 |
 | `SKILL.md` | 1 |
 
-Полный список всех 3263 путей — приложение **`_reports\ОТЧЁТ-107-files.txt`** (вывод `git status --porcelain -uall`, UTF-8 без BOM).
+Полный список всех 3263 путей — приложение **`_reports\ОТЧЁТ-108-files.txt`** (вывод `git status --porcelain -uall`, UTF-8 без BOM).
 
 ### SKILL.md — frontmatter (только прочитан, навык не выполнялся)
 
@@ -159,7 +159,8 @@ hooks:
 ## 4. Фиксация
 
 * `chore: add design-taste-frontend skill for Cline` — `.agents/`, `.cline/`, `skills-lock.json`;
-* `reports: ОТЧЁТ-107 установка навыка design-taste-frontend` — `_reports\ОТЧЁТ-107-taste-skill.md`, `_reports\ОТЧЁТ-107-files.txt`;
+* `reports: ОТЧЁТ-107 установка навыка design-taste-frontend в Cline` — `_reports\ОТЧЁТ-107-taste-skill.md`, `_reports\ОТЧЁТ-107-files.txt` (созданы под номером 107);
+* `reports: ОТЧЁТ-108 — перенумерация` — `git mv` в `_reports\ОТЧЁТ-108-taste-skill.md` и `_reports\ОТЧЁТ-108-files.txt` (номер 107 заняла параллельная сессия — правило 4, номера не повторяются);
 * push в `origin main` — штатный канал репозитория (как отчёты), **деплоем не является**; на прод ничего не заливалось, прод/WP/CSS не тронуты (правило 13 соблюдено).
 
 Итоговый `git status --porcelain` — см. раздел 5а (после коммита рабочее дерево чистое).
@@ -181,12 +182,15 @@ $ git status --porcelain
 $ git add .agents .cline skills-lock.json
 staged: 3263
 $ git commit -m "chore: add design-taste-frontend skill for Cline"
-e7f8784 (HEAD -> main) chore: add design-taste-frontend skill for Cline
+e7f8784 chore: add design-taste-frontend skill for Cline
+14942a8 reports: ОТЧЁТ-107 установка навыка design-taste-frontend в Cline
+00d3cde reports: ОТЧЁТ-107 — уточнение базы коммитов (e350ec2 из параллельной сессии)
+<перенумерация> reports: ОТЧЁТ-108 — перенумерация отчёта (следующий коммит, HEAD main)
 ```
 
 Примечание git: `skills-lock.json` — LF в репозитории, CRLF в рабочей копии (обычное поведение autocrlf, содержимое не менялось).
 
-**База коммитов:** baseline снят на `ee83ec8`; к моменту коммита в `main` уже был посторонний коммит `e350ec2` («ТЗ v2.3: закрытый список правок…», не мой — появился в параллельной сессии). Мои коммиты легли поверх: `e7f8784` → `14942a8`, push fast-forward `e350ec2..14942a8 main -> main`. Конфликтов нет, мои коммиты затронули только `.agents/`, `.cline/`, `skills-lock.json`, `_reports/ОТЧЁТ-107-*`.
+**База коммитов:** baseline снят на `ee83ec8`; к моменту коммита в `main` уже был посторонний коммит `e350ec2` («ТЗ v2.3: закрытый список правок…», не мой — появился в параллельной сессии). Мои коммиты легли поверх: `e7f8784` → `14942a8`, push fast-forward `e350ec2..14942a8 main -> main`. Конфликтов нет, мои коммиты затронули только `.agents/`, `.cline/`, `skills-lock.json`, `_reports/ОТЧЁТ-108-*`.
 
 ---
 
