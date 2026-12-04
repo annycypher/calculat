@@ -1,21 +1,21 @@
 <?php
 /**
- * inc/live-html.php вЂ” Р¶РёРІС‹Рµ С‡РёСЃР»Р° РєР°С‚Р°Р»РѕРіР° РЅР° Р»РµС‚Сѓ (РїСѓР» 3b, С€Р°Рі 3, РўР— v2.3, РІР°СЂРёР°РЅС‚ A).
+ * inc/live-html.php — живые числа каталога на лету (пул 3b, шаг 3, ТЗ v2.3, вариант A).
  *
- * РњРµС…Р°РЅРёР·Рј (v2.3): РјРµС‚С‹ РќР• РїСЂР°РІСЏС‚СЃСЏ. Р¤РёР»СЊС‚СЂ РІС‹РІРѕРґР° РїСЂРё СЂРµРЅРґРµСЂРµ main-HTML РїСЂРѕРіРѕРЅСЏРµС‚
- * СЃРѕРґРµСЂР¶РёРјРѕРµ С‡РµСЂРµР· do_shortcode() Рё РїРѕРґСЃС‚Р°РІР»СЏРµС‚ Р¶РёРІС‹Рµ С‡РёСЃР»Р° С‚РµРј Р¶Рµ РјРѕРґСѓР»РµРј СЃС‡С‘С‚С‡РёРєРѕРІ,
- * С‡С‚Рѕ Рё С€РѕСЂС‚РєРѕРґ `[cd_counts]` (inc/counts.php).
+ * Механизм (v2.3): меты НЕ правятся. Фильтр вывода при рендере main-HTML прогоняет
+ * содержимое через do_shortcode() и подставляет живые числа тем же модулем счётчиков,
+ * что и шорткод `[cd_counts]` (inc/counts.php).
  *
- * Р¦РµР»РµРІРѕР№ РїСѓС‚СЊ РЅР° РїСЂРѕРґРµ: `wp-content/plugins/calcdoc-core/inc/live-html.php`.
- * Р’РєР»СЋС‡РµРЅРёРµ С„РёР»СЊС‚СЂР° (Р¶РёРІРѕР№ СЂРµРЅРґРµСЂ) вЂ” РўРћР›Р¬РљРћ РїРѕ В«РіРѕВ» РІР»Р°РґРµР»СЊС†Р° (В§1.11Р±):
- *   РІ calcdoc-core.php РґРѕР±Р°РІРёС‚СЊ  require_once CALCDOC_CORE_DIR . '/inc/live-html.php';
- *   Рё СЂР°СЃРєРѕРјРјРµРЅС‚РёСЂРѕРІР°С‚СЊ add_filter() РІРЅРёР·Сѓ СЌС‚РѕРіРѕ С„Р°Р№Р»Р°.
- * Р”Рѕ В«РіРѕВ» С„Р°Р№Р» РјРѕР¶РµС‚ РЅР°С…РѕРґРёС‚СЊСЃСЏ РІ СЂРµРїРѕР·РёС‚РѕСЂРёРё Рё РїРѕРґРєР»СЋС‡Р°С‚СЊСЃСЏ СЃРєСЂРёРїС‚Р°РјРё dry-run вЂ”
- * РЅР° СЂРµРЅРґРµСЂ РѕРЅ РЅРµ РІР»РёСЏРµС‚, РїРѕРєР° add_filter() РЅРµ СЂР°СЃРєРѕРјРјРµРЅС‚РёСЂРѕРІР°РЅ.
+ * Целевой путь на проде: `wp-content/plugins/calcdoc-core/inc/live-html.php`.
+ * Включение фильтра (живой рендер) — ТОЛЬКО по «го» владельца (§1.11б):
+ *   в calcdoc-core.php добавить  require_once CALCDOC_CORE_DIR . '/inc/live-html.php';
+ *   и раскомментировать add_filter() внизу этого файла.
+ * До «го» файл может находиться в репозитории и подключаться скриптами dry-run —
+ * на рендер он не влияет, пока add_filter() не раскомментирован.
  *
- * РЎР»РѕРІР°СЂСЊ СЏРєРѕСЂРµР№ Рё СЂСѓСЃСЃРєР°СЏ РїР»СЋСЂР°Р»РёР·Р°С†РёСЏ вЂ” РїРѕСЂС‚ РёР· `_game-test/sync-counts.php`
- * Рё `_tools/wp/replace-counts.php` (РїР°С‚С‚РµСЂРЅ `(?<!\d)`, РїСЂР°РІРёР»Рѕ `about`).
- * `description`/`og` (РјРµС‚Р° `_cd_head_html`) РЅРµ Р·Р°С‚СЂР°РіРёРІР°СЋС‚СЃСЏ.
+ * Словарь якорей и русская плюрализация — порт из `_game-test/sync-counts.php`
+ * и `_tools/wp/replace-counts.php` (паттерн `(?<!\d)`, правило `about`).
+ * `description`/`og` (мета `_cd_head_html`) не затрагиваются.
  */
 
 declare(strict_types=1);
@@ -24,14 +24,14 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-/* в”Ђв”Ђ С„РѕСЂРјС‹ СЃР»РѕРІ в”Ђв”Ђ */
+/* ── формы слов ── */
 
-const CALCDOC_LIVE_CALC = array('РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ', 'РєР°Р»СЊРєСѓР»СЏС‚РѕСЂР°', 'РєР°Р»СЊРєСѓР»СЏС‚РѕСЂРѕРІ');
-const CALCDOC_LIVE_GEN  = array('РіРµРЅРµСЂР°С‚РѕСЂ', 'РіРµРЅРµСЂР°С‚РѕСЂР°', 'РіРµРЅРµСЂР°С‚РѕСЂРѕРІ');
-const CALCDOC_LIVE_CONV = array('РєРѕРЅРІРµСЂС‚РµСЂ', 'РєРѕРЅРІРµСЂС‚РµСЂР°', 'РєРѕРЅРІРµСЂС‚РµСЂРѕРІ');
-const CALCDOC_LIVE_TOOL = array('РёРЅСЃС‚СЂСѓРјРµРЅС‚', 'РёРЅСЃС‚СЂСѓРјРµРЅС‚Р°', 'РёРЅСЃС‚СЂСѓРјРµРЅС‚РѕРІ');
+const CALCDOC_LIVE_CALC = array('калькулятор', 'калькулятора', 'калькуляторов');
+const CALCDOC_LIVE_GEN  = array('генератор', 'генератора', 'генераторов');
+const CALCDOC_LIVE_CONV = array('конвертер', 'конвертера', 'конвертеров');
+const CALCDOC_LIVE_TOOL = array('инструмент', 'инструмента', 'инструментов');
 
-/** Р СѓСЃСЃРєР°СЏ С„РѕСЂРјР° СЃР»РѕРІР° РїРѕ С‡РёСЃР»Сѓ: 1 РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ, 34 РєР°Р»СЊРєСѓР»СЏС‚РѕСЂР°, 21 РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ. */
+/** Русская форма слова по числу: 1 калькулятор, 34 калькулятора, 21 калькулятор. */
 function calcdoc_live_form(int $n, array $forms): string
 {
     $n10  = $n % 10;
@@ -45,9 +45,9 @@ function calcdoc_live_form(int $n, array $forms): string
     return $forms[2];
 }
 
-/* в”Ђв”Ђ РїСЂР°РІРёР»Р° (С‚РѕС‚ Р¶Рµ СЃР»РѕРІР°СЂСЊ СЏРєРѕСЂРµР№, С‡С‚Рѕ РІ replace-counts.php / sync-counts.php) в”Ђв”Ђ */
+/* ── правила (тот же словарь якорей, что в replace-counts.php / sync-counts.php) ── */
 
-/** РџСЂР°РІРёР»Рѕ В«СЏРєРѕСЂСЊ + С‡РёСЃР»Рѕ + СЃР»РѕРІРѕВ»: С‡РёСЃР»Рѕ Р·Р°РјРµРЅСЏРµС‚СЃСЏ РЅР° Р¶РёРІРѕРµ, СЃР»РѕРІРѕ РїРµСЂРµСЃС‡РёС‚С‹РІР°РµС‚СЃСЏ. */
+/** Правило «якорь + число + слово»: число заменяется на живое, слово пересчитывается. */
 function calcdoc_live_noun(string $prefix, string $word, string $key, array $forms, string $label, bool $required = false): array
 {
     return array(
@@ -60,7 +60,7 @@ function calcdoc_live_noun(string $prefix, string $word, string $key, array $for
     );
 }
 
-/** РџСЂР°РІРёР»Рѕ В«С‚РѕР»СЊРєРѕ С‡РёСЃР»Рѕ РїРµСЂРµРґ РЅРµРёР·РјРµРЅСЏРµРјС‹Рј С…РІРѕСЃС‚РѕРјВ». */
+/** Правило «только число перед неизменяемым хвостом». */
 function calcdoc_live_raw(string $pattern, string $key, string $label, bool $required = false): array
 {
     return array(
@@ -73,11 +73,11 @@ function calcdoc_live_raw(string $pattern, string $key, string $label, bool $req
     );
 }
 
-/* в”Ђв”Ђ СЃР»РѕРІР°СЂСЊ РїСЂР°РІРёР» РїРѕ СЃС‚СЂР°РЅРёС†Р°Рј в”Ђв”Ђ */
+/* ── словарь правил по страницам ── */
 
 /**
- * РџСЂР°РІРёР»Р° РїРѕ РєР»СЋС‡Сѓ СЃС‚СЂР°РЅРёС†С‹. РљР»СЋС‡Рё: home (РіР»Р°РІРЅР°СЏ), hub (/calculators/), about (/about/).
- * Р”Р»СЏ СЃС‚СЂР°РЅРёС† РёРЅСЃС‚СЂСѓРјРµРЅС‚РѕРІ (Рё РїСЂРѕС‡РёС…) вЂ” С‚РѕР»СЊРєРѕ В«РѕР±С‰РµРµ С‡РёСЃР»РѕВ» (fallback).
+ * Правила по ключу страницы. Ключи: home (главная), hub (/calculators/), about (/about/).
+ * Для страниц инструментов (и прочих) — только «общее число» (fallback).
  */
 function calcdoc_live_rules(): array
 {
@@ -85,44 +85,44 @@ function calcdoc_live_rules(): array
         'home'  => array(
             'label' => '/',
             'rules' => array(
-                calcdoc_live_noun('<td>Р¤РёРЅР°РЅСЃС‹ Рё РЅР°Р»РѕРіРё</td><td>', ' РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ\w*', 'calculators_finance', CALCDOC_LIVE_CALC, 'С‚Р°Р±Р»РёС†Р°: Р¤РёРЅР°РЅСЃС‹ Рё РЅР°Р»РѕРіРё', true),
-                calcdoc_live_noun('<td>РЎС‚СЂРѕР№РєР° Рё СЂРµРјРѕРЅС‚</td><td>', ' РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ\w*', 'calculators_construction', CALCDOC_LIVE_CALC, 'С‚Р°Р±Р»РёС†Р°: РЎС‚СЂРѕР№РєР° Рё СЂРµРјРѕРЅС‚', true),
-                calcdoc_live_noun('<td>Р”РѕРєСѓРјРµРЅС‚С‹</td><td>', ' РіРµРЅРµСЂР°С‚РѕСЂ\w*', 'generators', CALCDOC_LIVE_GEN, 'С‚Р°Р±Р»РёС†Р°: Р”РѕРєСѓРјРµРЅС‚С‹', true),
-                calcdoc_live_noun('<td>РђРІС‚Рѕ</td><td>', ' РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ\w*', 'calculators_auto', CALCDOC_LIVE_CALC, 'С‚Р°Р±Р»РёС†Р°: РђРІС‚Рѕ', true),
-                calcdoc_live_noun('<td>РРЅР¶РµРЅРµСЂРЅС‹Рµ СЂР°СЃС‡С‘С‚С‹</td><td>', ' РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ\w*', 'calculators_engineering', CALCDOC_LIVE_CALC, 'С‚Р°Р±Р»РёС†Р°: РРЅР¶РµРЅРµСЂРЅС‹Рµ СЂР°СЃС‡С‘С‚С‹', true),
-                calcdoc_live_noun('<td>РљРѕРЅРІРµСЂС‚РµСЂС‹</td><td>', ' РёРЅСЃС‚СЂСѓРјРµРЅС‚\w*', 'converters', CALCDOC_LIVE_TOOL, 'С‚Р°Р±Р»РёС†Р°: РљРѕРЅРІРµСЂС‚РµСЂС‹', true),
+                calcdoc_live_noun('<td>Финансы и налоги</td><td>', ' калькулятор\w*', 'calculators_finance', CALCDOC_LIVE_CALC, 'таблица: Финансы и налоги', true),
+                calcdoc_live_noun('<td>Стройка и ремонт</td><td>', ' калькулятор\w*', 'calculators_construction', CALCDOC_LIVE_CALC, 'таблица: Стройка и ремонт', true),
+                calcdoc_live_noun('<td>Документы</td><td>', ' генератор\w*', 'generators', CALCDOC_LIVE_GEN, 'таблица: Документы', true),
+                calcdoc_live_noun('<td>Авто</td><td>', ' калькулятор\w*', 'calculators_auto', CALCDOC_LIVE_CALC, 'таблица: Авто', true),
+                calcdoc_live_noun('<td>Инженерные расчёты</td><td>', ' калькулятор\w*', 'calculators_engineering', CALCDOC_LIVE_CALC, 'таблица: Инженерные расчёты', true),
+                calcdoc_live_noun('<td>Конвертеры</td><td>', ' инструмент\w*', 'converters', CALCDOC_LIVE_TOOL, 'таблица: Конвертеры', true),
             ),
         ),
         'hub'   => array(
             'label' => '/calculators/',
             'rules' => array(
-                calcdoc_live_noun('Р”РѕСЃС‚СѓРїРЅРѕ ', ' РёРЅСЃС‚СЂСѓРјРµРЅС‚\w*', 'calculators', CALCDOC_LIVE_TOOL, 'FAQ: В«Р”РѕСЃС‚СѓРїРЅРѕ N РёРЅСЃС‚СЂСѓРјРµРЅС‚РѕРІВ»', true),
-                calcdoc_live_raw('~(\d+)( РІ СЂР°Р·РґРµР»Рµ В«Р¤РёРЅР°РЅСЃС‹ Рё РЅР°Р»РѕРіРёВ»)~u', 'calculators_finance', 'FAQ: РІ СЂР°Р·РґРµР»Рµ В«Р¤РёРЅР°РЅСЃС‹ Рё РЅР°Р»РѕРіРёВ»', true),
-                calcdoc_live_raw('~(\d+)( РІ СЂР°Р·РґРµР»Рµ В«РЎС‚СЂРѕР№РєР° Рё СЂРµРјРѕРЅС‚В»)~u', 'calculators_construction', 'FAQ: РІ СЂР°Р·РґРµР»Рµ В«РЎС‚СЂРѕР№РєР° Рё СЂРµРјРѕРЅС‚В»', true),
-                calcdoc_live_raw('~(\d+)( Р°РІС‚РѕРјРѕР±РёР»СЊРЅС‹\w*)~u', 'calculators_auto', 'FAQ: Р°РІС‚РѕРјРѕР±РёР»СЊРЅС‹С…'),
-                calcdoc_live_raw('~(\d+)( РёРЅР¶РµРЅРµСЂРЅС‹\w*)~u', 'calculators_engineering', 'FAQ: РёРЅР¶РµРЅРµСЂРЅС‹С…'),
+                calcdoc_live_noun('Доступно ', ' инструмент\w*', 'calculators', CALCDOC_LIVE_TOOL, 'FAQ: «Доступно N инструментов»', true),
+                calcdoc_live_raw('~(\d+)( в разделе «Финансы и налоги»)~u', 'calculators_finance', 'FAQ: в разделе «Финансы и налоги»', true),
+                calcdoc_live_raw('~(\d+)( в разделе «Стройка и ремонт»)~u', 'calculators_construction', 'FAQ: в разделе «Стройка и ремонт»', true),
+                calcdoc_live_raw('~(\d+)( автомобильны\w*)~u', 'calculators_auto', 'FAQ: автомобильных'),
+                calcdoc_live_raw('~(\d+)( инженерны\w*)~u', 'calculators_engineering', 'FAQ: инженерных'),
             ),
         ),
         'about' => array(
             'label' => '/about/',
             'rules' => array(
-                calcdoc_live_noun('(?<!<td>)', ' РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ\w*', 'calculators', CALCDOC_LIVE_CALC, 'Рѕ РїСЂРѕРµРєС‚Рµ: РєР°Р»СЊРєСѓР»СЏС‚РѕСЂС‹', true),
+                calcdoc_live_noun('(?<!<td>)', ' калькулятор\w*', 'calculators', CALCDOC_LIVE_CALC, 'о проекте: калькуляторы', true),
             ),
         ),
     );
 }
 
-/** РћР±С‰РёРµ РїСЂР°РІРёР»Р° (РіР»Р°РІРЅР°СЏ, В«РІРЅРµ <td>В»): РїСЂРёРјРµРЅСЏСЋС‚СЃСЏ, РµСЃР»Рё РЅРµС‚ СЃРїРµС†РёС„РёС‡РЅРѕРіРѕ РєР»СЋС‡Р°. */
+/** Общие правила (главная, «вне <td>»): применяются, если нет специфичного ключа. */
 function calcdoc_live_general_rules(): array
 {
     return array(
-        calcdoc_live_noun('(?<!<td>)', ' РєР°Р»СЊРєСѓР»СЏС‚РѕСЂ\w*', 'calculators', CALCDOC_LIVE_CALC, 'РѕР±С‰РµРµ С‡РёСЃР»Рѕ РєР°Р»СЊРєСѓР»СЏС‚РѕСЂРѕРІ'),
-        calcdoc_live_noun('(?<!<td>)', ' РіРµРЅРµСЂР°С‚РѕСЂ\w*', 'generators', CALCDOC_LIVE_GEN, 'РѕР±С‰РµРµ С‡РёСЃР»Рѕ РіРµРЅРµСЂР°С‚РѕСЂРѕРІ'),
-        calcdoc_live_noun('(?<!<td>)', ' РєРѕРЅРІРµСЂС‚РµСЂ\w*', 'converters', CALCDOC_LIVE_CONV, 'РѕР±С‰РµРµ С‡РёСЃР»Рѕ РєРѕРЅРІРµСЂС‚РµСЂРѕРІ'),
+        calcdoc_live_noun('(?<!<td>)', ' калькулятор\w*', 'calculators', CALCDOC_LIVE_CALC, 'общее число калькуляторов'),
+        calcdoc_live_noun('(?<!<td>)', ' генератор\w*', 'generators', CALCDOC_LIVE_GEN, 'общее число генераторов'),
+        calcdoc_live_noun('(?<!<td>)', ' конвертер\w*', 'converters', CALCDOC_LIVE_CONV, 'общее число конвертеров'),
     );
 }
 
-/** Р§РёСЃР»Р° РјРѕРґСѓР»СЏ СЃС‡С‘С‚С‡РёРєРѕРІ: calcdoc_counts_data() (РєРµС€/С‚СЂР°РЅР·РёРµРЅС‚) Р»РёР±Рѕ СЂР°СЃС‡С‘С‚. */
+/** Числа модуля счётчиков: calcdoc_counts_data() (кеш/транзиент) либо расчёт. */
 function calcdoc_live_counts(): array
 {
     if (function_exists('calcdoc_counts_data')) {
@@ -139,8 +139,8 @@ function calcdoc_live_counts(): array
 }
 
 /**
- * РџСЂРѕРіРЅР°С‚СЊ РїСЂР°РІРёР»Р° РїРѕ С‚РµРєСЃС‚Сѓ. $page вЂ” РєР»СЋС‡ СЃС‚СЂР°РЅРёС†С‹ ('home'|'hub'|'about'|'').
- * $log вЂ” Р¶СѓСЂРЅР°Р» В«РЅРµ РЅР°Р№РґРµРЅ СЏРєРѕСЂСЊВ». Р§РёСЃР»Р° Р±РµСЂСѓС‚СЃСЏ РёР· РїРµСЂРµРґР°РЅРЅРѕРіРѕ РјР°СЃСЃРёРІР°.
+ * Прогнать правила по тексту. $page — ключ страницы ('home'|'hub'|'about'|'').
+ * $log — журнал «не найден якорь». Числа берутся из переданного массива.
  */
 function calcdoc_live_run(string $text, array $counts, array &$log, string $page = ''): string
 {
@@ -164,7 +164,7 @@ function calcdoc_live_run(string $text, array $counts, array &$log, string $page
                     $new = (string) $n . (string) ($m[2] ?? '');
                 }
                 if ($new !== (string) $m[0]) {
-                    $log[] = $rule['label'] . ': В«' . trim((string) $m[0]) . 'В» в†’ В«' . trim($new) . 'В»';
+                    $log[] = $rule['label'] . ': «' . trim((string) $m[0]) . '» → «' . trim($new) . '»';
                 }
                 return $new;
             },
@@ -173,7 +173,7 @@ function calcdoc_live_run(string $text, array $counts, array &$log, string $page
             $countAll
         );
         if ($rule['required'] && $hits === 0) {
-            $log[] = $rule['label'] . ': РЅРµ РЅР°Р№РґРµРЅ СЏРєРѕСЂСЊ';
+            $log[] = $rule['label'] . ': не найден якорь';
         }
     }
 
@@ -181,8 +181,8 @@ function calcdoc_live_run(string $text, array $counts, array &$log, string $page
 }
 
 /**
- * Р¤РёР»СЊС‚СЂ Р¶РёРІС‹С… С‡РёСЃРµР» РґР»СЏ СЂРµРЅРґРµСЂР° main-HTML: do_shortcode() + Р·Р°РјРµРЅР° С‡РёСЃРµР».
- * $page вЂ” РєР»СЋС‡ СЃС‚СЂР°РЅРёС†С‹ (РїРѕ СѓРјРѕР»С‡Р°РЅРёСЋ '' вЂ” С‚РѕР»СЊРєРѕ РѕР±С‰РёРµ РїСЂР°РІРёР»Р°).
+ * Фильтр живых чисел для рендера main-HTML: do_shortcode() + замена чисел.
+ * $page — ключ страницы (по умолчанию '' — только общие правила).
  */
 function calcdoc_live_html(string $html, string $page = '', array $counts = array()): string
 {
@@ -196,9 +196,9 @@ function calcdoc_live_html(string $html, string $page = '', array $counts = arra
     return calcdoc_live_run($html, $counts, $log, $page);
 }
 
-/* Р’РєР»СЋС‡РµРЅРёРµ С„РёР»СЊС‚СЂР° (Р¶РёРІРѕР№ СЂРµРЅРґРµСЂ) вЂ” РІС‹РїРѕР»РЅРµРЅРѕ РїРѕ В«РіРѕВ» РІР»Р°РґРµР»СЊС†Р° (В§1.11Р±).
-   РљР»СЋС‡Рё СЃС‚СЂР°РЅРёС† (calcdoc_shell_current): raw:home вЂ” РіР»Р°РІРЅР°СЏ, raw:tool_archive вЂ”
-   /calculators/, post:112 вЂ” /about/, post:566 вЂ” СЃС‚СЂР°РЅРёС†Р°-РґСѓР±Р»СЊ С…Р°Р±Р°. */
+/* Включение фильтра (живой рендер) — выполнено по «го» владельца (§1.11б).
+   Ключи страниц (calcdoc_shell_current): raw:home — главная, raw:tool_archive —
+   /calculators/, post:112 — /about/, post:566 — страница-дубль хаба. */
 add_filter('calcdoc_body_html', static function (string $body, string $key): string {
     $page = '';
     if ($key === 'raw:home') { $page = 'home'; }
