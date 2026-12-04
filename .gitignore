@@ -171,3 +171,4 @@ _migration/**/.env.*
 
 _build/_test/
 
+_tools/golden/_tmp_chrome*/

@@ -1,0 +1,807 @@
+{
+  "schema": "pool3c.cases.v1",
+  "generated": "2026-12-04",
+  "tolerance_note": "допуск в каждом кейсе; денежные суммы — относительный 0.5% или абсолютный 0.01",
+  "calculators": {
+    "credit": {
+      "formula": "Аннуитет: платёж = S*r/(1-(1+r)^-n), r=rate/100/12; переплата = платёж*n - S. Дифференцированный: основной = S/n, проценты = остаток*r.",
+      "source": "текст страницы /calculators/finance/credit/ + форма (sum, rate, term, type)",
+      "cases": [
+        {
+          "id": "credit-1",
+          "type": "typical",
+          "input": {
+            "sum": 1000000,
+            "rate": 21,
+            "term": 60,
+            "type": "annuity"
+          },
+          "expected": {
+            "payment": 27053.36,
+            "total": 1623201.59,
+            "overpay": 623201.59
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "credit-2",
+          "type": "edge",
+          "input": {
+            "sum": 1000000,
+            "rate": 0,
+            "term": 60,
+            "type": "annuity"
+          },
+          "expected": {
+            "payment": 16666.67,
+            "total": 1000000.0,
+            "overpay": 0.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "credit-3",
+          "type": "edge-diff",
+          "input": {
+            "sum": 300000,
+            "rate": 12,
+            "term": 12,
+            "type": "diff"
+          },
+          "expected": {
+            "first": 28000.0,
+            "last": 25250.0,
+            "total": 319500.0,
+            "overpay": 19500.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "credit-4",
+          "type": "error",
+          "input": {
+            "sum": 0,
+            "rate": 21,
+            "term": 60,
+            "type": "annuity"
+          },
+          "expected": {
+            "error": "Введите сумму, ставку и срок больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "deposit": {
+      "formula": "Ежемесячно: balance += topup; monthly=balance*r/12, quarterly=(m%3==0)?balance*r/400:0, yearly=(m%12==0)?balance*r/100:0; none — доход копится отдельно. НДФЛ 13% с дохода.",
+      "source": "текст страницы /calculators/finance/deposit/ + форма (initial, rate, unit, months, topup, cap, tax)",
+      "cases": [
+        {
+          "id": "deposit-1",
+          "type": "typical",
+          "input": {
+            "initial": 100000,
+            "rate": 15,
+            "unit": "months",
+            "months": 12,
+            "topup": 0,
+            "cap": "monthly",
+            "tax": false
+          },
+          "expected": {
+            "invested": 100000.0,
+            "interest": 16075.45,
+            "total": 116075.45
+          },
+          "tolerance": 0.5
+        },
+        {
+          "id": "deposit-2",
+          "type": "edge",
+          "input": {
+            "initial": 100000,
+            "rate": 15,
+            "unit": "years",
+            "months": 1,
+            "topup": 5000,
+            "cap": "none",
+            "tax": true
+          },
+          "expected": {
+            "invested": 160000.0,
+            "interest": 19875.0,
+            "total": 177291.25
+          },
+          "tolerance": 0.5
+        },
+        {
+          "id": "deposit-3",
+          "type": "error",
+          "input": {
+            "initial": 0,
+            "rate": 0,
+            "unit": "months",
+            "months": 12,
+            "topup": 0,
+            "cap": "monthly",
+            "tax": false
+          },
+          "expected": {
+            "invested": 0,
+            "interest": 0,
+            "total": 0
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "compound-interest": {
+      "formula": "FV = P*(1+r)^n + M*((1+r)^n-1)/r при r>0; при r=0 FV = P + M*n. Доход = FV - (P + M*n).",
+      "source": "текст страницы /calculators/finance/compound-interest/ + форма (principal, monthly, rate, months)",
+      "cases": [
+        {
+          "id": "compound-1",
+          "type": "typical",
+          "input": {
+            "principal": 100000,
+            "monthly": 5000,
+            "rate": 20,
+            "months": 12
+          },
+          "expected": {
+            "fv": 187756.43,
+            "contributed": 160000.0,
+            "profit": 27756.43
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "compound-2",
+          "type": "edge",
+          "input": {
+            "principal": 100000,
+            "monthly": 5000,
+            "rate": 0,
+            "months": 12
+          },
+          "expected": {
+            "fv": 160000.0,
+            "contributed": 160000.0,
+            "profit": 0.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "compound-3",
+          "type": "error",
+          "input": {
+            "principal": -100,
+            "monthly": 0,
+            "rate": 0,
+            "months": 12
+          },
+          "expected": {
+            "error": "Введите корректные значения."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "ndfl": {
+      "formula": "НДФЛ = income*0.13; housingRefund = min(housing, 2000000)*0.13; iisRefund = min(iis, 400000)*0.13; totalRefund = min(НДФЛ, housingRefund+iisRefund).",
+      "source": "текст страницы /calculators/finance/ndfl/ + форма (income, housing, iis)",
+      "cases": [
+        {
+          "id": "ndfl-1",
+          "type": "typical",
+          "input": {
+            "income": 1200000,
+            "housing": 1500000,
+            "iis": 400000
+          },
+          "expected": {
+            "ndfl": 156000.0,
+            "housingRefund": 195000.0,
+            "iisRefund": 52000.0,
+            "totalRefund": 156000.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "ndfl-2",
+          "type": "edge",
+          "input": {
+            "income": 500000,
+            "housing": 2500000,
+            "iis": 600000
+          },
+          "expected": {
+            "ndfl": 65000.0,
+            "housingRefund": 260000.0,
+            "iisRefund": 52000.0,
+            "totalRefund": 65000.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "ndfl-3",
+          "type": "error",
+          "input": {
+            "income": 0,
+            "housing": 0,
+            "iis": 0
+          },
+          "expected": {
+            "error": "Введите доход больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "vat": {
+      "formula": "add: vat = amount*rate/100, total = amount+vat; extract: vat = amount*rate/(100+rate), base = amount-vat.",
+      "source": "текст страницы /calculators/finance/vat/ + форма (amount, target, rate)",
+      "cases": [
+        {
+          "id": "vat-1",
+          "type": "typical",
+          "input": {
+            "amount": 100000,
+            "target": "add",
+            "rate": 20
+          },
+          "expected": {
+            "base": 100000.0,
+            "vat": 20000.0,
+            "total": 120000.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "vat-2",
+          "type": "edge",
+          "input": {
+            "amount": 120000,
+            "target": "extract",
+            "rate": 20
+          },
+          "expected": {
+            "base": 100000.0,
+            "vat": 20000.0,
+            "total": 120000.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "vat-3",
+          "type": "error",
+          "input": {
+            "amount": 0,
+            "target": "add",
+            "rate": 20
+          },
+          "expected": {
+            "error": "Введите сумму больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "tax-freelancer": {
+      "formula": "Налог = (income*months)*rate; лимит 2400000; overLimit = max(0, totalIncome-2400000).",
+      "source": "текст страницы /calculators/finance/tax-freelancer/ + форма (income, rate, period)",
+      "cases": [
+        {
+          "id": "tax-freelancer-1",
+          "type": "typical",
+          "input": {
+            "income": 150000,
+            "rate": 0.04,
+            "period": "month"
+          },
+          "expected": {
+            "totalIncome": 150000.0,
+            "tax": 6000.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "tax-freelancer-2",
+          "type": "edge",
+          "input": {
+            "income": 300000,
+            "rate": 0.06,
+            "period": "year"
+          },
+          "expected": {
+            "totalIncome": 3600000.0,
+            "tax": 216000.0,
+            "overLimit": 1200000.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "tax-freelancer-3",
+          "type": "error",
+          "input": {
+            "income": 0,
+            "rate": 0.04,
+            "period": "month"
+          },
+          "expected": {
+            "totalIncome": 0,
+            "tax": 0
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "sick-leave": {
+      "formula": "avgDaily = income/730; minDaily = mrot*24/730; daily = min(max(avgDaily,minDaily),maxDaily); pay = daily*days*(tenure/100).",
+      "source": "текст страницы /calculators/finance/sick-leave/ + форма (income, days, tenure, mrot, maxDaily)",
+      "cases": [
+        {
+          "id": "sick-leave-1",
+          "type": "typical",
+          "input": {
+            "income": 840000,
+            "days": 10,
+            "tenure": 100,
+            "mrot": 22440,
+            "maxDaily": 5674.77
+          },
+          "expected": {
+            "daily": 1150.68,
+            "pay": 11506.85
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "sick-leave-2",
+          "type": "edge",
+          "input": {
+            "income": 60000,
+            "days": 10,
+            "tenure": 100,
+            "mrot": 22440,
+            "maxDaily": 5674.77
+          },
+          "expected": {
+            "daily": 737.75,
+            "pay": 7377.53
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "sick-leave-3",
+          "type": "error",
+          "input": {
+            "income": 0,
+            "days": 0,
+            "tenure": 100,
+            "mrot": 22440,
+            "maxDaily": 5674.77
+          },
+          "expected": {
+            "error": "Введите доход, дни и МРОТ больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "vacation-pay": {
+      "formula": "salary = (basis=='net') ? entered/0.87 : entered; avgDaily = salary/29.3; amount = avgDaily*days; ndfl = amount*0.13; net = amount-ndfl.",
+      "source": "текст страницы /calculators/finance/vacation-pay/ + форма (salary, salaryBasis, days)",
+      "cases": [
+        {
+          "id": "vacation-pay-1",
+          "type": "typical",
+          "input": {
+            "salary": 60000,
+            "salaryBasis": "gross",
+            "days": 28
+          },
+          "expected": {
+            "salary": 60000.0,
+            "avgDaily": 2047.78,
+            "amount": 57337.88,
+            "ndfl": 7453.92,
+            "net": 49883.96
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "vacation-pay-2",
+          "type": "edge",
+          "input": {
+            "salary": 52200,
+            "salaryBasis": "net",
+            "days": 14
+          },
+          "expected": {
+            "salary": 60000.0,
+            "avgDaily": 2047.78,
+            "amount": 28668.94,
+            "ndfl": 3726.96,
+            "net": 24941.98
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "vacation-pay-3",
+          "type": "error",
+          "input": {
+            "salary": 0,
+            "salaryBasis": "gross",
+            "days": 28
+          },
+          "expected": {
+            "salary": 0,
+            "avgDaily": 0,
+            "amount": 0
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "salary-delay": {
+      "formula": "comp = sum * (rate/100/div) * days.",
+      "source": "текст страницы /calculators/finance/salary-delay/ + форма (sum, rate, days, div)",
+      "cases": [
+        {
+          "id": "salary-delay-1",
+          "type": "typical",
+          "input": {
+            "sum": 50000,
+            "rate": 21,
+            "days": 30,
+            "div": 150
+          },
+          "expected": {
+            "comp": 2100.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "salary-delay-2",
+          "type": "edge",
+          "input": {
+            "sum": 100000,
+            "rate": 21,
+            "days": 1,
+            "div": 150
+          },
+          "expected": {
+            "comp": 140.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "salary-delay-3",
+          "type": "error",
+          "input": {
+            "sum": 0,
+            "rate": 0,
+            "days": 0,
+            "div": 150
+          },
+          "expected": {
+            "error": "Введите сумму, ставку и дни больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "penalty": {
+      "formula": "per: 395 → rate/100/365; 1/300 → rate/100/300; 1/150 → rate/100/150. penalty = debt*per*days.",
+      "source": "текст страницы /calculators/finance/penalty/ + форма (debt, rate, days, coeff)",
+      "cases": [
+        {
+          "id": "penalty-1",
+          "type": "typical",
+          "input": {
+            "debt": 100000,
+            "rate": 21,
+            "days": 30,
+            "coeff": "300"
+          },
+          "expected": {
+            "penalty": 2100.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "penalty-2",
+          "type": "edge",
+          "input": {
+            "debt": 100000,
+            "rate": 21,
+            "days": 365,
+            "coeff": "365"
+          },
+          "expected": {
+            "penalty": 21000.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "penalty-3",
+          "type": "error",
+          "input": {
+            "debt": 0,
+            "rate": 0,
+            "days": 0,
+            "coeff": "300"
+          },
+          "expected": {
+            "error": "Заполните сумму долга, ставку и количество дней."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "average-earnings": {
+      "formula": "daily = income/days; monthly = daily*30.4; benefit = (sickDays>0) ? daily*sickDays*(tenure/100) : 0.",
+      "source": "текст страницы /calculators/finance/average-earnings/ + форма (income, days, tenure, sickDays)",
+      "cases": [
+        {
+          "id": "average-earnings-1",
+          "type": "typical",
+          "input": {
+            "income": 720000,
+            "days": 730,
+            "tenure": 100,
+            "sickDays": 0
+          },
+          "expected": {
+            "daily": 986.3,
+            "monthly": 29983.56,
+            "benefit": 0.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "average-earnings-2",
+          "type": "edge",
+          "input": {
+            "income": 720000,
+            "days": 730,
+            "tenure": 60,
+            "sickDays": 10
+          },
+          "expected": {
+            "daily": 986.3,
+            "monthly": 29983.56,
+            "benefit": 5917.81
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "average-earnings-3",
+          "type": "error",
+          "input": {
+            "income": 0,
+            "days": 0,
+            "tenure": 100,
+            "sickDays": 0
+          },
+          "expected": {
+            "error": "Введите доход и число дней больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "alimony": {
+      "formula": "penalty = debt * (rate/100) * days.",
+      "source": "текст страницы /calculators/finance/alimony/ + форма (debt, days, rate)",
+      "cases": [
+        {
+          "id": "alimony-1",
+          "type": "typical",
+          "input": {
+            "debt": 50000,
+            "days": 90,
+            "rate": 0.1
+          },
+          "expected": {
+            "penalty": 4500.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "alimony-2",
+          "type": "edge",
+          "input": {
+            "debt": 50000,
+            "days": 1,
+            "rate": 0.1
+          },
+          "expected": {
+            "penalty": 50.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "alimony-3",
+          "type": "error",
+          "input": {
+            "debt": 0,
+            "days": 0,
+            "rate": 0.1
+          },
+          "expected": {
+            "error": "Введите сумму задолженности и количество дней."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "ip-insurance": {
+      "formula": "extra = (income>limit) ? (income-limit)*(rate/100) : 0; total = fixed + extra.",
+      "source": "текст страницы /calculators/finance/ip-insurance/ + форма (income, fixed, limit, rate)",
+      "cases": [
+        {
+          "id": "ip-insurance-1",
+          "type": "typical",
+          "input": {
+            "income": 800000,
+            "fixed": 53658,
+            "limit": 300000,
+            "rate": 1
+          },
+          "expected": {
+            "extra": 5000.0,
+            "total": 58658.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "ip-insurance-2",
+          "type": "edge",
+          "input": {
+            "income": 300000,
+            "fixed": 53658,
+            "limit": 300000,
+            "rate": 1
+          },
+          "expected": {
+            "extra": 0.0,
+            "total": 53658.0
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "ip-insurance-3",
+          "type": "error",
+          "input": {
+            "income": 800000,
+            "fixed": 0,
+            "limit": 300000,
+            "rate": 1
+          },
+          "expected": {
+            "error": "Укажите фиксированные взносы больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "maternity": {
+      "formula": "avgDaily = max(income/730, mrot*24/730). care: avgMonthly=avgDaily*30.4, pay=max(avgMonthly*0.40, minCare). birth: pay=avgDaily*days.",
+      "source": "текст страницы /calculators/finance/maternity/ + форма (mode, income, days, mrot, minCare)",
+      "cases": [
+        {
+          "id": "maternity-1",
+          "type": "typical",
+          "input": {
+            "mode": "birth",
+            "income": 840000,
+            "days": 140,
+            "mrot": 22440,
+            "minCare": 10103
+          },
+          "expected": {
+            "avgDaily": 1150.68,
+            "pay": 161095.89
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "maternity-2",
+          "type": "edge",
+          "input": {
+            "mode": "care",
+            "income": 840000,
+            "days": 140,
+            "mrot": 22440,
+            "minCare": 10103
+          },
+          "expected": {
+            "avgDaily": 1150.68,
+            "avgMonthly": 34980.82,
+            "pay": 13992.33
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "maternity-3",
+          "type": "error",
+          "input": {
+            "mode": "birth",
+            "income": 0,
+            "days": 140,
+            "mrot": 22440,
+            "minCare": 10103
+          },
+          "expected": {
+            "error": "Введите доход и МРОТ больше нуля."
+          },
+          "tolerance": null
+        }
+      ]
+    },
+    "dosrochnoe": {
+      "formula": "Аннуитетный платёж annuity(S,rate,n); стратегии: shorten (срок сокращается), reduce (платёж пересчитывается), oldpay (плати по-старому, разница — досрочка). Симуляция помесячная с датами.",
+      "source": "текст страницы /calculators/finance/dosrochnoe/ + форма (sum, pay, rate, years, issueDate, earlyType, early, startAt)",
+      "cases": [
+        {
+          "id": "dosrochnoe-1",
+          "type": "typical",
+          "input": {
+            "sum": 1000000,
+            "pay": 30000,
+            "rate": 15,
+            "years": 5,
+            "earlyType": "monthly",
+            "early": 50000,
+            "startAt": 1,
+            "strategy": "shorten"
+          },
+          "expected": {
+            "saving": 387396,
+            "term_reduction_months": 46
+          },
+          "tolerance": "отн. 2%"
+        },
+        {
+          "id": "dosrochnoe-2",
+          "type": "edge",
+          "input": {
+            "sum": 1000000,
+            "pay": 30000,
+            "rate": 15,
+            "years": 5,
+            "earlyType": "monthly",
+            "early": 0,
+            "startAt": 1,
+            "strategy": "shorten"
+          },
+          "expected": {
+            "saving": 125692,
+            "term_reduction_months": 16
+          },
+          "tolerance": 0.01
+        },
+        {
+          "id": "dosrochnoe-3",
+          "type": "error",
+          "input": {
+            "sum": 0,
+            "pay": 0,
+            "rate": 15,
+            "years": 5,
+            "earlyType": "monthly",
+            "early": 0,
+            "startAt": 1,
+            "strategy": "shorten"
+          },
+          "expected": {
+            "error": "требуются положительные значения"
+          },
+          "tolerance": null
+        }
+      ]
+    }
+  }
+}
