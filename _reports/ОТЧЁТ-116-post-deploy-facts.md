@@ -23,15 +23,15 @@
 
 Проверено:
 
-1. **Новый SSH/FTP-пароль владельца `EaTSHK4FGsfMS#DVLX`:**
-   - `git log --all -S 'EaTSHK4FGsfMS#DVLX'` → **НАЙДЕН**: коммит `f470b48`
+1. **Новый SSH/FTP-пароль владельца `***` (скрыто, ротация — см. отчёт 118):**
+   - `git log --all -S '***'` → **НАЙДЕН**: коммит `f470b48`
      (отчёт 115).
    - Рабочее дерево → **НАЙДЕН**: `_reports/ОТЧЁТ-115-deploy-pool3b-done.md`
      (таблица реквизитов, строка FTP-канала).
    - **Вывод:** пароль попал в git-историю и в tracked-файл `_reports/…-115.md`.
      **Решение по ротации — за владельцем.**
-2. **Старый FTP-пароль `EaTSHK5LMS#DVLXS`:**
-   - `git log --all --no-textconv -S 'EaTSHK5LMS#DVLXS'` → **пусто** (в истории нет).
+2. **Старый FTP-пароль `***` (скрыто, ротация — см. отчёт 118):**
+   - `git log --all --no-textconv -S '***'` → **пусто** (в истории нет).
    - Файлы с ним: `content/secrets.json`, `shots/_server-secrets.json`,
      `shots/_server-secrets2.json`, `_migration/backup/import-report-2026-10-27/content-shape.txt`,
      `_migration/backup/prod-2026-10-27/public_html/content/secrets.json`,
@@ -46,7 +46,7 @@
    tracked нет.
 
 **Итог ЗАДАЧИ A:** найдено ровно одно утечка — новый SSH/FTP-пароль
-`EaTSHK4FGsfMS#DVLX` в коммите `f470b48` и в `_reports/ОТЧЁТ-115…md`.
+`***` (скрыто, ротация — см. отчёт 118) в коммите `f470b48` и в `_reports/ОТЧЁТ-115…md`.
 Владелец решит ротацию. Ничего не удалялось (по ТЗ).
 
 ## 3. ЗАДАЧА B — spot-проверки после деплоя
