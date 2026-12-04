@@ -13,6 +13,10 @@ F6. tools-map.json = 97 записей, закоммичено (ОТЧЁТ-106).
 F7. Slug «пени» = penalty (не peni).
 F8. ТЗ_рефакторинг_CalcDoc.md как правила не загружать (разобран ревизией v2.2).
 
+F16. WP-корень сайта Local: C:\Users\krs3d\Local Sites\calcdocwp\app\public.
+F17. Стили страниц — /bundle.css из WP-корня, байт-в-байт копия calc_docs/bundle.css (sha256 C20906A9E601862E930577AB958820B70770A3A6B5BF1C3D3967BB85085C1A79): правка calc_docs/bundle.css не меняет предпросмотр без синхронизации в WP-корень.
+F18. Тема calcdoc — отдельный git-репозиторий (master, без remote); ветки calc_docs на тему не распространяются.
+
 ## Навык design-taste-frontend (М2 закрыт: ОТЧЁТ-108, коммит e7f8784)
 
 F9. Версия 2.5.1 (upstream 952435f6, hash b10eab0a), scope: project, mode: copy.
