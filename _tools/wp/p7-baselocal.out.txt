@@ -1,0 +1,7 @@
+https://calc-doc.ru/                                 байт базайна=65168 файла=65168  head-равенство=ДА  og_cover_base=1 og_banner_base=0 og_cover_file=1 og_banner_file=0
+https://calc-doc.ru/calculators/                     байт базайна=21975 файла=21975  head-равенство=ДА  og_cover_base=1 og_banner_base=0 og_cover_file=1 og_banner_file=0
+https://calc-doc.ru/about/                           байт базайна=21418 файла=21418  head-равенство=ДА  og_cover_base=1 og_banner_base=0 og_cover_file=1 og_banner_file=0
+https://calc-doc.ru/contact/                         байт базайна=16410 файла=16410  head-равенство=ДА  og_cover_base=0 og_banner_base=0 og_cover_file=0 og_banner_file=0
+https://calc-doc.ru/calculators/finance/credit/      базлайн=нет файл=есть
+https://calc-doc.ru/blog/nalog-samozanyatogo-2026/   базлайн=нет файл=есть
+https://calc-doc.ru/glossary/                        байт базайна=16429 файла=15589  head-равенство=нет  og_cover_base=0 og_banner_base=0 og_cover_file=0 og_banner_file=0

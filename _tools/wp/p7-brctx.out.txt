@@ -1,0 +1,4 @@
+--- #0 поз 16714
+name":"Глоссарий CalcDoc","url":"https://calc-doc.ru/glossary/","hasDefinedTerm":[{"@type":"DefinedTerm","name":"Аннуитетный платёж","description":"Рав
+--- #1 поз 20174
+tion/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://calc-doc.ru/"},{

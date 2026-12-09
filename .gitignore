@@ -172,3 +172,7 @@ _migration/**/.env.*
 _build/_test/
 
 _tools/golden/_tmp_chrome*/
+
+# ── М3 (пилот редизайна, ТЗ-М3, ветка design/taste-pilot) ──
+# Свотч дизайн-системы и скриншоты «до/после» — локальные артефакты, в git не нужны
+_design/
