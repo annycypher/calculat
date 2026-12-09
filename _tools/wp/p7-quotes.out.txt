@@ -1,0 +1,7 @@
+=== ОТЧЁТ-112-pool3b-step3.md
+  18: `description`/`og` не затрагиваются). **`add_filter` закомментирован** —
+  20: - `_tools/wp/dry-run-live-html.php` — dry-run: сверка с корневым
+  40: ### 4.2 Сверка чисел с counts.php (карта 97)
+  86: `_backups/2026-12-04-pool3b/metas-012824.json`
+  92: - Dry-run на Local: полный проход, exit 0, меты не изменены.
+=== ОТЧЁТ-113-pool3b-step3-live.md

@@ -1,0 +1,9 @@
+URL: https://calc-doc.ru/contact/ [200]
+title: Контакты CalcDoc: обратная связь, поддержка и почта
+description: Контакты CalcDoc: форма обратной связи, почта info@calc-doc.ru и ответ в течение рабочего дня. Пишите об ошибках в расчётах и предлагайте новые инструменты.
+og:title = Контакты CalcDoc: обратная связь, поддержка и почта
+og:description = Контакты CalcDoc: форма обратной связи, почта info@calc-doc.ru и ответ в течение рабочего дня. Пишите об ошибках в расчётах и предлагайте новые инструменты.
+og:type = website
+og:site_name = CalcDoc
+og:url = https://calc-doc.ru/contact/
+og:image = https://calc-doc.ru/og-banner-v2-1200x630.png
