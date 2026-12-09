@@ -1,0 +1,9 @@
+url=https://calc-doc.ru/og-banner-v2-1200x630.png
+status=200
+dest=C:\Users\krs3d\.cline\data\workspaces\chat\calc_docs/og-banner-v2-1200x630.png
+bytes=153962
+expected=153962
+size_match=ДА
+sha256=ace0d8f9fd4d145f633bf422febbd30cc73c9f909e00f72d8ba9c5b9fdc6102c
+magic=89504e470d0a1a0a
+is_png=ДА
