@@ -3,7 +3,12 @@ $ProgressPreference = 'SilentlyContinue'
 
 $script:PanelRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 $script:PanelEnvFile = Join-Path $script:PanelRoot 'deploy.env'
-$script:PanelVersion = '1.347.20261028151007'
+$script:PanelVersion = '1.353.20261209105422'
+# NOTE: when SpaceWeb panel updates, API answers code -32604 ("panel updated, session expired"),
+# and the SAME response body carries the current version, e.g.:
+#   {"jsonrpc":"2.0","version":"1.353.20261209105422",...}
+# Take that value and update the line above (verified 2026-12-10).
+
 
 function Get-EnvValue([string]$Name) {
     $line = Get-Content -LiteralPath $script:PanelEnvFile | Where-Object { $_ -match ('^' + [regex]::Escape($Name) + '=') } | Select-Object -First 1
